@@ -1,20 +1,27 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import HelpArticleLinks from "@/components/HelpArticleLinks";
 import { getDictionary } from "@/dictionaries";
-import { SITE_URL, ROUTES } from "@/lib/constants";
+import {
+  SITE_URL,
+  ROUTES,
+  PHONE_NUMBER,
+  PHONE_DISPLAY,
+  CITY_NAMES,
+  type CityRouteKey,
+} from "@/lib/constants";
 import PageShell from "@/components/PageShell";
 import HeroSection from "@/components/HeroSection";
 import CTASection from "@/components/CTASection";
+import FAQAccordion from "@/components/FAQAccordion";
 import JsonLd from "@/components/JsonLd";
-import { localBusinessSchema, breadcrumbSchema } from "@/lib/schema";
+import { localBusinessSchema, breadcrumbSchema, faqSchema } from "@/lib/schema";
 import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "Abogado de Accidentes de Camión en Texas",
   description:
-    "¿Lesionado en un accidente de camión en Texas? Nuestro bufete lucha por la máxima compensación. Evaluación gratis. No cobramos si no ganamos.",
+    "¿Choque con un camión en Texas? Atendemos casos de tráiler, cisterna, volteo y reparto en todo el estado. Consulta gratis. No cobramos si no ganamos. Hablamos español.",
   alternates: {
     canonical: `${SITE_URL}/es/abogado-accidentes-de-camion`,
     languages: {
@@ -25,6 +32,29 @@ export const metadata: Metadata = {
   },
 };
 
+type PracticeHref = "eighteenWheeler" | "oilfieldTanker" | "dumpTruck" | "deliveryTruck" | "boxTruck";
+
+function CityLinks({
+  cities,
+  routes,
+}: {
+  cities: readonly CityRouteKey[];
+  routes: (typeof ROUTES)["es"];
+}) {
+  return (
+    <>
+      {cities.map((key, i) => (
+        <span key={key}>
+          {i > 0 && " · "}
+          <Link href={routes[key]} className="text-brand-red underline hover:text-brand-red-dark">
+            {CITY_NAMES[key]}
+          </Link>
+        </span>
+      ))}
+    </>
+  );
+}
+
 export default function TruckAccidentPageES() {
   const dict = getDictionary("es");
   const d = dict.truckAccident;
@@ -33,17 +63,22 @@ export default function TruckAccidentPageES() {
   return (
     <PageShell dict={dict} locale="es">
       <JsonLd data={localBusinessSchema("es")} />
-      <JsonLd data={breadcrumbSchema([{ name: "Inicio", url: "/es" }, { name: d.title, url: "/es/abogado-accidentes-de-camion" }])} />
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Inicio", url: "/es" },
+          { name: d.title, url: "/es/abogado-accidentes-de-camion" },
+        ])}
+      />
+      <JsonLd data={faqSchema(d.faq)} />
 
       <HeroSection dict={dict} locale="es" headline={d.heroHeadline} subhead={d.heroSubhead} />
 
       <section className="py-16">
         <div className="mx-auto max-w-3xl px-4">
-          <h2 className="text-3xl font-bold text-brand-navy">{d.causesTitle}</h2>
-          <div className="mt-6 overflow-hidden rounded-xl">
+          <div className="overflow-hidden rounded-xl">
             <Image
               src={IMAGES.trucks.allTrucks}
-              alt="Camiones comerciales"
+              alt="Camiones comerciales en una autopista de Texas"
               width={800}
               height={450}
               className="h-auto w-full rounded-xl"
@@ -51,30 +86,72 @@ export default function TruckAccidentPageES() {
               priority
             />
           </div>
-          <ul className="mt-6 space-y-3">
-            {d.causes.map((cause) => (
-              <li key={cause} className="flex items-start gap-3">
-                <svg className="mt-1 h-5 w-5 shrink-0 text-brand-rose" fill="currentColor" viewBox="0 0 20 20">
-                  <path fillRule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 10-2 0 1 1 0 002 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clipRule="evenodd" />
-                </svg>
-                <span className="text-gray-700">{cause}</span>
-              </li>
-            ))}
-          </ul>
+          {d.intro.map((para) => (
+            <p key={para} className="mt-4 text-lg leading-relaxed text-gray-600">
+              {para}
+            </p>
+          ))}
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">
+            {d.introCtaBefore}{" "}
+            <a href={`tel:+1${PHONE_NUMBER}`} className="font-semibold text-brand-red underline hover:text-brand-red-dark">
+              {PHONE_DISPLAY}
+            </a>{" "}
+            {d.introCtaOr}{" "}
+            <Link href={routes.caseEstimate} className="font-semibold text-brand-red underline hover:text-brand-red-dark">
+              {d.introCtaEstimate}
+            </Link>
+            .
+          </p>
         </div>
       </section>
 
       <section className="bg-gray-50 py-16">
-        <div className="mx-auto max-w-4xl px-4">
-          <h2 className="text-3xl font-bold text-brand-navy">{d.liabilityTitle}</h2>
-          <div className="mt-8 grid gap-6 md:grid-cols-2">
-            {d.liabilityItems.map((item) => (
-              <div key={item.title} className="card-lift card-border-top rounded-lg bg-white p-6 shadow-md">
-                <h3 className="text-lg font-bold text-brand-navy">{item.title}</h3>
-                <p className="mt-2 text-gray-600">{item.desc}</p>
+        <div className="mx-auto max-w-3xl px-4">
+          <h2 className="text-3xl font-bold text-brand-navy">{d.whyTitle}</h2>
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">{d.whyLead}</p>
+          <div className="mt-10 space-y-10">
+            {d.whyPoints.map((point) => (
+              <div key={point.title}>
+                <h3 className="text-xl font-bold text-brand-navy">{point.title}</h3>
+                <p className="mt-3 leading-relaxed text-gray-600">{point.body}</p>
+                {point.bullets.length > 0 && (
+                  <ul className="mt-4 list-disc space-y-2 pl-5 text-gray-700">
+                    {point.bullets.map((bullet) => (
+                      <li key={bullet}>{bullet}</li>
+                    ))}
+                  </ul>
+                )}
+                {point.after ? (
+                  <p className="mt-3 leading-relaxed text-gray-600">{point.after}</p>
+                ) : null}
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="py-16">
+        <div className="mx-auto max-w-3xl px-4">
+          <h2 className="text-3xl font-bold text-brand-navy">{d.liabilityTitle}</h2>
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">{d.liabilityLead}</p>
+          <ul className="mt-6 space-y-3">
+            {d.liabilityItems.map((item) => (
+              <li key={item.title} className="leading-relaxed text-gray-700">
+                <span className="font-semibold text-brand-navy">{item.title}</span>, {item.desc}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-6 leading-relaxed text-gray-600">
+            {d.liabilityHelpBefore}{" "}
+            <Link href={routes.helpSueTruckingCompany} className="text-brand-red underline hover:text-brand-red-dark">
+              {d.liabilityHelpSueCompany}
+            </Link>{" "}
+            {d.liabilityHelpAnd}{" "}
+            <Link href={routes.helpCanISue} className="text-brand-red underline hover:text-brand-red-dark">
+              {d.liabilityHelpSueDriver}
+            </Link>
+            .
+          </p>
         </div>
       </section>
 
@@ -82,44 +159,148 @@ export default function TruckAccidentPageES() {
 
       <section className="py-16">
         <div className="mx-auto max-w-3xl px-4">
-          <h2 className="text-3xl font-bold text-brand-navy">{d.evidenceTitle}</h2>
-          <ul className="mt-6 space-y-3">
-            {d.evidenceItems.map((item) => (
-              <li key={item} className="flex items-start gap-3">
-                <svg className="mt-1 h-5 w-5 shrink-0 text-brand-coral" fill="currentColor" viewBox="0 0 20 20">
-                  <path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z" />
-                  <path fillRule="evenodd" d="M4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V5zm3 4a1 1 0 000 2h.01a1 1 0 100-2H7zm3 0a1 1 0 000 2h3a1 1 0 100-2h-3zm-3 4a1 1 0 100 2h.01a1 1 0 100-2H7zm3 0a1 1 0 100 2h3a1 1 0 100-2h-3z" clipRule="evenodd" />
-                </svg>
-                <span className="text-gray-700">{item}</span>
+          <h2 className="text-3xl font-bold text-brand-navy">{d.typesTitle}</h2>
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">{d.typesLead}</p>
+          <ul className="mt-6 space-y-5">
+            {d.types.map((item) => (
+              <li key={item.title} className="leading-relaxed text-gray-700">
+                <Link
+                  href={routes[item.href as PracticeHref]}
+                  className="font-semibold text-brand-red underline hover:text-brand-red-dark"
+                >
+                  {item.title}
+                </Link>
+                . {item.desc}
               </li>
             ))}
           </ul>
+          <p className="mt-6 leading-relaxed text-gray-600">{d.typesAlso}</p>
+        </div>
+      </section>
+
+      <section className="bg-gray-50 py-16">
+        <div className="mx-auto max-w-4xl px-4">
+          <h2 className="text-3xl font-bold text-brand-navy">{d.corridorsTitle}</h2>
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">{d.corridorsLead}</p>
+          <div className="mt-8 overflow-x-auto">
+            <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+              <thead>
+                <tr className="border-b border-gray-300">
+                  <th className="py-3 pr-4 font-bold text-brand-navy">{d.corridorsHeaders.corridor}</th>
+                  <th className="py-3 pr-4 font-bold text-brand-navy">{d.corridorsHeaders.where}</th>
+                  <th className="py-3 font-bold text-brand-navy">{d.corridorsHeaders.pages}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {d.corridors.map((row) => (
+                  <tr key={row.name} className="border-b border-gray-200 align-top">
+                    <td className="py-3 pr-4 font-semibold text-brand-navy">{row.name}</td>
+                    <td className="py-3 pr-4 text-gray-700">{row.where}</td>
+                    <td className="py-3 text-gray-700">
+                      <CityLinks cities={row.cities} routes={routes} />
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-6 leading-relaxed text-gray-600">{d.corridorsNote}</p>
+        </div>
+      </section>
+
+      <section className="py-16">
+        <div className="mx-auto max-w-3xl px-4">
+          <h2 className="text-3xl font-bold text-brand-navy">{d.lawTitle}</h2>
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">{d.lawLead}</p>
+          <ul className="mt-6 space-y-5">
+            {d.lawItems.map((item) => (
+              <li key={item.title} className="leading-relaxed text-gray-700">
+                <span className="font-semibold text-brand-navy">{item.title}.</span> {item.body}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-6 leading-relaxed text-gray-600">
+            {d.lawHelpBefore}{" "}
+            <Link href={routes.helpCaseWorth} className="text-brand-red underline hover:text-brand-red-dark">
+              {d.lawHelpWorth}
+            </Link>{" "}
+            {d.lawHelpAnd}{" "}
+            <Link href={routes.helpAverageSettlement} className="text-brand-red underline hover:text-brand-red-dark">
+              {d.lawHelpAverage}
+            </Link>
+            .
+          </p>
         </div>
       </section>
 
       <section className="bg-gray-50 py-16">
         <div className="mx-auto max-w-3xl px-4">
-          <h2 className="text-3xl font-bold text-brand-navy">{d.howWeHelpTitle}</h2>
-          <ol className="mt-6 space-y-4">
-            {d.howWeHelpItems.map((item, i) => (
-              <li key={i} className="flex items-start gap-4">
-                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-brand-coral text-sm font-bold text-white">{i + 1}</span>
-                <span className="text-gray-700">{item}</span>
+          <h2 className="text-3xl font-bold text-brand-navy">{d.stepsTitle}</h2>
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">{d.stepsLead}</p>
+          <ol className="mt-6 list-decimal space-y-4 pl-5 text-gray-700">
+            {d.steps.map((step) => (
+              <li key={step} className="leading-relaxed pl-1">
+                {step}
               </li>
             ))}
           </ol>
         </div>
       </section>
 
-      <section className="py-10">
-        <div className="mx-auto max-w-3xl px-4">
-          <h2 className="text-xl font-bold text-brand-navy">Páginas Relacionadas</h2>
-          <div className="mt-4 flex flex-wrap gap-3">
-            <HelpArticleLinks locale="es" className="text-brand-rose underline hover:text-brand-rose-dark" />
-            <Link href={routes.eighteenWheeler} className="text-brand-rose underline hover:text-brand-rose-dark">{dict.nav.eighteenWheeler}</Link>
-            <Link href={routes.faq} className="text-brand-rose underline hover:text-brand-rose-dark">{dict.nav.faq}</Link>
-            <Link href={routes.areas} className="text-brand-rose underline hover:text-brand-rose-dark">{dict.nav.areas}</Link>
+      <section className="py-16">
+        <div className="mx-auto max-w-4xl px-4">
+          <h2 className="text-3xl font-bold text-brand-navy">{d.citiesTitle}</h2>
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">{d.citiesLead}</p>
+          <div className="mt-8 overflow-x-auto">
+            <table className="w-full min-w-[28rem] border-collapse text-left text-sm">
+              <thead>
+                <tr className="border-b border-gray-300">
+                  <th className="py-3 pr-4 font-bold text-brand-navy">{d.citiesHeaders.region}</th>
+                  <th className="py-3 font-bold text-brand-navy">{d.citiesHeaders.cities}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {d.cityRegions.map((region) => (
+                  <tr key={region.name} className="border-b border-gray-200 align-top">
+                    <td className="py-3 pr-4 font-semibold text-brand-navy">{region.name}</td>
+                    <td className="py-3 text-gray-700">
+                      <CityLinks cities={region.cities} routes={routes} />
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
+          <p className="mt-6 leading-relaxed text-gray-600">
+            {d.citiesFootnote}{" "}
+            <Link href={routes.areas} className="text-brand-red underline hover:text-brand-red-dark">
+              {d.citiesAreasLink}
+            </Link>
+            .
+          </p>
+          <p className="mt-4 leading-relaxed text-gray-600">
+            {d.languageSwitchBefore}{" "}
+            <Link href={ROUTES.en.truckAccident} className="text-brand-red underline hover:text-brand-red-dark">
+              {d.languageSwitchLink}
+            </Link>
+            {d.languageSwitchAfter}
+          </p>
+        </div>
+      </section>
+
+      <section className="bg-gray-50 py-16">
+        <div className="mx-auto max-w-3xl px-4">
+          <h2 className="text-center text-3xl font-bold text-brand-navy">{d.faqTitle}</h2>
+          <div className="mt-10">
+            <FAQAccordion items={[...d.faq]} />
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16">
+        <div className="mx-auto max-w-3xl px-4 text-center">
+          <h2 className="text-3xl font-bold text-brand-navy">{d.finalTitle}</h2>
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">{d.finalBody}</p>
         </div>
       </section>
 

@@ -176,47 +176,245 @@ const es: Dictionary = {
     title: "Abogado de Accidentes de Camión en Texas",
     metaTitle: "Abogado de Accidentes de Camión en Texas",
     metaDesc:
-      "¿Lesionado en un accidente de camión en Texas? Nuestro bufete lucha por la máxima compensación. Evaluación gratis. No cobramos si no ganamos.",
-    heroHeadline: "Abogado de Accidentes de Camión en Texas",
+      "¿Choque con un camión en Texas? Atendemos casos de tráiler, cisterna, volteo y reparto en todo el estado. Consulta gratis. No cobramos si no ganamos. Hablamos español.",
+    heroHeadline: "Abogados de Accidentes de Camión en Texas",
     heroSubhead:
-      "Los choques de camiones causan lesiones devastadoras. Nuestro equipo lucha exclusivamente por las víctimas de accidentes de camión en todo Texas.",
-    causesTitle: "Causas Comunes de Accidentes de Camión",
-    causes: [
-      "Fatiga del conductor y violaciones de horas de servicio",
-      "Conducción distraída",
-      "Exceso de velocidad y conducción agresiva",
-      "Carga inadecuada o sobrecarga",
-      "Mantenimiento deficiente del vehículo",
-      "Equipo defectuoso (frenos, llantas, luces)",
-      "Conducción bajo la influencia",
-      "Capacitación inadecuada del conductor",
+      "¿Lo golpeó un tráiler, una cisterna, un camión de volteo o de reparto en Texas? Consulta gratis. No cobramos si no ganamos. Hablamos español.",
+    intro: [
+      "Un choque con un camión comercial no es un choque de auto normal. El camión puede pesar 20 veces más que su auto, las lesiones suelen ser graves y la aseguradora de la compañía empieza a armar su defensa en cuestión de horas.",
+      "Trucking Chicas se enfoca en casos de accidentes de camión en todo Texas. Representamos a personas lesionadas por tráileres de 18 ruedas, cisternas, camiones de volteo, de reparto y de carga, desde El Paso hasta Beaumont y desde el Panhandle hasta el Valle del Río Grande.",
     ],
-    liabilityTitle: "¿Quién Puede Ser Responsable?",
+    introCtaBefore:
+      "La consulta es gratis y no paga honorarios si no ganamos. Hablamos español: todo su caso se puede manejar en español. Llame al",
+    introCtaOr: "o",
+    introCtaEstimate: "pida una estimación gratis de su caso",
+    whyTitle: "Por qué los casos de accidente de camión son distintos",
+    whyLead:
+      "Los casos de camión siguen reglas distintas a los de auto, y esas reglas a menudo deciden quién gana.",
+    whyPoints: [
+      {
+        title: "Reglas federales de seguridad",
+        body: "Los conductores y las compañías interestatales deben seguir las regulaciones de la Federal Motor Carrier Safety Administration (FMCSA). Esas reglas cubren:",
+        bullets: [
+          "Horas de servicio: no más de 11 horas de manejo después de 10 horas fuera de servicio, y un descanso obligatorio después de 8 horas de manejo.",
+          "Dispositivos de registro electrónico: la mayoría de los camiones registran el tiempo de manejo automáticamente.",
+          "Inspecciones y mantenimiento: frenos, llantas y luces deben inspeccionarse y repararse según un calendario.",
+          "Calificación del conductor: licencia, certificación médica y pruebas de drogas y alcohol.",
+        ],
+        after: "Cuando una compañía rompe una de estas reglas, esa violación puede ser evidencia fuerte de negligencia.",
+      },
+      {
+        title: "Pólizas de seguro más grandes",
+        body: "La ley federal exige que la mayoría de las compañías interestatales de carga general tengan al menos $750,000 de cobertura de responsabilidad, y hasta $5 millones en algunas cargas peligrosas. Ese dinero importa cuando las lesiones son graves, y por eso la aseguradora pelea con fuerza.",
+        bullets: [],
+        after: "",
+      },
+      {
+        title: "Puede haber más de una empresa responsable",
+        body: "En un choque de auto suele haber un solo conductor a culpar. En un choque de camión, el conductor, la compañía y varias otras empresas pueden compartir la responsabilidad. Encontrarlas a todas puede significar una recuperación mayor.",
+        bullets: [],
+        after: "",
+      },
+      {
+        title: "La evidencia desaparece rápido",
+        body: "La caja negra del camión, los registros del conductor y los de despacho pueden borrarse o tirarse si nadie los pide. Enviamos cartas de preservación de inmediato.",
+        bullets: [],
+        after: "",
+      },
+    ],
+    liabilityTitle: "Quién puede ser responsable de un accidente de camión",
+    liabilityLead:
+      "Revisamos cada empresa conectada al camión y a su carga. Según los hechos, estas partes pueden ser responsables:",
     liabilityItems: [
-      { title: "Conductor del Camión", desc: "Por conducción negligente o imprudente." },
-      { title: "Compañía de Camiones", desc: "Por contratación negligente, capacitación deficiente, supervisión inadecuada o imponer horarios inseguros." },
-      { title: "Intermediario de Carga", desc: "Por contratar transportistas no calificados o inseguros." },
-      { title: "Embarcador", desc: "Por carga inadecuada, sobrecarga o falta de aseguramiento de la carga." },
-      { title: "Proveedor de Mantenimiento", desc: "Por no inspeccionar, reparar o mantener el vehículo adecuadamente." },
+      { title: "El conductor del camión", desc: "por exceso de velocidad, distracción, fatiga, intoxicación o cambios de carril peligrosos." },
+      { title: "La compañía de camiones", desc: "por empujar a los conductores más allá de las horas permitidas, mala capacitación o contratar a alguien con mal historial." },
+      { title: "El intermediario de carga", desc: "por elegir a un transportista con mal historial de seguridad." },
+      { title: "El embarcador o cargador", desc: "por sobrecargar el remolque o no asegurar la carga." },
+      { title: "La compañía de mantenimiento", desc: "por omitir o hacer mal las reparaciones de frenos, llantas o luces." },
+      { title: "El fabricante del camión o de las piezas", desc: "por frenos, llantas, dirección o barras antintrusión defectuosas." },
+      { title: "Una agencia o contratista del gobierno", desc: "en algunos casos, por un diseño peligroso de la vía o una zona de obra." },
     ],
-    evidenceTitle: "Evidencia Crítica en Casos de Accidentes de Camión",
-    evidenceItems: [
-      "Bitácoras del conductor y datos del dispositivo de registro electrónico (ELD)",
-      "Información de la caja negra / Registrador de Datos de Eventos (EDR)",
-      "Cámaras de tablero y grabaciones de vigilancia",
-      "Registros de mantenimiento e inspección del camión",
-      "Expedientes de calificación y capacitación del conductor",
-      "Registros de despacho y comunicación",
-      "Resultados de toxicología y pruebas de drogas/alcohol",
+    liabilityHelpBefore: "¿Quiere los detalles? Lea",
+    liabilityHelpAnd: "y",
+    liabilityHelpSueCompany: "¿Puedo demandar a una compañía de camiones?",
+    liabilityHelpSueDriver: "¿Puedo demandar al conductor del camión?",
+    typesTitle: "Tipos de accidentes de camión que atendemos",
+    typesLead:
+      "Cada tipo de camión comercial trae sus propias reglas, empresas y seguros. Estos son los casos que más vemos:",
+    types: [
+      {
+        title: "Accidentes de tráiler y semirremolque",
+        desc: "Los tractocamiones causan los choques más graves en las interestatales de Texas: tijera, volcaduras, intrusión bajo el remolque y vueltas amplias.",
+        href: "eighteenWheeler" as const,
+      },
+      {
+        title: "Accidentes de camiones cisterna y petroleros",
+        desc: "Transportes de crudo, agua y combustible en la Cuenca Pérmica, y cisternas químicas cerca de Houston y las refinerías de la Costa del Golfo. Derrames e incendios hacen estos choques especialmente peligrosos.",
+        href: "oilfieldTanker" as const,
+      },
+      {
+        title: "Accidentes de camiones de volteo y de construcción",
+        desc: "Camiones de grava, cemento y escombros en zonas de obra y suburbios en crecimiento. Cargas sin asegurar y sobrepeso son causas comunes.",
+        href: "dumpTruck" as const,
+      },
+      {
+        title: "Accidentes de camiones de FedEx, UPS y Amazon",
+        desc: "Muchos conductores de reparto trabajan para contratistas, no para la marca del camión. Averiguamos quién empleaba al conductor y quién lleva el seguro.",
+        href: "deliveryTruck" as const,
+      },
+      {
+        title: "Accidentes de camiones de carga y vans comerciales",
+        desc: "Camiones de mudanza rentados, vans tipo sprinter y carga local, a menudo manejados por personas con poca capacitación.",
+        href: "boxTruck" as const,
+      },
     ],
-    howWeHelpTitle: "Cómo Te Ayudamos",
-    howWeHelpItems: [
-      "Investigamos y preservamos inmediatamente la evidencia crítica",
-      "Identificamos a todas las partes responsables para maximizar tu recuperación",
-      "Contratamos expertos en reconstrucción de accidentes y medicina",
-      "Manejamos toda la comunicación con las compañías de seguros",
-      "Luchamos por una compensación completa y justa, en juicio si es necesario",
+    typesAlso:
+      "También atendemos accidentes de camiones de basura, grúas, de servicios y autobuses.",
+    corridorsTitle: "Corredores de carga en Texas donde atendemos choques",
+    corridorsLead:
+      "Texas mueve más carga por camión que casi cualquier otro estado. La mayoría de los choques graves ocurren en unos cuantos corredores ocupados:",
+    corridorsHeaders: { corridor: "Corredor", where: "Dónde corre", pages: "Nuestras páginas locales" },
+    corridors: [
+      {
+        name: "I-35",
+        where: "Laredo a San Antonio, Austin, Waco y Dallas–Fort Worth",
+        cities: ["laredo", "sanAntonio", "austin", "waco", "dallas", "fortWorth", "arlington"] as const,
+      },
+      {
+        name: "I-10",
+        where: "El Paso a San Antonio, Houston y Beaumont",
+        cities: ["elPaso", "sanAntonio", "houston", "beaumont"] as const,
+      },
+      {
+        name: "I-20",
+        where: "La Cuenca Pérmica a Dallas–Fort Worth",
+        cities: ["odessa", "fortWorth", "arlington", "dallas"] as const,
+      },
+      {
+        name: "I-45",
+        where: "Dallas a Houston y la Costa del Golfo",
+        cities: ["dallas", "houston"] as const,
+      },
+      {
+        name: "US-59 / I-69",
+        where: "El Valle del Río Grande a Corpus Christi y Houston",
+        cities: ["mcallen", "corpusChristi", "houston"] as const,
+      },
+      {
+        name: "US-75",
+        where: "Dallas hacia el norte por el Condado de Collin",
+        cities: ["plano", "dallas"] as const,
+      },
+      {
+        name: "Cruces fronterizos",
+        where: "Puente de Comercio Mundial en Laredo, BOTA y Zaragoza en El Paso, puente de Pharr",
+        cities: ["laredo", "elPaso", "mcallen"] as const,
+      },
     ],
+    corridorsNote:
+      "Los caminos petroleros del oeste de Texas y las carreteras farm-to-market alrededor de Lubbock también ven mucho tráfico de camiones, al igual que la I-14 y la US-190 cerca de Fort Cavazos en Killeen.",
+    lawTitle: "Leyes de Texas que afectan su caso de accidente de camión",
+    lawLead:
+      "Algunas reglas de Texas moldean cada caso de camión. Conocerlas a tiempo protege su reclamo.",
+    lawItems: [
+      {
+        title: "Plazo de dos años",
+        body: "En la mayoría de los casos tiene 2 años desde la fecha del choque para presentar una demanda. Si lo pierde, puede perder el derecho a recuperar algo.",
+      },
+      {
+        title: "Plazos más cortos para vehículos del gobierno",
+        body: "Si intervino un vehículo de la ciudad, del condado o del estado, el aviso por escrito suele vencer a los 6 meses, y algunas ciudades lo exigen antes.",
+      },
+      {
+        title: "Culpa compartida",
+        body: "Texas usa responsabilidad proporcional. Puede recuperar si tiene 50% o menos de la culpa, pero su recuperación se reduce según su parte. Por eso las aseguradoras intentan echarle más culpa.",
+      },
+      {
+        title: "Qué puede recuperar",
+        body: "Gastos médicos, cuidado futuro, salarios perdidos y capacidad de ganar, dolor y sufrimiento, angustia mental, deterioro físico y desfiguración. Las familias pueden presentar una demanda por muerte injusta cuando un choque quita una vida.",
+      },
+      {
+        title: "Daños punitivos",
+        body: "Cuando un conductor o una compañía actúa con negligencia grave, como manejar ebrio o sacar a sabiendas un camión con frenos malos, la ley de Texas puede permitir daños adicionales.",
+      },
+    ],
+    lawHelpBefore: "Aprenda más en",
+    lawHelpAnd: "y",
+    lawHelpWorth: "¿Cuánto vale mi caso de accidente de camión?",
+    lawHelpAverage: "Acuerdo promedio de accidente de 18 ruedas en Texas",
+    stepsTitle: "Qué hacer después de un accidente de camión en Texas",
+    stepsLead:
+      "Los primeros días deciden cuánta evidencia sobrevive. Si puede, tome estos pasos:",
+    steps: [
+      "Llame al 911 y busque atención médica. Algunas lesiones, como las cerebrales e internas, no se notan de inmediato. Sus registros médicos también documentan lo que el choque le hizo.",
+      "Consiga el reporte del choque. La policía de Texas presenta un reporte CR-3. Anote el nombre del oficial y el número del reporte.",
+      "Fotografie todo. El camión, el nombre de la empresa y el número DOT en la puerta, el remolque, la vía, las marcas de frenado y sus lesiones.",
+      "Consiga nombres y números. El conductor del camión, la compañía y cualquier testigo.",
+      "No dé una declaración grabada. La aseguradora de la compañía puede llamar en días. No tiene que hablar con ellos, y lo que diga puede usarse para reducir su reclamo.",
+      "No firme nada ni acepte un acuerdo rápido antes de saber el costo completo de sus lesiones.",
+      "Llame pronto a un abogado de accidentes de camión, para que se conserve evidencia clave como la caja negra y los registros del conductor antes de que se pierda.",
+    ],
+    citiesTitle: "Ciudades de Texas que atendemos",
+    citiesLead: "Atendemos casos de accidentes de camión en todo Texas. Encuentre su página local:",
+    citiesHeaders: { region: "Región", cities: "Ciudades" },
+    cityRegions: [
+      {
+        name: "Dallas–Fort Worth",
+        cities: ["dallas", "fortWorth", "arlington", "plano"] as const,
+      },
+      {
+        name: "Texas Central",
+        cities: ["austin", "waco", "killeen"] as const,
+      },
+      {
+        name: "Sur de Texas",
+        cities: ["sanAntonio", "corpusChristi", "laredo", "mcallen"] as const,
+      },
+      {
+        name: "Houston y la Costa del Golfo",
+        cities: ["houston", "beaumont"] as const,
+      },
+      {
+        name: "Oeste de Texas",
+        cities: ["elPaso", "odessa", "lubbock"] as const,
+      },
+    ],
+    citiesFootnote:
+      "¿No ve su ciudad? Tomamos casos de camión en cualquier parte de Texas, incluyendo pueblos como San Marcos, Round Rock, Copperas Cove, Midland, Edinburg y Lufkin.",
+    citiesAreasLink: "Vea todas las áreas que atendemos",
+    languageSwitchBefore: "Prefer English? Visit our",
+    languageSwitchLink: "Texas truck accident lawyer page",
+    languageSwitchAfter: ".",
+    faqTitle: "Preguntas frecuentes sobre accidentes de camión en Texas",
+    faq: [
+      {
+        q: "¿Cuánto vale un caso de accidente de camión en Texas?",
+        a: "Depende de sus lesiones, gastos médicos, ingresos perdidos, cómo el choque cambió su vida y cuánto seguro cubre el camión. Como las pólizas de camión son mucho más grandes que las de auto, los casos graves de camión a menudo se resuelven por más que los de auto. Lea cuánto vale mi caso.",
+      },
+      {
+        q: "¿Cuánto tiempo tengo para presentar una demanda por accidente de camión en Texas?",
+        a: "Por lo general 2 años desde el choque. Los reclamos con un vehículo del gobierno pueden exigir aviso por escrito en 6 meses o menos, así que conviene hablar pronto con un abogado.",
+      },
+      {
+        q: "La aseguradora de la compañía de camiones me llamó. ¿Tengo que hablar con ellos?",
+        a: "No. No está obligado a darles una declaración grabada. Su trabajo es pagar lo menos posible. Deje que su abogado maneje la conversación.",
+      },
+      {
+        q: "¿Y si yo tuve parte de la culpa?",
+        a: "Todavía puede recuperar en Texas si tuvo 50% o menos de la culpa. Su recuperación se reduce según su parte de la culpa.",
+      },
+      {
+        q: "¿Puedo demandar a la compañía de camiones, o solo al conductor?",
+        a: "A menudo a ambos. Las compañías suelen ser responsables de las acciones de sus conductores en el trabajo, y también pueden serlo por sus propias fallas, como mala capacitación o mantenimiento omitido. Lea puedo demandar a una compañía de camiones.",
+      },
+      {
+        q: "¿Cuánto cuesta contratarlos?",
+        a: "La consulta es gratis. Trabajamos a honorarios de contingencia, así que no paga nada a menos que recuperemos dinero para usted.",
+      },
+    ],
+    finalTitle: "Hable hoy con un abogado de accidentes de camión en Texas",
+    finalBody:
+      "La compañía de camiones ya tiene gente trabajando para protegerla. Usted también debería. Cuéntenos qué pasó y le explicaremos sus opciones en lenguaje sencillo, en inglés o en español. La consulta es gratis y no debe nada si no ganamos.",
   },
   eighteenWheeler: {
     title: "Abogado de Accidentes de 18 Ruedas en Texas",

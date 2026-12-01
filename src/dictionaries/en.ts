@@ -175,47 +175,244 @@ const en = {
     title: "Texas Truck Accident Lawyer",
     metaTitle: "Texas Truck Accident Lawyer",
     metaDesc:
-      "Injured in a truck accident in Texas? Our truck accident law firm fights for maximum compensation. Free case review. No fees unless we win.",
-    heroHeadline: "Texas Truck Accident Lawyer",
+      "Hurt in a Texas truck crash? We handle 18-wheeler, tanker, dump, and delivery cases statewide. Free consultation. No fee unless we win. Hablamos español.",
+    heroHeadline: "Texas Truck & Trucking Accident Lawyers",
     heroSubhead:
-      "Truck crashes cause devastating injuries. Our team fights exclusively for truck accident victims across Texas.",
-    causesTitle: "Common Causes of Truck Accidents",
-    causes: [
-      "Driver fatigue and hours-of-service violations",
-      "Distracted driving",
-      "Speeding and aggressive driving",
-      "Improper loading or overloading",
-      "Poor vehicle maintenance",
-      "Defective equipment (brakes, tires, lights)",
-      "Driving under the influence",
-      "Inadequate driver training",
+      "Hurt by an 18-wheeler, tanker, dump truck, or delivery truck in Texas? Free consultation. No fee unless we win. Hablamos español.",
+    intro: [
+      "A crash with a commercial truck is not a normal car wreck. The truck can weigh 20 times more than your car, the injuries are usually serious, and the trucking company's insurer starts building its defense within hours.",
+      "Trucking Chicas focuses on truck accident cases across Texas. We represent people hurt by 18-wheelers, tankers, dump trucks, delivery trucks and box trucks, from El Paso to Beaumont and from the Panhandle to the Rio Grande Valley.",
     ],
-    liabilityTitle: "Who Can Be Held Liable?",
+    introCtaBefore: "The consultation is free, and you pay no fee unless we win. Hablamos español: your whole case can be handled in Spanish. Call",
+    introCtaOr: "or",
+    introCtaEstimate: "get a free case estimate",
+    whyTitle: "Why Truck Accident Cases Are Different",
+    whyLead:
+      "Truck cases follow different rules than car accident cases, and those rules often decide who wins.",
+    whyPoints: [
+      {
+        title: "Federal safety rules",
+        body: "Interstate truck drivers and trucking companies must follow Federal Motor Carrier Safety Administration (FMCSA) regulations. Those rules cover:",
+        bullets: [
+          "Hours of service: no more than 11 hours of driving after 10 hours off duty, and a required break after 8 hours of driving.",
+          "Electronic logging devices: most trucks record driving time automatically.",
+          "Inspections and maintenance: brakes, tires and lights must be inspected and repaired on a schedule.",
+          "Driver qualifications: licensing, medical certification and drug and alcohol testing.",
+        ],
+        after: "When a company breaks one of these rules, that violation can be strong evidence of negligence.",
+      },
+      {
+        title: "Bigger insurance policies",
+        body: "Federal law requires most interstate trucking companies carrying general freight to have at least $750,000 in liability coverage, and up to $5 million for some hazardous loads. That money matters when injuries are serious, and it is why the insurer fights hard.",
+        bullets: [],
+        after: "",
+      },
+      {
+        title: "More than one company may be responsible",
+        body: "In a car wreck there is usually one driver to blame. In a truck crash, the driver, the trucking company and several other businesses may share responsibility. Finding all of them can mean a larger recovery.",
+        bullets: [],
+        after: "",
+      },
+      {
+        title: "Evidence disappears fast",
+        body: "The truck's black box, driver logs and dispatch records can be overwritten or thrown out if no one asks for them. We send preservation letters right away.",
+        bullets: [],
+        after: "",
+      },
+    ],
+    liabilityTitle: "Who Can Be Held Responsible for a Truck Accident",
+    liabilityLead:
+      "We look at every company connected to the truck and its load. Depending on the facts, these parties may be responsible:",
     liabilityItems: [
-      { title: "Truck Driver", desc: "For negligent or reckless driving behavior." },
-      { title: "Trucking Company", desc: "For negligent hiring, training, supervision, or pushing unsafe schedules." },
-      { title: "Freight Broker", desc: "For hiring unqualified or unsafe carriers." },
-      { title: "Shipper", desc: "For improper loading, overloading, or failing to secure cargo." },
-      { title: "Maintenance Provider", desc: "For failing to properly inspect, repair, or maintain the vehicle." },
+      { title: "The truck driver", desc: "for speeding, distraction, fatigue, impairment or unsafe lane changes." },
+      { title: "The trucking company", desc: "for pushing drivers past hour limits, poor training, or hiring a driver with a bad record." },
+      { title: "The freight broker", desc: "for choosing a carrier with a poor safety history." },
+      { title: "The shipper or loader", desc: "for overloading the trailer or failing to secure cargo." },
+      { title: "The maintenance company", desc: "for skipped or careless brake, tire or lighting repairs." },
+      { title: "The truck or parts manufacturer", desc: "for defective brakes, tires, steering or underride guards." },
+      { title: "A government agency or contractor", desc: "in some cases, for a dangerous road design or work zone." },
     ],
-    evidenceTitle: "Critical Evidence in Truck Accident Cases",
-    evidenceItems: [
-      "Driver logbooks and electronic logging device (ELD) data",
-      "Black box / Event Data Recorder (EDR) information",
-      "Dashcam and surveillance footage",
-      "Truck maintenance and inspection records",
-      "Driver qualification files and training records",
-      "Dispatch and communication records",
-      "Toxicology and drug/alcohol test results",
+    liabilityHelpBefore: "Want the details? Read",
+    liabilityHelpAnd: "and",
+    liabilityHelpSueCompany: "Can I sue a trucking company?",
+    liabilityHelpSueDriver: "Can I sue the truck driver?",
+    typesTitle: "Types of Truck Accidents We Handle",
+    typesLead:
+      "Every kind of commercial truck brings its own rules, companies and insurance. These are the cases we see most:",
+    types: [
+      {
+        title: "18-wheeler and semi-truck accidents",
+        desc: "Tractor-trailers cause the most serious crashes on Texas interstates: jackknifes, rollovers, underride collisions and wide-turn crashes.",
+        href: "eighteenWheeler" as const,
+      },
+      {
+        title: "Oilfield and tanker truck accidents",
+        desc: "Crude, water and fuel haulers in the Permian Basin, and chemical tankers near Houston and the Gulf Coast refineries. Spills and fires make these crashes especially dangerous.",
+        href: "oilfieldTanker" as const,
+      },
+      {
+        title: "Dump truck and construction vehicle accidents",
+        desc: "Gravel, cement and debris trucks in work zones and fast-growing suburbs. Unsecured loads and overweight trucks are common causes.",
+        href: "dumpTruck" as const,
+      },
+      {
+        title: "FedEx, UPS and Amazon delivery truck accidents",
+        desc: "Many delivery drivers work for contractors, not the brand on the truck. We find out who employed the driver and who carries the insurance.",
+        href: "deliveryTruck" as const,
+      },
+      {
+        title: "Box truck and commercial van accidents",
+        desc: "Rental moving trucks, sprinter vans and local freight trucks, often driven by people with little training.",
+        href: "boxTruck" as const,
+      },
     ],
-    howWeHelpTitle: "How We Help You",
-    howWeHelpItems: [
-      "Immediately investigate and preserve critical evidence",
-      "Identify all liable parties to maximize your recovery",
-      "Hire top accident reconstruction and medical experts",
-      "Handle all communication with insurance companies",
-      "Fight for full and fair compensation, at trial if necessary",
+    typesAlso:
+      "We also handle garbage truck, tow truck, utility truck and bus accidents.",
+    corridorsTitle: "Texas Trucking Corridors Where We Handle Crashes",
+    corridorsLead:
+      "Texas moves more freight by truck than almost any other state. Most serious truck crashes happen on a handful of busy corridors:",
+    corridorsHeaders: { corridor: "Corridor", where: "Where it runs", pages: "Our local pages" },
+    corridors: [
+      {
+        name: "I-35",
+        where: "Laredo to San Antonio, Austin, Waco and Dallas–Fort Worth",
+        cities: ["laredo", "sanAntonio", "austin", "waco", "dallas", "fortWorth", "arlington"] as const,
+      },
+      {
+        name: "I-10",
+        where: "El Paso to San Antonio, Houston and Beaumont",
+        cities: ["elPaso", "sanAntonio", "houston", "beaumont"] as const,
+      },
+      {
+        name: "I-20",
+        where: "The Permian Basin to Dallas–Fort Worth",
+        cities: ["odessa", "fortWorth", "arlington", "dallas"] as const,
+      },
+      {
+        name: "I-45",
+        where: "Dallas to Houston and the Gulf Coast",
+        cities: ["dallas", "houston"] as const,
+      },
+      {
+        name: "US-59 / I-69",
+        where: "The Rio Grande Valley to Corpus Christi and Houston",
+        cities: ["mcallen", "corpusChristi", "houston"] as const,
+      },
+      {
+        name: "US-75",
+        where: "Dallas north through Collin County",
+        cities: ["plano", "dallas"] as const,
+      },
+      {
+        name: "Border crossings",
+        where: "Laredo's World Trade Bridge, El Paso's BOTA and Zaragoza bridges, the Pharr bridge",
+        cities: ["laredo", "elPaso", "mcallen"] as const,
+      },
     ],
+    corridorsNote:
+      "West Texas oilfield roads and the farm-to-market roads around Lubbock see heavy truck traffic too, as do I-14 and US-190 near Fort Cavazos in Killeen.",
+    lawTitle: "Texas Law That Affects Your Truck Accident Case",
+    lawLead:
+      "A few Texas rules shape every truck case. Knowing them early protects your claim.",
+    lawItems: [
+      {
+        title: "Two-year deadline",
+        body: "In most cases you have 2 years from the date of the crash to file a lawsuit. Miss it and you can lose the right to recover anything.",
+      },
+      {
+        title: "Shorter deadlines for government vehicles",
+        body: "If a city, county or state vehicle was involved, written notice is usually due within 6 months, and some cities require it sooner.",
+      },
+      {
+        title: "Shared fault",
+        body: "Texas uses proportionate responsibility. You can recover as long as you are 50% or less at fault, but your recovery is reduced by your share. Insurers often try to push more blame onto you for this reason.",
+      },
+      {
+        title: "What you can recover",
+        body: "Medical bills, future care, lost wages and earning capacity, pain and suffering, mental anguish, physical impairment and disfigurement. Families can bring a wrongful death claim when a crash takes a life.",
+      },
+      {
+        title: "Punitive damages",
+        body: "When a driver or company acts with gross negligence, such as driving drunk or knowingly sending out a truck with bad brakes, Texas law may allow added damages.",
+      },
+    ],
+    lawHelpBefore: "Learn more in",
+    lawHelpAnd: "and",
+    lawHelpWorth: "How much is my truck accident case worth?",
+    lawHelpAverage: "Average 18-wheeler accident settlement in Texas",
+    stepsTitle: "What to Do After a Truck Accident in Texas",
+    stepsLead:
+      "The first few days decide how much evidence survives. If you can, take these steps:",
+    steps: [
+      "Call 911 and get medical care. Some injuries, like brain and internal injuries, don't show up right away. Your medical records also document what the crash did to you.",
+      "Get the crash report. Texas police file a CR-3 crash report. Write down the officer's name and the report number.",
+      "Photograph everything. The truck, its company name and DOT number on the door, the trailer, the road, skid marks and your injuries.",
+      "Get names and numbers. The truck driver, the company and any witnesses.",
+      "Don't give a recorded statement. The trucking company's insurer may call within days. You don't have to talk to them, and anything you say can be used to reduce your claim.",
+      "Don't sign anything or accept a quick settlement before you know the full cost of your injuries.",
+      "Call a truck accident lawyer early, so key evidence like the black box and driver logs can be preserved before it is lost.",
+    ],
+    citiesTitle: "Texas Cities We Serve",
+    citiesLead: "We handle truck accident cases in every part of Texas. Find your local page:",
+    citiesHeaders: { region: "Region", cities: "Cities" },
+    cityRegions: [
+      {
+        name: "Dallas–Fort Worth",
+        cities: ["dallas", "fortWorth", "arlington", "plano"] as const,
+      },
+      {
+        name: "Central Texas",
+        cities: ["austin", "waco", "killeen"] as const,
+      },
+      {
+        name: "South Texas",
+        cities: ["sanAntonio", "corpusChristi", "laredo", "mcallen"] as const,
+      },
+      {
+        name: "Houston and the Gulf Coast",
+        cities: ["houston", "beaumont"] as const,
+      },
+      {
+        name: "West Texas",
+        cities: ["elPaso", "odessa", "lubbock"] as const,
+      },
+    ],
+    citiesFootnote:
+      "Don't see your city? We take truck cases anywhere in Texas, including smaller towns like San Marcos, Round Rock, Copperas Cove, Midland, Edinburg and Lufkin.",
+    citiesAreasLink: "See all areas we serve",
+    languageSwitchBefore: "¿Prefiere español? Visite nuestra",
+    languageSwitchLink: "página de abogados de accidentes de camión en Texas",
+    languageSwitchAfter: ".",
+    faqTitle: "Texas Truck Accident FAQ",
+    faq: [
+      {
+        q: "How much is a truck accident case worth in Texas?",
+        a: "It depends on your injuries, medical costs, lost income, how the crash changed your life, and how much insurance covers the truck. Because trucking policies are much larger than car policies, serious truck cases often settle for more than car cases. Read how much is my case worth.",
+      },
+      {
+        q: "How long do I have to file a truck accident lawsuit in Texas?",
+        a: "Usually 2 years from the crash. Claims involving a government vehicle can require written notice within 6 months or less, so it's best to talk to a lawyer early.",
+      },
+      {
+        q: "The trucking company's insurance called me. Do I have to talk to them?",
+        a: "No. You aren't required to give them a recorded statement. Their job is to pay as little as possible. Let your lawyer handle the conversation.",
+      },
+      {
+        q: "What if I was partly at fault?",
+        a: "You can still recover in Texas if you were 50% or less at fault. Your recovery is reduced by your share of the blame.",
+      },
+      {
+        q: "Can I sue the trucking company, or only the driver?",
+        a: "Often both. Trucking companies are usually responsible for their drivers' actions on the job, and they can also be liable for their own failures, like poor training or skipped maintenance. Read can I sue a trucking company.",
+      },
+      {
+        q: "How much does it cost to hire you?",
+        a: "The consultation is free. We work on a contingency fee, so you pay nothing unless we recover money for you.",
+      },
+    ],
+    finalTitle: "Talk to a Texas Truck Accident Lawyer Today",
+    finalBody:
+      "The trucking company already has people working to protect it. You should too. Tell us what happened, and we'll explain your options in plain language, in English or Spanish. The consultation is free, and you owe nothing unless we win.",
   },
   eighteenWheeler: {
     title: "18-Wheeler Accident Lawyer in Texas",
