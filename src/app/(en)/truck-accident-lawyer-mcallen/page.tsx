@@ -41,7 +41,7 @@ export default function McAllenPage() {
 
   return (
     <PageShell dict={dict} locale="en">
-      <JsonLd data={cityLegalServiceSchema("McAllen", "TX", "en")} />
+      <JsonLd data={cityLegalServiceSchema("McAllen", "TX", "en", "/truck-accident-lawyer-mcallen")} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Areas We Serve", url: "/areas-we-serve" }, { name: "McAllen", url: "/truck-accident-lawyer-mcallen" }])} />
       <JsonLd data={faqSchema(d.faq)} />
 

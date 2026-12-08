@@ -51,7 +51,12 @@ inLanguage: locale === "en" ? "en-US" : "es",
   };
 }
 
-export function cityLegalServiceSchema(city: string, state: string, locale: Locale) {
+export function cityLegalServiceSchema(
+  city: string,
+  state: string,
+  locale: Locale,
+  pagePath?: string
+) {
   return {
     "@context": "https://schema.org",
     "@type": "LegalService",
@@ -60,7 +65,11 @@ export function cityLegalServiceSchema(city: string, state: string, locale: Loca
       locale === "en"
         ? `Truck accident lawyer serving ${city}, ${state}. Free consultation for 18-wheeler and commercial truck accident victims.`
         : `Abogados de accidentes de camión en ${city}, ${state}. Consulta gratis para víctimas de accidentes de 18 ruedas y camiones comerciales.`,
-    url: locale === "en" ? SITE_URL : `${SITE_URL}/es`,
+    url: pagePath
+      ? `${SITE_URL}${pagePath}`
+      : locale === "en"
+        ? SITE_URL
+        : `${SITE_URL}/es`,
     telephone: `+1${PHONE_NUMBER}`,
     address: {
       "@type": "PostalAddress",

@@ -14,7 +14,7 @@ import PracticeExpandSections from "@/components/PracticeExpandSections";
 import FAQAccordion from "@/components/FAQAccordion";
 
 export const metadata: Metadata = {
-  title: "FedEx & UPS Truck Accident Lawyer in Texas",
+  title: { absolute: "FedEx, UPS & Amazon Truck Accident Lawyer | Texas" },
   description: "Injured by a FedEx, UPS, or Amazon delivery truck in Texas? We handle contractor and carrier cases. Free consultation. No fee unless we win.",
   alternates: {
     canonical: `${SITE_URL}/fedex-ups-truck-accident-lawyer`,
@@ -149,13 +149,13 @@ export default function DeliveryTruckPage() {
       </section>
 <section className="py-10">
         <div className="mx-auto max-w-3xl px-4">
-          <h2 className="text-xl font-bold text-brand-navy">Related city pages</h2>
+          <h2 className="text-2xl font-bold text-brand-navy">Where these crashes happen</h2>
+          <p className="mt-4 text-gray-600">Delivery truck crashes happen on neighborhood streets and near the warehouses that feed them. These city pages cover the local roads and courts:</p>
           <div className="mt-4 flex flex-wrap gap-3">
             <Link href={routes.arlington} className="text-brand-red underline hover:text-brand-red-dark">Arlington UPS and FedEx accident lawyer</Link>
-            <Link href={routes.plano} className="text-brand-red underline hover:text-brand-red-dark">Plano delivery truck accident lawyer</Link>
-            <Link href={routes.dallas} className="text-brand-red underline hover:text-brand-red-dark">Dallas truck accident lawyer</Link>
+            <Link href={routes.elPaso} className="text-brand-red underline hover:text-brand-red-dark">El Paso delivery truck accident lawyer</Link>
+            <Link href={routes.dallas} className="text-brand-red underline hover:text-brand-red-dark">Dallas delivery truck accident lawyer</Link>
             <Link href={routes.sanAntonio} className="text-brand-red underline hover:text-brand-red-dark">San Antonio delivery truck accident lawyer</Link>
-            <Link href={routes.houston} className="text-brand-red underline hover:text-brand-red-dark">Houston truck accident lawyer</Link>
           </div>
         </div>
       </section>

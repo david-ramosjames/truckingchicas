@@ -43,7 +43,7 @@ export default function CorpusChristiPage() {
 
   return (
     <PageShell dict={dict} locale="en">
-      <JsonLd data={cityLegalServiceSchema("Corpus Christi", "TX", "en")} />
+      <JsonLd data={cityLegalServiceSchema("Corpus Christi", "TX", "en", "/truck-accident-lawyer-corpus-christi")} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Areas We Serve", url: "/areas-we-serve" }, { name: "Corpus Christi", url: "/truck-accident-lawyer-corpus-christi" }])} />
       <JsonLd data={faqSchema(d.faq)} />
 

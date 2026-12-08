@@ -38,7 +38,7 @@ export default function ElPasoPage() {
 
   return (
     <PageShell dict={dict} locale="en">
-      <JsonLd data={cityLegalServiceSchema("El Paso", "TX", "en")} />
+      <JsonLd data={cityLegalServiceSchema("El Paso", "TX", "en", "/truck-accident-lawyer-el-paso")} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Areas We Serve", url: "/areas-we-serve" }, { name: "El Paso", url: "/truck-accident-lawyer-el-paso" }])} />
       <JsonLd data={faqSchema(d.faq)} />
 
@@ -70,6 +70,11 @@ export default function ElPasoPage() {
               <p className="mt-4 text-lg leading-relaxed text-gray-600">{item.body}</p>
             </div>
           ))}
+          <p className="mt-8 text-lg leading-relaxed text-gray-600">
+            Related practice page:{" "}
+            <Link href={routes.deliveryTruck} className="font-semibold text-brand-red underline hover:text-brand-red-dark">Texas FedEx, UPS and Amazon truck accident lawyer</Link>
+            .
+          </p>
         </div>
       </section>
 

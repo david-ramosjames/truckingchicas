@@ -42,7 +42,7 @@ export default function HoustonPage() {
 
   return (
     <PageShell dict={dict} locale="en">
-      <JsonLd data={cityLegalServiceSchema("Houston", "TX", "en")} />
+      <JsonLd data={cityLegalServiceSchema("Houston", "TX", "en", "/truck-accident-lawyer-houston")} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Areas We Serve", url: "/areas-we-serve" }, { name: "Houston", url: "/truck-accident-lawyer-houston" }])} />
       <JsonLd data={faqSchema(d.faq)} />
 
@@ -74,6 +74,11 @@ export default function HoustonPage() {
               <p className="mt-4 text-lg leading-relaxed text-gray-600">{item.body}</p>
             </div>
           ))}
+          <p className="mt-8 text-lg leading-relaxed text-gray-600">
+            Related practice page:{" "}
+            <Link href={routes.deliveryTruck} className="font-semibold text-brand-red underline hover:text-brand-red-dark">Texas FedEx, UPS and Amazon truck accident lawyer</Link>
+            .
+          </p>
         </div>
       </section>
 

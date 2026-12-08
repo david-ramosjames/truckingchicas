@@ -43,7 +43,7 @@ export default function DallasPage() {
 
   return (
     <PageShell dict={dict} locale="en">
-      <JsonLd data={cityLegalServiceSchema("Dallas", "TX", "en")} />
+      <JsonLd data={cityLegalServiceSchema("Dallas", "TX", "en", "/truck-accident-lawyer-dallas")} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Areas We Serve", url: "/areas-we-serve" }, { name: "Dallas", url: "/truck-accident-lawyer-dallas" }])} />
       <JsonLd data={faqSchema(d.faq)} />
 
@@ -75,6 +75,13 @@ export default function DallasPage() {
               <p className="mt-4 text-lg leading-relaxed text-gray-600">{item.body}</p>
             </div>
           ))}
+          <p className="mt-8 text-lg leading-relaxed text-gray-600">
+            Related practice pages:{" "}
+            <Link href={routes.oilfieldTanker} className="font-semibold text-brand-red underline hover:text-brand-red-dark">Texas tanker truck accident lawyer</Link>
+            {" "}and{" "}
+            <Link href={routes.dumpTruck} className="font-semibold text-brand-red underline hover:text-brand-red-dark">Texas dump and cement truck accident lawyer</Link>
+            .
+          </p>
         </div>
       </section>
 

@@ -41,7 +41,7 @@ export default function BeaumontPage() {
 
   return (
     <PageShell dict={dict} locale="en">
-      <JsonLd data={cityLegalServiceSchema("Beaumont", "TX", "en")} />
+      <JsonLd data={cityLegalServiceSchema("Beaumont", "TX", "en", "/truck-accident-lawyer-beaumont")} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Areas We Serve", url: "/areas-we-serve" }, { name: "Beaumont", url: "/truck-accident-lawyer-beaumont" }])} />
       <JsonLd data={faqSchema(d.faq)} />
 

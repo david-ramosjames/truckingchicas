@@ -42,7 +42,7 @@ export default function WacoPageES() {
 
   return (
     <PageShell dict={dict} locale="es">
-      <JsonLd data={cityLegalServiceSchema("Waco", "TX", "es")} />
+      <JsonLd data={cityLegalServiceSchema("Waco", "TX", "es", "/es/abogado-accidentes-camion-waco")} />
       <JsonLd data={breadcrumbSchema([{ name: "Inicio", url: "/es" }, { name: "Áreas que Servimos", url: "/es/areas-que-servimos" }, { name: "Waco", url: "/es/abogado-accidentes-camion-waco" }])} />
       <JsonLd data={faqSchema(d.faq)} />
 
@@ -182,7 +182,13 @@ export default function WacoPageES() {
       </section>
 
       {/* Áreas Cercanas */}
-      <NearbyAreas currentCity="waco" locale="es" />
+            <section className="py-8">
+        <div className="mx-auto max-w-3xl px-4 text-center text-lg text-gray-700">
+          ¿Su accidente fue en otra ciudad? Vea nuestros <Link href={routes.truckAccident} className="font-semibold text-brand-red underline">abogados de accidentes de camión en Texas</Link>.
+        </div>
+      </section>
+
+<NearbyAreas currentCity="waco" locale="es" />
 
       {/* CTA Final */}
       <section className="bg-brand-cream py-16">

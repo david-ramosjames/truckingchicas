@@ -43,7 +43,7 @@ export default function AustinPage() {
 
   return (
     <PageShell dict={dict} locale="en">
-      <JsonLd data={cityLegalServiceSchema("Austin", "TX", "en")} />
+      <JsonLd data={cityLegalServiceSchema("Austin", "TX", "en", "/truck-accident-lawyer-austin")} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Areas We Serve", url: "/areas-we-serve" }, { name: "Austin", url: "/truck-accident-lawyer-austin" }])} />
       <JsonLd data={faqSchema(d.faq)} />
       <HeroSection dict={dict} locale="en" headline={d.heroHeadline} subhead={d.heroSubhead} />

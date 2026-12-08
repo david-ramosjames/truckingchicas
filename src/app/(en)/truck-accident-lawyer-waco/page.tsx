@@ -42,7 +42,7 @@ export default function WacoPage() {
 
   return (
     <PageShell dict={dict} locale="en">
-      <JsonLd data={cityLegalServiceSchema("Waco", "TX", "en")} />
+      <JsonLd data={cityLegalServiceSchema("Waco", "TX", "en", "/truck-accident-lawyer-waco")} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Areas We Serve", url: "/areas-we-serve" }, { name: "Waco", url: "/truck-accident-lawyer-waco" }])} />
       <JsonLd data={faqSchema(d.faq)} />
 

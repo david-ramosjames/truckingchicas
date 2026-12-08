@@ -40,7 +40,7 @@ export default function LaredoPage() {
 
   return (
     <PageShell dict={dict} locale="en">
-      <JsonLd data={cityLegalServiceSchema("Laredo", "TX", "en")} />
+      <JsonLd data={cityLegalServiceSchema("Laredo", "TX", "en", "/truck-accident-lawyer-laredo")} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Areas We Serve", url: "/areas-we-serve" }, { name: "Laredo", url: "/truck-accident-lawyer-laredo" }])} />
       <JsonLd data={faqSchema(d.faq)} />
 

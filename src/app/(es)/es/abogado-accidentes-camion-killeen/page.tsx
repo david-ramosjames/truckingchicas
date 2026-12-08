@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { IMAGES } from "@/lib/images";
 import CityLawsuitSection from "@/components/CityLawsuitSection";
 import { getDictionary } from "@/dictionaries";
-import { SITE_URL, PHONE_NUMBER, PHONE_DISPLAY } from "@/lib/constants";
+import { SITE_URL, ROUTES, PHONE_NUMBER, PHONE_DISPLAY } from "@/lib/constants";
 import PageShell from "@/components/PageShell";
 import HeroSection from "@/components/HeroSection";
 import CTASection from "@/components/CTASection";
@@ -38,10 +39,11 @@ export default function KilleenPageES() {
   const dict = getDictionary("es");
   const d = dict.cityPages.killeen;
   const cp = dict.cityPages;
+  const routes = ROUTES.es;
 
   return (
     <PageShell dict={dict} locale="es">
-      <JsonLd data={cityLegalServiceSchema("Killeen", "TX", "es")} />
+      <JsonLd data={cityLegalServiceSchema("Killeen", "TX", "es", "/es/abogado-accidentes-camion-killeen")} />
       <JsonLd data={breadcrumbSchema([{ name: "Inicio", url: "/es" }, { name: "Áreas que Servimos", url: "/es/areas-que-servimos" }, { name: "Killeen", url: "/es/abogado-accidentes-camion-killeen" }])} />
       <JsonLd data={faqSchema(d.faq)} />
 
@@ -173,7 +175,13 @@ export default function KilleenPageES() {
       </section>
 
       {/* Áreas Cercanas */}
-      <NearbyAreas currentCity="killeen" locale="es" />
+            <section className="py-8">
+        <div className="mx-auto max-w-3xl px-4 text-center text-lg text-gray-700">
+          ¿Su accidente fue en otra ciudad? Vea nuestros <Link href={routes.truckAccident} className="font-semibold text-brand-red underline">abogados de accidentes de camión en Texas</Link>.
+        </div>
+      </section>
+
+<NearbyAreas currentCity="killeen" locale="es" />
 
       {/* CTA Final */}
       <section className="bg-brand-cream py-16">

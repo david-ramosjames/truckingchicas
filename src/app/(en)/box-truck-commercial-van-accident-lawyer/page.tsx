@@ -14,7 +14,7 @@ import PracticeExpandSections from "@/components/PracticeExpandSections";
 import FAQAccordion from "@/components/FAQAccordion";
 
 export const metadata: Metadata = {
-  title: "Box Truck & Commercial Van Accident Lawyer in Texas",
+  title: { absolute: "Box Truck & Van Accident Lawyer in Texas" },
   description: "Hit by a box truck, sprinter van, or rental moving truck in Texas? We handle those commercial cases. Free consultation. No fee unless we win.",
   alternates: {
     canonical: `${SITE_URL}/box-truck-commercial-van-accident-lawyer`,
@@ -134,12 +134,13 @@ export default function BoxTruckPage() {
       </section>
 <section className="py-10">
         <div className="mx-auto max-w-3xl px-4">
-          <h2 className="text-xl font-bold text-brand-navy">Related city pages</h2>
+          <h2 className="text-2xl font-bold text-brand-navy">Where these crashes happen</h2>
+          <p className="mt-4 text-gray-600">Box trucks, rental moving trucks, and commercial vans crash on city streets and highways across Texas. These city pages cover the local roads and courts:</p>
           <div className="mt-4 flex flex-wrap gap-3">
             <Link href={routes.sanAntonio} className="text-brand-red underline hover:text-brand-red-dark">San Antonio box truck accident lawyer</Link>
-            <Link href={routes.dallas} className="text-brand-red underline hover:text-brand-red-dark">Dallas truck accident lawyer</Link>
-            <Link href={routes.houston} className="text-brand-red underline hover:text-brand-red-dark">Houston truck accident lawyer</Link>
-            <Link href={routes.plano} className="text-brand-red underline hover:text-brand-red-dark">Plano truck accident lawyer</Link>
+            <Link href={routes.dallas} className="text-brand-red underline hover:text-brand-red-dark">Dallas box truck accident lawyer</Link>
+            <Link href={routes.houston} className="text-brand-red underline hover:text-brand-red-dark">Houston box truck accident lawyer</Link>
+            <Link href={routes.plano} className="text-brand-red underline hover:text-brand-red-dark">Plano box truck and van accident lawyer</Link>
           </div>
         </div>
       </section>

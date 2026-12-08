@@ -41,7 +41,7 @@ export default function OdessaPage() {
 
   return (
     <PageShell dict={dict} locale="en">
-      <JsonLd data={cityLegalServiceSchema("Odessa", "TX", "en")} />
+      <JsonLd data={cityLegalServiceSchema("Odessa", "TX", "en", "/truck-accident-lawyer-odessa")} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Areas We Serve", url: "/areas-we-serve" }, { name: "Odessa", url: "/truck-accident-lawyer-odessa" }])} />
       <JsonLd data={faqSchema(d.faq)} />
 

@@ -38,7 +38,7 @@ export default function PlanoPage() {
 
   return (
     <PageShell dict={dict} locale="en">
-      <JsonLd data={cityLegalServiceSchema("Plano", "TX", "en")} />
+      <JsonLd data={cityLegalServiceSchema("Plano", "TX", "en", "/truck-accident-lawyer-plano")} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Areas We Serve", url: "/areas-we-serve" }, { name: "Plano", url: "/truck-accident-lawyer-plano" }])} />
       <JsonLd data={faqSchema(d.faq)} />
 

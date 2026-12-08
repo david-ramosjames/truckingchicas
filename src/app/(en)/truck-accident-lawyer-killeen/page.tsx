@@ -41,7 +41,7 @@ export default function KilleenPage() {
 
   return (
     <PageShell dict={dict} locale="en">
-      <JsonLd data={cityLegalServiceSchema("Killeen", "TX", "en")} />
+      <JsonLd data={cityLegalServiceSchema("Killeen", "TX", "en", "/truck-accident-lawyer-killeen")} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Areas We Serve", url: "/areas-we-serve" }, { name: "Killeen", url: "/truck-accident-lawyer-killeen" }])} />
       <JsonLd data={faqSchema(d.faq)} />
 

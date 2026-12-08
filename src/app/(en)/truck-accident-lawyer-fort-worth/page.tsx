@@ -43,7 +43,7 @@ export default function FortWorthPage() {
 
   return (
     <PageShell dict={dict} locale="en">
-      <JsonLd data={cityLegalServiceSchema("Fort Worth", "TX", "en")} />
+      <JsonLd data={cityLegalServiceSchema("Fort Worth", "TX", "en", "/truck-accident-lawyer-fort-worth")} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Areas We Serve", url: "/areas-we-serve" }, { name: "Fort Worth", url: "/truck-accident-lawyer-fort-worth" }])} />
       <JsonLd data={faqSchema(d.faq)} />
 

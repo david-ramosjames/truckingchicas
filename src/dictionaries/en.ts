@@ -474,7 +474,7 @@ const en = {
   },
   deliveryTruck: {
     title: "FedEx & UPS Truck Accident Lawyer",
-    metaTitle: "FedEx & UPS Truck Accident Lawyer in Texas",
+    metaTitle: "FedEx, UPS & Amazon Truck Accident Lawyer | Texas",
     metaDesc:
       "Injured by a FedEx, UPS, or Amazon delivery truck in Texas? We handle contractor and carrier cases. Free consultation. No fee unless we win.",
     heroHeadline: "FedEx, UPS & Amazon Delivery Truck Accident Lawyer",
@@ -545,10 +545,10 @@ const en = {
   },
   oilfieldTanker: {
     title: "Oilfield & Tanker Truck Accident Lawyer",
-    metaTitle: "Oilfield & Tanker Truck Accident Lawyer in Texas",
+    metaTitle: "Texas Tanker & Fuel Truck Accident Lawyer",
     metaDesc:
       "Hurt in an oilfield or tanker truck crash in Texas? We handle Permian, Ship Channel, and refinery cases. Free consultation. No fee unless we win.",
-    heroHeadline: "Oilfield & Tanker Truck Accident Lawyer",
+    heroHeadline: "Oilfield, Tanker & Fuel Truck Accident Lawyer in Texas",
     heroSubhead:
       "Hurt by a tanker, water hauler, or oilfield truck in the Permian Basin, on the Ship Channel, or near a refinery? We handle those commercial cases.",
     introTitle: "Tanker and Oilfield Trucks Are Different Claims",
@@ -610,10 +610,10 @@ const en = {
   },
   dumpTruck: {
     title: "Dump Truck & Construction Vehicle Accident Lawyer",
-    metaTitle: "Dump Truck Accident Lawyer in Texas",
+    metaTitle: "Dump & Cement Truck Accident Lawyer | Texas",
     metaDesc:
       "Injured by a dump truck or construction vehicle in Texas? We handle work-zone and heavy equipment crashes. Free consultation. No fee unless we win.",
-    heroHeadline: "Dump Truck Accident Lawyer in Texas",
+    heroHeadline: "Dump & Cement Truck Accident Lawyer for Texas Construction & Oilfield Crashes",
     heroSubhead:
       "Hurt by a dump truck, cement mixer, or construction vehicle in a work zone or on a Texas highway? We handle those commercial cases.",
     introTitle: "Dump Trucks on Texas Roads",
@@ -681,7 +681,7 @@ const en = {
   },
   boxTruck: {
     title: "Box Truck & Commercial Van Accident Lawyer",
-    metaTitle: "Box Truck & Commercial Van Accident Lawyer in Texas",
+    metaTitle: "Box Truck & Van Accident Lawyer in Texas",
     metaDesc:
       "Hit by a box truck, sprinter van, or rental moving truck in Texas? We handle those commercial cases. Free consultation. No fee unless we win.",
     heroHeadline: "Box Truck & Commercial Van Accident Lawyer",
@@ -1326,6 +1326,10 @@ const en = {
           body: "Beltway 8 and the west-side Energy Corridor carry trucks that never go downtown. They serve warehouses, plants, and office parks from the southwest side around to the Ship Channel. Box trucks, tankers, and 18-wheelers use the same exits as local traffic. The first question is still which company employed the driver and which policy applies.",
         },
         {
+          title: "Delivery Truck Crashes in Houston",
+          body: "Delivery trucks in Houston range from FedEx and UPS package cars to Amazon contractor vans and box trucks serving warehouses along Beltway 8 and the east and north sides. They run Beltway 8, I-10, I-45, and neighborhood streets, stopping at the curb, backing out of driveways, and turning across traffic on a tight route schedule. Many routes are operated by contractors, so the name on the door may not be the company that employs the driver or carries the insurance. We identify the carrier, the contractor, and the policy, and we ask for route and driver records early. Do not give a recorded statement to an insurer before you talk to a lawyer. A crash inside Harris County is filed in the Harris County district courts in Houston. Our Texas FedEx, UPS and Amazon truck accident lawyer page covers delivery cases statewide.",
+        },
+        {
           title: "Harris County Courts",
           body: "Houston is the county seat of Harris County. Truck injury lawsuits from crashes in the city are filed in the Harris County district courts in Houston. Municipal court is for city offenses. A serious injury claim against a motor carrier is a civil case in district court.",
         },
@@ -1374,6 +1378,14 @@ const en = {
         {
           title: "I-45 Truck Accidents in Southern Dallas",
           body: "I-45 is the road to Houston. Inside Dallas it runs from downtown through South Dallas and then into the same warehouse belt as I-20. Dry vans and container chassis use it. A crash on I-45 in Dallas County stays in Dallas County. The petition is not filed in Houston because the truck was going there, and it is not filed in the driver's home state.",
+        },
+        {
+          title: "Tanker and Fuel Truck Crashes in Dallas",
+          body: "Fuel and chemical tankers run through Dallas County every day, mostly on I-20, I-45, and I-35E, serving gas stations, plants, and job sites. A loaded tanker is not a dry van. The liquid shifts inside the tank on every brake application and curve, the truck needs more room to stop, and a rollover can spill fuel or a chemical across several lanes. A hazmat placard changes what has to be preserved at the scene, so photograph the placard, the company name, and the tank number without walking near a spill. The driver, the motor carrier, and sometimes the terminal that loaded the tank can share responsibility. Dallas County crashes are filed in the Dallas County district courts. Our statewide Texas tanker truck accident lawyer page covers oilfield, refinery, and fuel hauler cases in more detail.",
+        },
+        {
+          title: "Cement Truck Crashes in DFW",
+          body: "Cement mixers and dump trucks serve job sites across Dallas and the Metroplex, from highway work to new warehouses and subdivisions. A cement truck is not a dump truck. The drum rides high, the load shifts as the truck turns, and the concrete has a short window before it sets, which pushes drivers to keep a schedule. A mixer that takes a ramp or a turn too fast can roll over or swing into the next lane, and one that fails to stop can crush a passenger car. The carrier, the plant, and the contractor on the job can all be involved, depending on who employed the driver and who controlled the truck. A crash in Dallas County is filed in a Dallas County district court. Our Texas dump and cement truck accident lawyer page explains these cases statewide.",
         },
         {
           title: "Dallas County Courts",
@@ -1576,6 +1588,10 @@ const en = {
           body: "US-54 carries military logistics traffic around Fort Bliss. A crash with a private carrier on those roads is still an El Paso County civil case. A crash with a military or other government vehicle can follow different rules and a much shorter notice deadline. Talk to a lawyer before that deadline passes.",
         },
         {
+          title: "Delivery Truck Crashes in El Paso",
+          body: "Package vans, step vans, and box trucks from FedEx, UPS, Amazon contractors, and local couriers work El Paso neighborhoods and the I-10 and US-54 corridors every day. They stop at the curb, back out of driveways, and cross lanes to make the next delivery, often against a route schedule. The name on the door is not always the company that employs the driver: many routes are run by contractors, each with its own insurance. After a crash, we identify the carrier, the contractor, and the policy, and we ask for route and driver records before they are overwritten. Do not give a recorded statement to an insurer first. A crash inside El Paso County is filed in the El Paso County district courts in El Paso. If the vehicle belonged to a government agency, the notice deadline can be much shorter than two years. Our Texas FedEx, UPS and Amazon truck accident lawyer page covers delivery cases statewide.",
+        },
+        {
           title: "El Paso County Courts",
           body: "El Paso is the county seat of El Paso County. Truck injury lawsuits from crashes in the city are filed in the El Paso County district courts in El Paso. Municipal court is for city offenses. A serious injury claim against a motor carrier is a civil case in district court.",
         },
@@ -1615,8 +1631,8 @@ const en = {
           body: "City collection trucks run Arlington neighborhood streets early, with frequent stops, wide turns, and backing on tight blocks. A side-loader or rear-loader can pull away from the curb into a passing car, or swing across the center line on a narrow street. These are not interstate 18-wheeler cases, but they are still commercial vehicle claims, often involving the city or a private hauler. When a government truck is involved, the deadline to give notice can be much shorter than the usual two-year lawsuit deadline. That notice question is specific to each crash, so it needs a lawyer's review.",
         },
         {
-          title: "Arlington UPS and FedEx Delivery Accident Lawyer",
-          body: "UPS and FedEx crashes in Arlington start at the warehouses along I-20 and SH-360 and end on neighborhood streets. Package cars and step vans stop along Cooper Street, Division Street, and routes between the entertainment district and the south-side industrial parks. They pull out from the curb and turn across traffic all day. FedEx Ground routes are often run by contractors, so the name on the door may not be the company that employs the driver. We identify the carrier and the policy, and Arlington injury cases are filed in Tarrant County courts.",
+          title: "FedEx and UPS Delivery Truck Crashes in Arlington",
+          body: "UPS and FedEx crashes in Arlington start at the warehouses along I-20 and SH-360 and end on neighborhood streets. Package cars and step vans stop along Cooper Street, Division Street, and routes between the entertainment district and the south-side industrial parks. They pull out from the curb, back out of driveways, and turn across traffic all day, often against a tight route schedule. FedEx Ground routes are often run by contractors, so the name on the door may not be the company that employs the driver. Amazon delivery vans work the same streets through separate contractors. We identify the carrier, the contractor, and the policy before anyone treats the crash as a minor claim, and we ask for route and driver records early. Arlington injury cases are filed in Tarrant County courts. Our Texas FedEx, UPS and Amazon truck accident lawyer page explains these cases statewide.",
         },
       ],
       faq: [

@@ -39,7 +39,7 @@ export default function SanAntonioPage() {
 
   return (
     <PageShell dict={dict} locale="en">
-      <JsonLd data={cityLegalServiceSchema("San Antonio", "TX", "en")} />
+      <JsonLd data={cityLegalServiceSchema("San Antonio", "TX", "en", "/truck-accident-lawyer-san-antonio")} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Areas We Serve", url: "/areas-we-serve" }, { name: "San Antonio", url: "/truck-accident-lawyer-san-antonio" }])} />
       <JsonLd data={faqSchema(d.faq)} />
 

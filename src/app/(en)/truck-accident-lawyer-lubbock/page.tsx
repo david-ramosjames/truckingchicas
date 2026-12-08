@@ -38,7 +38,7 @@ export default function LubbockPage() {
 
   return (
     <PageShell dict={dict} locale="en">
-      <JsonLd data={cityLegalServiceSchema("Lubbock", "TX", "en")} />
+      <JsonLd data={cityLegalServiceSchema("Lubbock", "TX", "en", "/truck-accident-lawyer-lubbock")} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Areas We Serve", url: "/areas-we-serve" }, { name: "Lubbock", url: "/truck-accident-lawyer-lubbock" }])} />
       <JsonLd data={faqSchema(d.faq)} />
 

@@ -14,7 +14,7 @@ import PracticeExpandSections from "@/components/PracticeExpandSections";
 import FAQAccordion from "@/components/FAQAccordion";
 
 export const metadata: Metadata = {
-  title: "Oilfield & Tanker Truck Accident Lawyer in Texas",
+  title: { absolute: "Texas Tanker & Fuel Truck Accident Lawyer" },
   description: "Hurt in an oilfield or tanker truck crash in Texas? We handle Permian, Ship Channel, and refinery cases. Free consultation. No fee unless we win.",
   alternates: {
     canonical: `${SITE_URL}/oilfield-tanker-truck-accident-lawyer`,
@@ -126,13 +126,13 @@ export default function OilfieldTankerPage() {
       </section>
 <section className="py-10">
         <div className="mx-auto max-w-3xl px-4">
-          <h2 className="text-xl font-bold text-brand-navy">Related city pages</h2>
+          <h2 className="text-2xl font-bold text-brand-navy">Where these crashes happen</h2>
+          <p className="mt-4 text-gray-600">This Texas tanker truck accident lawyer page covers oilfield, refinery, and fuel hauler cases statewide. Tanker crashes cluster around the Permian Basin, the Houston Ship Channel, the Beaumont refineries, and the Corpus Christi port. These city pages cover the local roads and courts:</p>
           <div className="mt-4 flex flex-wrap gap-3">
             <Link href={routes.odessa} className="text-brand-red underline hover:text-brand-red-dark">Odessa oilfield truck accident lawyer</Link>
-            <Link href={routes.beaumont} className="text-brand-red underline hover:text-brand-red-dark">Beaumont tanker accident lawyer</Link>
-            <Link href={routes.corpusChristi} className="text-brand-red underline hover:text-brand-red-dark">Corpus Christi tanker accident lawyer</Link>
-            <Link href={routes.houston} className="text-brand-red underline hover:text-brand-red-dark">Houston Ship Channel truck accident lawyer</Link>
-            <Link href={routes.elPaso} className="text-brand-red underline hover:text-brand-red-dark">El Paso truck accident lawyer</Link>
+            <Link href={routes.houston} className="text-brand-red underline hover:text-brand-red-dark">Houston Ship Channel tanker truck accident lawyer</Link>
+            <Link href={routes.beaumont} className="text-brand-red underline hover:text-brand-red-dark">Beaumont tanker truck accident lawyer</Link>
+            <Link href={routes.corpusChristi} className="text-brand-red underline hover:text-brand-red-dark">Corpus Christi tanker truck accident lawyer</Link>
           </div>
         </div>
       </section>

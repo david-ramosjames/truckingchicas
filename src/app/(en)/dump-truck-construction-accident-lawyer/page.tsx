@@ -14,7 +14,7 @@ import PracticeExpandSections from "@/components/PracticeExpandSections";
 import FAQAccordion from "@/components/FAQAccordion";
 
 export const metadata: Metadata = {
-  title: "Dump Truck & Construction Vehicle Accident Lawyer in Texas",
+  title: { absolute: "Dump & Cement Truck Accident Lawyer | Texas" },
   description: "Injured by a dump truck or construction vehicle in Texas? We handle work-zone and heavy equipment crashes. Free consultation. No fee unless we win.",
   alternates: {
     canonical: `${SITE_URL}/dump-truck-construction-accident-lawyer`,
@@ -135,13 +135,13 @@ export default function DumpTruckPage() {
       </section>
 <section className="py-10">
         <div className="mx-auto max-w-3xl px-4">
-          <h2 className="text-xl font-bold text-brand-navy">Related city pages</h2>
+          <h2 className="text-2xl font-bold text-brand-navy">Where these crashes happen</h2>
+          <p className="mt-4 text-gray-600">Dump truck, cement mixer, and construction vehicle crashes in Texas show up wherever there is road work, new development, or a material yard. These city pages cover the local roads and courts:</p>
           <div className="mt-4 flex flex-wrap gap-3">
+            <Link href={routes.dallas} className="text-brand-red underline hover:text-brand-red-dark">Dallas and DFW dump and cement truck accident lawyer</Link>
             <Link href={routes.sanAntonio} className="text-brand-red underline hover:text-brand-red-dark">San Antonio dump truck accident lawyer</Link>
-            <Link href={routes.austin} className="text-brand-red underline hover:text-brand-red-dark">Austin truck accident lawyer</Link>
-            <Link href={routes.houston} className="text-brand-red underline hover:text-brand-red-dark">Houston truck accident lawyer</Link>
-            <Link href={routes.arlington} className="text-brand-red underline hover:text-brand-red-dark">Arlington truck accident lawyer</Link>
-            <Link href={routes.waco} className="text-brand-red underline hover:text-brand-red-dark">Waco truck accident lawyer</Link>
+            <Link href={routes.houston} className="text-brand-red underline hover:text-brand-red-dark">Houston dump truck accident lawyer</Link>
+            <Link href={routes.arlington} className="text-brand-red underline hover:text-brand-red-dark">Arlington dump truck accident lawyer</Link>
           </div>
         </div>
       </section>

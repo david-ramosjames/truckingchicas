@@ -19,9 +19,9 @@ import { localBusinessSchema, breadcrumbSchema, faqSchema } from "@/lib/schema";
 import { IMAGES } from "@/lib/images";
 
 export const metadata: Metadata = {
-  title: "Abogado de Accidentes de Camión en Texas",
+  title: { absolute: "Abogados de Accidentes de Camión y Tráiler en Texas" },
   description:
-    "¿Choque con un camión en Texas? Atendemos casos de tráiler, cisterna, volteo y reparto en todo el estado. Consulta gratis. No cobramos si no ganamos. Hablamos español.",
+    "¿Lo chocó un camión o tráiler en Texas? Abogados que hablan español. Consulta gratis y no cobramos si no ganamos. Casos en todo Texas.",
   alternates: {
     canonical: `${SITE_URL}/es/abogado-accidentes-de-camion`,
     languages: {

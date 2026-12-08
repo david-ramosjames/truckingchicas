@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { IMAGES } from "@/lib/images";
 import CityLawsuitSection from "@/components/CityLawsuitSection";
 import { getDictionary } from "@/dictionaries";
-import { SITE_URL, PHONE_NUMBER, PHONE_DISPLAY } from "@/lib/constants";
+import { SITE_URL, ROUTES, PHONE_NUMBER, PHONE_DISPLAY } from "@/lib/constants";
 import PageShell from "@/components/PageShell";
 import HeroSection from "@/components/HeroSection";
 import CTASection from "@/components/CTASection";
@@ -12,9 +13,9 @@ import NearbyAreas from "@/components/NearbyAreas";
 import JsonLd from "@/components/JsonLd";
 import { cityLegalServiceSchema, breadcrumbSchema, faqSchema } from "@/lib/schema";
 
-const ODESSA_TITLE = "Abogado de Accidentes de 18 Ruedas en Odessa | Trucking Chicas";
+const ODESSA_TITLE = "Abogados de Accidentes de Camión y Tráiler en Odessa";
 const ODESSA_DESCRIPTION =
-  "¿Choque con un camión petrolero o un tráiler en la I-20 o la US-385 en Odessa? Casos del Condado de Ector. Consulta gratis. No cobramos si no ganamos.";
+  "¿Lo chocó un camión o tráiler en Odessa? Abogados que hablan español. Consulta gratis y no cobramos si no ganamos. Casos en el Condado de Ector.";
 
 export const metadata: Metadata = {
   title: { absolute: ODESSA_TITLE },
@@ -38,14 +39,22 @@ export default function OdessaPageES() {
   const dict = getDictionary("es");
   const d = dict.cityPages.odessa;
   const cp = dict.cityPages;
+  const routes = ROUTES.es;
 
   return (
     <PageShell dict={dict} locale="es">
-      <JsonLd data={cityLegalServiceSchema("Odessa", "TX", "es")} />
+      <JsonLd data={cityLegalServiceSchema("Odessa", "TX", "es", "/es/abogado-accidentes-camion-odessa")} />
       <JsonLd data={breadcrumbSchema([{ name: "Inicio", url: "/es" }, { name: "Áreas que Servimos", url: "/es/areas-que-servimos" }, { name: "Odessa", url: "/es/abogado-accidentes-camion-odessa" }])} />
       <JsonLd data={faqSchema(d.faq)} />
 
       <HeroSection dict={dict} locale="es" headline={d.heroHeadline} subhead={d.heroSubhead} />
+
+      <section className="border-y border-gray-200 bg-brand-cream py-4">
+        <div className="mx-auto max-w-3xl px-4 text-center text-base font-semibold text-brand-navy">
+          Servimos Odessa y el Condado de Ector. Llame ahora:{" "}
+          <a href={`tel:+1${PHONE_NUMBER}`} className="underline hover:text-brand-red">{PHONE_DISPLAY}</a>
+        </div>
+      </section>
 
       {/* City photo */}
       <section className="py-12">
@@ -174,6 +183,13 @@ export default function OdessaPageES() {
       </section>
 
       {/* Áreas Cercanas */}
+      <section className="py-8">
+        <div className="mx-auto max-w-3xl px-4">
+          <p className="text-lg leading-relaxed text-gray-600">
+            ¿Su accidente fue en otra ciudad? Vea nuestros <Link href={routes.truckAccident} className="font-semibold text-brand-red underline">abogados de accidentes de camión en Texas</Link>.
+          </p>
+        </div>
+      </section>
       <NearbyAreas currentCity="odessa" locale="es" />
 
       {/* CTA Final */}

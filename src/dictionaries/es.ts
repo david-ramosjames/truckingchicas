@@ -173,11 +173,11 @@ const es: Dictionary = {
     ],
   },
   truckAccident: {
-    title: "Abogado de Accidentes de Camión en Texas",
-    metaTitle: "Abogado de Accidentes de Camión en Texas",
+    title: "Abogados de Accidentes de Camión y Tráiler en Texas",
+    metaTitle: "Abogados de Accidentes de Camión y Tráiler en Texas",
     metaDesc:
-      "¿Choque con un camión en Texas? Atendemos casos de tráiler, cisterna, volteo y reparto en todo el estado. Consulta gratis. No cobramos si no ganamos. Hablamos español.",
-    heroHeadline: "Abogados de Accidentes de Camión en Texas",
+      "¿Lo chocó un camión o tráiler en Texas? Abogados que hablan español. Consulta gratis y no cobramos si no ganamos. Casos en todo Texas.",
+    heroHeadline: "Abogados de Accidentes de Camión y Tráiler en Texas",
     heroSubhead:
       "¿Lo golpeó un tráiler, una cisterna, un camión de volteo o de reparto en Texas? Consulta gratis. No cobramos si no ganamos. Hablamos español.",
     intro: [
@@ -1184,10 +1184,10 @@ const es: Dictionary = {
       ],
     },
     odessa: {
-      heroHeadline: "Abogado de Accidentes de 18 Ruedas en Odessa",
-      heroSubhead: "¿Lo golpeó un camión petrolero o un tráiler en la I-20, la US-385 o la TX-191? Atendemos casos del Condado de Ector.",
+      heroHeadline: "Abogado de accidentes de camión en Odessa y Midland",
+      heroSubhead: "¿Lo golpeó un camión petrolero, un tráiler o una traila en la I-20, la US-385 o la TX-191? Atendemos casos de accidentes en campos petroleros y en las carreteras entre Odessa y Midland, y casos del Condado de Ector.",
       localTitle: "La I-20, la US-385 y los tribunales del Condado de Ector",
-      localContent: "Odessa está en la Cuenca Pérmica. Cisternas, camiones de arena y de agua, y transportes de equipo usan la I-20 por la ciudad, la US-385 hacia los campos petroleros y la TX-191 hacia Midland. Un choque dentro de Odessa es un caso del Condado de Ector y se presenta en los tribunales de distrito de Odessa.",
+      localContent: "Un abogado de accidentes de camión en Odessa trabaja en la Cuenca Pérmica, y muchos casos tienen que ver también con Midland, que queda sobre la misma ruta. Los accidentes en campos petroleros ocurren donde petroleros, cisternas, camiones de arena y de agua, y transportes de equipo usan la I-20 por la ciudad, la US-385 hacia los campos petroleros y la TX-191 hacia Midland. Un choque dentro de Odessa es un caso del Condado de Ector y se presenta en los tribunales de distrito de Odessa.",
       localDetails: [
         "La TX-191 corre entre Odessa y Midland, y los camiones petroleros la usan en las dos direcciones. La línea del condado queda a la mitad de ese recorrido. Un choque del lado de Odessa es un caso del Condado de Ector. Un choque del lado de Midland es un caso del Condado de Midland. El número de la carretera no cambia el tribunal.",
         "El Loop 338 lleva camiones alrededor de Odessa y hacia los patios en las orillas de la ciudad. Los caminos de arrendamiento al norte y al sur de la I-20 son vías de dos carriles con cisternas y camiones de equipo. Esos choques siguen siendo casos del Condado de Ector cuando ocurren en ese condado.",
@@ -1208,15 +1208,19 @@ const es: Dictionary = {
       truckTypes: [
         {
           title: "Accidentes de camión en la I-20 en Odessa",
-          body: "La I-20 es la ruta de camiones por Odessa. Los tráileres que cruzan el oeste de Texas la comparten con cisternas y camiones de arena que solo usan la interestatal por unas salidas. Un choque en la I-20 dentro de Odessa es un caso del Condado de Ector. La compañía tiene un registro electrónico, un expediente del conductor y una póliza comercial. Con esos registros se arma el reclamo.",
+          body: "La I-20 es la ruta de camiones por Odessa. Los tráileres, o trailas, que cruzan el oeste de Texas la comparten con cisternas y camiones de arena que solo usan la interestatal por unas salidas. Un choque en la I-20 dentro de Odessa es un caso del Condado de Ector. La compañía tiene un registro electrónico, un expediente del conductor y una póliza comercial. Con esos registros se arma el reclamo.",
         },
         {
-          title: "Accidentes de camiones petroleros en la US-385",
-          body: "La US-385 es la salida de Odessa hacia los campos petroleros. La usan cisternas, camiones de agua y de arena, y transportes de equipo, incluso en tramos de dos carriles donde un camión que rebasa se encuentra con el tráfico de frente. El conductor, la compañía y a veces el operador que fijó el horario pueden compartir la responsabilidad. Cuáles aplican depende de quién empleaba al conductor y quién controlaba el camión.",
+          title: "Accidentes de camiones petroleros y accidentes en campos petroleros en la US-385",
+          body: "La US-385 es la salida de Odessa hacia los campos petroleros. La usan cisternas, camiones de agua y de arena, y transportes de equipo, incluso en tramos de dos carriles donde un camión que rebasa se encuentra con el tráfico de frente. Muchos de esos vehículos son petroleros: camiones que mueven crudo, agua producida u otros líquidos del campo, y su peso y el movimiento del líquido dentro del tanque alargan la distancia de frenado. El conductor, la compañía, el operador del pozo y otros contratistas pueden compartir la responsabilidad. Cuáles aplican depende de quién empleaba al conductor, quién controlaba el camión y quién fijó el horario. Esa pregunta se aclara con los registros del camión, el reporte policial y los contratos del trabajo, antes de hablar con una aseguradora.",
         },
         {
           title: "La TX-191 y la línea del Condado de Midland",
           body: "Hay quien busca un abogado de Odessa después de un choque de camino a Midland. La TX-191 cruza la línea del condado. Si el choque fue en el Condado de Ector, la demanda se presenta en Odessa. Si fue en el Condado de Midland, se presenta en Midland. Las fotos, el reporte policial y el marcador de milla ubican el choque. No suponga que todo camión entre las dos ciudades es un caso de Odessa.",
+        },
+        {
+          title: "Accidentes en campos petroleros: caminos de arrendamiento, tráileres y trailas",
+          body: "Los accidentes en campos petroleros no siempre ocurren en una carretera con número. Muchos pasan en caminos de arrendamiento de dos carriles, en la entrada a una locación o en el cruce con una carretera del estado, donde un petrolero cargado, una cisterna o una traila de equipo se encuentra con las camionetas de las cuadrillas y con el tráfico local. Lo mismo vale para el tráiler de un camión de arena o de un transporte de tubería. Se investigan las horas de servicio del conductor, el mantenimiento, cómo iba sujeta la carga y qué compañía operaba el camión. Si usted estaba trabajando cuando lo golpearon, además del reclamo contra un tercero pueden aplicar reglas de compensación de trabajadores. Conviene hablar con un abogado antes de firmar cualquier papel. Esto es información general, no asesoría legal sobre su caso.",
         },
         {
           title: "Tribunales del Condado de Ector",
@@ -1224,10 +1228,11 @@ const es: Dictionary = {
         },
       ],
       faq: [
-        { q: "¿Qué debo hacer después de un accidente de camión en Odessa?", a: "Llame al 911, busque atención médica y fotografíe el camión, el nombre de la empresa, cualquier número del DOT y el número del remolque. No dé una declaración a la aseguradora." },
-        { q: "¿Dónde se presentan los casos de Odessa?", a: "Odessa está en el Condado de Ector. Las demandas por choques de camión se presentan en los tribunales de distrito del condado, en Odessa. Un choque del lado de Midland en la TX-191 es un caso del Condado de Midland." },
-        { q: "¿A quién se puede demandar después de un choque con un camión petrolero?", a: "Al conductor, a la compañía de camiones y a veces al operador de petróleo o gas u otro contratista. Cuáles aplican depende de quién empleaba al conductor y quién daba mantenimiento al camión." },
-        { q: "¿Cuánto tiempo tengo para presentar una demanda en Texas?", a: "Generalmente dos años contra una compañía privada. Un choque con un vehículo del gobierno puede exigir un aviso mucho antes. Esto es información general, no asesoría legal sobre su plazo." },
+        { q: "¿Quién lleva casos de accidentes de camión en Odessa?", a: "Trucking Chicas lleva casos de accidentes de camión en Odessa y todo el Condado de Ector, y también atiende choques de camiones petroleros y tráileres en la zona de Midland. Hablamos español, la consulta es gratis y no cobramos si no ganamos." },
+        { q: "¿Cómo elijo un abogado para un accidente de camión o tráiler en Odessa?", a: "Elija un abogado que haya manejado casos con camiones comerciales, conozca las reglas federales de transporte, hable su idioma y esté dispuesto a ir a juicio. Pregunte también cómo cobra: en un caso de lesiones no debería pagar nada por adelantado." },
+        { q: "¿Qué debo hacer después de un accidente en un campo petrolero o con un camión petrolero?", a: "Llame al 911, busque atención médica y fotografíe el camión, el nombre de la compañía, cualquier número del DOT y el número de la traila o del tráiler. No dé una declaración a la aseguradora de la compañía. El plazo general para demandar en Texas es de dos años contra una compañía privada." },
+        { q: "¿Mi caso se presenta en Odessa o en Midland?", a: "Depende del condado donde ocurrió el choque, no de la ciudad que le quede más cerca. Un choque en el Condado de Ector se presenta en los tribunales de distrito de Odessa, y uno en el Condado de Midland se presenta en Midland. La TX-191 cruza la línea entre los dos condados." },
+        { q: "¿A quién se puede demandar después de un choque con un camión petrolero?", a: "Se puede demandar al conductor, a la compañía de camiones y a veces al operador de petróleo o gas o a otro contratista. Cuáles aplican depende de quién empleaba al conductor y quién daba mantenimiento al camión." },
       ],
     },
     killeen: {
@@ -1390,10 +1395,10 @@ const es: Dictionary = {
       ],
     },
     austin: {
-      heroHeadline: "Abogado de Accidentes de 18 Ruedas en Austin",
-      heroSubhead: "¿Lo golpeó un tráiler en la I-35, la SH-130, la US-183 o la SH-71? Atendemos casos del Condado de Travis.",
+      heroHeadline: "Abogado de accidentes de camión en Austin",
+      heroSubhead: "¿Lo golpeó un camión o un tráiler en la I-35, la SH-130, la US-183 o la SH-71? Atendemos casos del Condado de Travis.",
       localTitle: "La I-35, la SH-130, la US-183 y los tribunales del Condado de Travis",
-      localContent: "El tráfico de camiones de Austin pasa por el centro de la ciudad en la I-35 y la rodea por la SH-130. La US-183 lleva camiones de reparto y de almacén en el norte, y la SH-71 con la US-290 lleva la carga hacia Houston, al este. Un choque dentro del Condado de Travis se presenta en los tribunales de distrito del condado, en Austin.",
+      localContent: "Un abogado de accidentes de camión en Austin trabaja con el tráfico de camiones que pasa por el centro de la ciudad en la I-35 y la rodea por la SH-130. La US-183 lleva camiones de reparto y de almacén en el norte, y la SH-71 con la US-290 lleva la carga hacia Houston, al este. Un choque dentro del Condado de Travis se presenta en los tribunales de distrito del condado, en Austin.",
       localDetails: [
         "La I-35 por el centro de Austin es un corredor en construcción. Los carriles se angostan, las salidas se acumulan y los camiones de 18 ruedas los comparten con el tráfico del centro. La SH-130 se construyó para sacar camiones de ese tramo. Es una autopista de cuota al este de la ciudad, con límite de 85 mph, y los camiones comerciales igual la usan a alta velocidad. La US-183, Research Boulevard, conecta los almacenes del norte de Austin con el resto de la ciudad. La SH-71 y la US-290 este se unen a la SH-130 y llevan carga hacia Houston.",
         "Round Rock y gran parte de la franja de almacenes de la I-35 al norte de Austin están en el Condado de Williamson. Un choque ahí es un caso de ese condado. Un choque en la I-35 dentro de Austin, o en el tramo de la SH-130 que pasa por el Condado de Travis, se queda en los tribunales de Travis, en Austin. El número de la carretera no elige el tribunal. La línea del condado sí.",
@@ -1425,22 +1430,47 @@ const es: Dictionary = {
           body: "La US-183 es donde el tráfico de almacenes y de reparto del norte de Austin se encuentra con Research Boulevard. La SH-71 y la US-290 este son la entrada y la salida de la carga de Houston, incluido el intercambio con la SH-130. No todos son camiones de 18 ruedas. Camiones de caja, cisternas y de reparto local usan las mismas salidas. La primera pregunta sigue siendo qué compañía empleaba al conductor y qué póliza aplica.",
         },
         {
+          title: "Accidentes de camiones de alquiler y de mudanza en Austin",
+          body: "Austin recibe mucha gente nueva y mucha mudanza, y eso pone camiones de alquiler en la I-35, la US-183 y la SH-71, a veces manejados por personas que no manejan un camión grande todos los días. Un camión de alquiler o de mudanza es un vehículo comercial pesado, con puntos ciegos amplios y una distancia de frenado larga. Después de un choque, la pregunta es quién responde: quien manejaba, la compañía de alquiler, la empresa de mudanzas que lo contrató o el dueño del camión, y qué póliza cubre a cada uno. Revisamos el contrato de renta, el mantenimiento del camión y cualquier registro del viaje antes de hablar con una aseguradora.",
+        },
+        {
+          title: "Accidentes de camiones de reparto en Austin",
+          body: "Las vans y los camiones de caja de reparto circulan todo el día por la US-183, la SH-71 y los vecindarios de Austin y de los suburbios. Se detienen en la banqueta, dan reversa en las entradas de las casas y cruzan carriles para llegar a la siguiente parada. Muchas rutas de entrega las operan contratistas, así que el nombre pintado en el camión no siempre es el de la compañía que empleaba al conductor. Identificamos la compañía, el contratista y la póliza que aplica para que el reclamo no rebote entre ellos. Un choque dentro del Condado de Travis se presenta en los tribunales de distrito, en Austin.",
+        },
+        {
+          title: "Choques tipo navaja con tráileres en Austin",
+          body: "Un choque tipo navaja (jackknife) ocurre cuando el tráiler se dobla contra la cabina y se atraviesa en varios carriles. En la I-35, el tráfico que se detiene de golpe por la construcción puede obligar a un camión a frenar fuerte y perder el control del remolque. En la SH-130, la velocidad empeora el resultado. Frenos desajustados, un remolque cargado de forma despareja o ir demasiado rápido para un pavimento mojado son causas que se investigan. El registro electrónico, el expediente de mantenimiento y las fotos del lugar ayudan a mostrar qué pasó.",
+        },
+        {
+          title: "Choques por alcance trasero con camiones en Austin",
+          body: "Un camión que no alcanza a frenar y choca por detrás contra autos detenidos es uno de los choques más graves en la I-35 de Austin. Un tráiler cargado necesita mucha más distancia para detenerse que un auto, y si el conductor iba distraído, cansado o muy pegado al vehículo de adelante, el golpe puede aplastar el auto. La compañía debe guardar las horas de servicio y los datos del camión, y pedimos esos registros pronto. Esto aplica igual a camiones de 18 ruedas que a camiones de caja o de reparto.",
+        },
+        {
+          title: "Falla de frenos en camiones y tráileres en Austin",
+          body: "Los frenos de un camión comercial se inspeccionan y se mantienen bajo reglas federales, y eso es distinto de un freno gastado en un auto. Si un camión no frenó, el caso no termina con el conductor: puede incluir a la compañía que no dio mantenimiento, al taller que lo reparó o al fabricante de una pieza defectuosa. Pedimos los registros de inspección y de reparación, y el camión debe conservarse antes de que lo reparen o lo vendan. Una falla de frenos es una de las primeras cosas que se revisan después de un alcance trasero o de un choque tipo navaja.",
+        },
+        {
+          title: "Abogado de accidentes de camión cerca de Pflugerville",
+          body: "Atendemos choques de camiones en Pflugerville y en el noreste de Austin, donde la SH-130 y la SH-45 llevan carga y reparto cerca de almacenes y vecindarios nuevos. Pflugerville está sobre todo en el Condado de Travis, con una parte en el Condado de Williamson. Si el choque ocurrió en el lado de Travis, el caso se presenta en los tribunales de distrito de Austin. Si ocurrió en el lado de Williamson, es un caso de ese condado. Las fotos, el reporte policial y el marcador de milla ubican el choque.",
+        },
+        {
           title: "Tribunales del Condado de Travis",
           body: "Austin es la cabecera del Condado de Travis. Las demandas por lesiones de camión en la ciudad se presentan en los tribunales de distrito del condado, en Austin. Un tribunal municipal atiende faltas de la ciudad. Un reclamo grave contra una compañía de camiones es un caso civil en un tribunal de distrito. Un choque en Round Rock es un caso del Condado de Williamson, aunque las personas involucradas vivan en Austin.",
         },
       ],
       faq: [
-        { q: "¿Qué debo hacer después de un accidente de camión en Austin?", a: "Llame al 911, busque atención médica y fotografíe el camión, el nombre de la empresa y el número del remolque. No dé una declaración a la aseguradora. Llame a un abogado para que se conserve el registro electrónico." },
-        { q: "¿Dónde se presentan los casos de Austin?", a: "Un choque dentro de Austin es un caso del Condado de Travis. Las demandas se presentan en los tribunales de distrito del condado, en Austin. Un choque en Round Rock es un caso del Condado de Williamson." },
-        { q: "¿A quién se puede demandar después de un choque con un tráiler?", a: "Al conductor, a la compañía de camiones y a veces a un intermediario, a quien cargó el remolque o a un taller de mantenimiento. Cuáles aplican depende de quién empleaba al conductor y quién daba mantenimiento al camión." },
-        { q: "¿Cuánto tiempo tengo para presentar una demanda en Texas?", a: "Generalmente dos años contra una compañía privada. Un choque con un vehículo del gobierno puede exigir un aviso mucho antes. Esto es información general, no asesoría legal sobre su plazo." },
+        { q: "¿Quién lleva casos de accidentes de camión en Austin?", a: "Trucking Chicas lleva casos de accidentes de camión en Austin y todo el Condado de Travis. Hablamos español, la consulta es gratis y no cobramos si no ganamos." },
+        { q: "¿Cómo elijo un abogado de accidentes de camión en Austin?", a: "Elija un abogado que haya manejado casos con camiones comerciales, conozca las reglas federales de transporte, hable su idioma y esté dispuesto a ir a juicio. Pregunte también cómo cobra: en un caso de lesiones no debería pagar nada por adelantado." },
+        { q: "¿Qué hago después de un choque con un camión o tráiler en Austin?", a: "Llame al 911, busque atención médica y fotografíe el camión, el nombre de la empresa y el número del remolque. No dé una declaración a la aseguradora de la compañía. Luego llame a un abogado para que se conserve el registro electrónico del camión." },
+        { q: "¿Dónde se presentan los casos de accidentes de camión en Austin?", a: "Un choque dentro de Austin es un caso del Condado de Travis y se presenta en los tribunales de distrito del condado, en Austin. Un choque en Round Rock es un caso del Condado de Williamson, aunque las personas involucradas vivan en Austin." },
+        { q: "¿Cuánto tiempo tengo para presentar una demanda por un accidente de camión en Texas?", a: "El plazo general para demandar en Texas es de dos años contra una compañía privada. Un choque con un vehículo del gobierno puede exigir un aviso mucho antes. Esto es información general, no asesoría legal sobre su plazo." },
       ],
     },
     sanAntonio: {
-      heroHeadline: "Abogados de Accidentes de 18 Ruedas y Tráiler en San Antonio.",
+      heroHeadline: "Abogado de accidentes de camión en San Antonio",
       heroSubhead: "¿Le golpeó un camión de 18 ruedas, un tráiler, un camión de volteo, una mezcladora de cemento o un camión de reparto en San Antonio? Presentamos los casos graves en los tribunales de distrito del Condado de Bexar.",
       localTitle: "Los Corredores de Carga de San Antonio, con Cifras del Condado de Bexar",
-      localContent: "San Antonio es el extremo interior del corredor de carga Laredo–San Antonio. La I-35 lleva camiones de 18 ruedas y tráileres entre la frontera y el resto del país, y ese tráfico se mezcla con autos locales en la I-10, el Loop 410, el Loop 1604 y la US-281. Cuando uno de esos camiones causa un choque aquí, la demanda se presenta en los tribunales de distrito del Condado de Bexar, en el centro de San Antonio.",
+      localContent: "Un abogado de accidentes de camión en San Antonio trabaja en el extremo interior del corredor de carga Laredo–San Antonio. La I-35 lleva camiones de 18 ruedas y tráileres entre la frontera y el resto del país, y ese tráfico se mezcla con autos locales en la I-10, el Loop 410, el Loop 1604 y la US-281. Cuando uno de esos camiones causa un choque aquí, la demanda se presenta en los tribunales de distrito del Condado de Bexar, en el centro de San Antonio.",
       localDetails: [
         "Estas cifras son del Condado de Bexar, no un promedio de todo Texas. El Sistema de Información de Registros de Choques (CRIS) de TxDOT registró 2,684 choques con vehículos comerciales en el Condado de Bexar en 2024, incluidos 18 choques fatales y 18 muertes. En 2023 el mismo informe contó 2,460 choques con vehículos comerciales, 13 choques fatales y 14 muertes. Los datos salen de los reportes de oficiales de paz procesados por TxDOT.",
       ],
@@ -1487,12 +1517,17 @@ const es: Dictionary = {
           title: "Accidentes de Camiones de Caja en San Antonio",
           body: "Los camiones de caja mueven carga local que no parece un camión de 18 ruedas: muebles, electrodomésticos, materiales de construcción y camiones de mudanza rentados en el Loop 410 y en las avenidas. Muchos pesan menos de 26,001 libras, así que el conductor puede no tener CDL y los límites del seguro pueden ser más bajos que los de una compañía interestatal. Aun así pesan varias toneladas más que un auto. Revisamos el peso registrado, la compañía y cualquier contrato de renta, porque el nombre pintado en la caja no siempre es la compañía que aseguró el camión.",
         },
+        {
+          title: "Cómo elegir un abogado de accidentes de camión en San Antonio",
+          body: "Antes de contratar a un despacho, conviene preguntar cuatro cosas: (1) si tiene experiencia con las reglas federales de transporte, como horas de servicio, registros electrónicos y mantenimiento; (2) si tiene un equipo que hable español, para que usted entienda cada paso de su caso; (3) si está dispuesto a ir a juicio cuando la aseguradora no ofrece un trato justo; y (4) si usted no paga honorarios a menos que gane. Haga esas preguntas por teléfono antes de firmar.",
+        },
       ],
       faq: [
-        { q: "¿Qué debo hacer después de un accidente de 18 ruedas o tráiler en San Antonio?", a: "Póngase a salvo, llame al 911, busque atención médica y no dé una declaración a la aseguradora de la compañía de camiones. Fotografíe el camión, el número del remolque y el nombre de la empresa. Luego llame a un abogado para que se conserven el registro electrónico y los demás documentos." },
+        { q: "¿Quién lleva casos de accidentes de camión en San Antonio?", a: "Trucking Chicas lleva casos de accidentes de camión en San Antonio y todo el Condado de Bexar. Hablamos español, la consulta es gratis y no cobramos si no ganamos." },
+        { q: "¿Cómo elijo un abogado de accidentes de camión en San Antonio?", a: "Elija un abogado con experiencia en las reglas federales de transporte, un equipo que hable español, disposición a ir a juicio y honorarios que solo se cobren si usted gana. Verifique esas cuatro cosas antes de firmar con cualquier despacho." },
+        { q: "¿Qué debo hacer después de un accidente de 18 ruedas o tráiler en San Antonio?", a: "Póngase a salvo, llame al 911, busque atención médica y no dé una declaración a la aseguradora de la compañía de camiones. Fotografíe el camión, el número del remolque y el nombre de la empresa. Luego llame a un abogado para que se conserven el registro electrónico y los demás documentos. El plazo general para demandar en Texas es de dos años, pero los registros de la compañía pueden perderse en semanas." },
         { q: "¿Dónde se presentan los casos de accidentes de camión en San Antonio?", a: "Las demandas por choques de camión en San Antonio se presentan en los tribunales de distrito del Condado de Bexar. Esos tribunales están en el centro de San Antonio y conocen casos civiles de lesiones, incluidos los reclamos contra compañías interestatales." },
         { q: "¿Quién es responsable en un choque con un camión de volteo o de cemento?", a: "El conductor, la compañía de camiones, la planta o el banco de material, y el contratista que pidió la carga pueden compartir la responsabilidad. Cuáles aplican depende de quién empleaba al conductor y quién daba mantenimiento al camión." },
-        { q: "¿Cuánto tiempo tengo para presentar un reclamo?", a: "El plazo para demandar en Texas es generalmente de dos años, pero los registros de la compañía pueden perderse en semanas. Actuar pronto le da mejor oportunidad al caso. Esto es información general, no asesoría legal sobre su plazo." },
       ],
     },
     fortWorth: {
@@ -1543,10 +1578,10 @@ const es: Dictionary = {
       ],
     },
     elPaso: {
-      heroHeadline: "Abogado de Accidentes de 18 Ruedas en El Paso",
-      heroSubhead: "¿Lo golpeó un tráiler en la I-10 o un camión que salía de BOTA o Zaragoza? Atendemos casos del Condado de El Paso.",
+      heroHeadline: "Abogado de accidentes de camión en El Paso",
+      heroSubhead: "¿Lo golpeó un camión o un tráiler en la I-10, o uno que salía de BOTA o Zaragoza? Atendemos casos del Condado de El Paso.",
       localTitle: "La I-10, los puentes fronterizos y los tribunales del Condado de El Paso",
-      localContent: "El Paso es donde la carga de costa a costa de la I-10 se encuentra con los camiones transfronterizos del Bridge of the Americas y del puerto de Zaragoza. Fort Bliss agrega tráfico militar en la US-54. Un choque dentro de El Paso es un caso del Condado de El Paso y se presenta en los tribunales de distrito del condado, en El Paso.",
+      localContent: "Un abogado de accidentes de camión en El Paso trabaja donde la carga de costa a costa de la I-10 se encuentra con los camiones transfronterizos del Bridge of the Americas y del puerto de Zaragoza. Fort Bliss agrega tráfico militar en la US-54. Un choque dentro de El Paso es un caso del Condado de El Paso y se presenta en los tribunales de distrito del condado, en El Paso.",
       localDetails: [
         "BOTA y Zaragoza envían camiones al Loop 375 y a Paisano Drive antes de llegar a la I-10. El viento del desierto y las tormentas de polvo hacen más difícil mantener un remolque alto en el carril. Un choque con una compañía transfronteriza sigue siendo un caso civil de Texas cuando ocurre en el Condado de El Paso.",
         "Un choque con un vehículo militar u otro del gobierno puede exigir un aviso por escrito mucho antes que el plazo usual de dos años. Esa distinción hay que aclararla antes de hablar con una aseguradora. Esto es información general, no asesoría legal sobre su reclamo.",
@@ -1578,15 +1613,28 @@ const es: Dictionary = {
           body: "La US-54 lleva logística militar alrededor de Fort Bliss. Un choque con una compañía privada en esas vías sigue siendo un caso civil del Condado de El Paso. Un choque con un vehículo militar u otro del gobierno puede seguir otras reglas y un plazo de aviso mucho más corto. Hable con un abogado antes de que pase ese plazo.",
         },
         {
+          title: "Accidentes de autobús en El Paso",
+          body: "Autobuses de pasajeros, de turismo, de transporte contratado y escolares usan la I-10, la US-54 y las vías hacia los puentes. Un choque con un autobús puede lesionar a muchos pasajeros a la vez, además de a quienes iban en otros vehículos. La compañía del autobús tiene un expediente del conductor, registros de mantenimiento y una póliza comercial. Si el autobús es del gobierno, como uno de transporte público o escolar, puede aplicar un plazo de aviso mucho más corto que los dos años usuales. Aclaramos quién operaba el autobús y qué póliza aplica antes de hablar con una aseguradora.",
+        },
+        {
+          title: "Accidentes de camiones de reparto en El Paso",
+          body: "Las vans y los camiones de caja de reparto recorren la I-10, la US-54 y los vecindarios de El Paso todos los días. Se detienen en la banqueta, dan reversa y cruzan carriles para llegar a la siguiente parada. Muchas rutas las operan contratistas, así que el nombre en la puerta puede no ser el de la compañía que empleaba al conductor. Identificamos la compañía y la póliza que aplica antes de que el choque se trate como un daño menor. Un choque dentro del Condado de El Paso se presenta en los tribunales de distrito, en El Paso.",
+        },
+        {
+          title: "Accidentes de camiones de carga en El Paso",
+          body: "Los camiones de carga y de caja mueven mercancía entre bodegas, comercios y los puentes de El Paso. Muchos pesan menos de 26,001 libras, así que el conductor puede no tener licencia comercial y los límites del seguro pueden ser más bajos que los de una compañía interestatal. Aun así pesan varias toneladas más que un auto. Revisamos el peso registrado, la compañía y cualquier contrato de renta, porque el nombre pintado en la caja no siempre es la compañía que aseguró el camión.",
+        },
+        {
           title: "Tribunales del Condado de El Paso",
           body: "El Paso es la cabecera del Condado de El Paso. Las demandas por lesiones de camión en la ciudad se presentan en los tribunales de distrito del condado, en El Paso. El tribunal municipal es para faltas de la ciudad. Un reclamo grave contra una compañía de camiones es un caso civil en un tribunal de distrito.",
         },
       ],
       faq: [
-        { q: "¿Qué debo hacer después de un accidente de camión en El Paso?", a: "Llame al 911, busque atención médica y fotografíe el camión, el nombre de la empresa y el número del remolque. No dé una declaración a la aseguradora." },
-        { q: "¿Dónde se presentan los casos de El Paso?", a: "El Paso está en el Condado de El Paso. Las demandas por choques de camión se presentan en los tribunales de distrito del condado, en El Paso." },
-        { q: "¿Puedo demandar a una compañía transfronteriza?", a: "Si el choque ocurrió en Texas, la compañía y sus agentes en EE. UU. pueden ser demandados bajo la ley de Texas. Cuáles aplican depende de quién empleaba al conductor y quién controlaba el camión." },
-        { q: "¿Cuánto tiempo tengo para presentar una demanda en Texas?", a: "Generalmente dos años contra una compañía privada. Un choque con un vehículo del gobierno puede exigir un aviso mucho antes. Esto es información general, no asesoría legal sobre su plazo." },
+        { q: "¿Quién lleva casos de accidentes de camión en El Paso?", a: "Trucking Chicas lleva casos de accidentes de camión en El Paso y todo el Condado de El Paso. Hablamos español, la consulta es gratis y no cobramos si no ganamos." },
+        { q: "¿Cómo elijo un abogado de accidentes de camión en El Paso?", a: "Elija un abogado que haya manejado casos con camiones comerciales, conozca las reglas federales de transporte, hable su idioma y esté dispuesto a ir a juicio. Pregunte también cómo cobra: en un caso de lesiones no debería pagar nada por adelantado." },
+        { q: "¿Qué hago después de un choque con un camión o tráiler en El Paso?", a: "Llame al 911, busque atención médica y fotografíe el camión, el nombre de la empresa y el número del remolque. No dé una declaración a la aseguradora. El plazo general para demandar en Texas es de dos años contra una compañía privada, y un choque con un vehículo del gobierno puede exigir un aviso mucho antes." },
+        { q: "¿Dónde se presentan los casos de accidentes de camión en El Paso?", a: "El Paso está en el Condado de El Paso, y las demandas por choques de camión se presentan en los tribunales de distrito del condado, en El Paso." },
+        { q: "¿Puedo demandar a una compañía transfronteriza?", a: "Sí, si el choque ocurrió en Texas, la compañía y sus agentes en EE. UU. pueden ser demandados bajo la ley de Texas. Cuáles aplican depende de quién empleaba al conductor y quién controlaba el camión." },
       ],
     },
     arlington: {
@@ -1629,10 +1677,10 @@ const es: Dictionary = {
       ],
     },
     corpusChristi: {
-      heroHeadline: "Abogado de Accidentes de Tráiler en Corpus Christi, TX",
-      heroSubhead: "¿Choque con un tráiler, un camión cisterna o de volteo cerca del puerto o las refinerías? Consulta gratis. No cobramos si no ganamos.",
+      heroHeadline: "Abogado de accidentes de camión en Corpus Christi",
+      heroSubhead: "¿Choque con un camión, un tráiler, una cisterna o un camión de volteo cerca del puerto o las refinerías? Consulta gratis. No cobramos si no ganamos.",
       localTitle: "Tráileres, Cisternas y el Puerto de Corpus Christi",
-      localContent: "En Corpus Christi la búsqueda suele ser por un choque de tráiler o de 18 ruedas, no solo por un camión. La I-37, el Harbor Bridge y la SH-358 (South Padre Island Drive) mueven tráileres entre el Puerto de Corpus Christi, Refinery Row y el interior del estado. Un choque con uno de esos vehículos no se parece a un choque de auto. Las demandas por lesiones se presentan en los tribunales del Condado de Nueces, en Corpus Christi.",
+      localContent: "Un abogado de accidentes de camión en Corpus Christi atiende choques con camiones y tráileres de todo tipo: cisternas, cajas secas, volteos y plataformas. La I-37, el Harbor Bridge y la SH-358 (South Padre Island Drive) mueven tráileres entre el Puerto de Corpus Christi, Refinery Row y el interior del estado. Un choque con uno de esos vehículos no se parece a un choque de auto. Las demandas por lesiones se presentan en los tribunales del Condado de Nueces, en Corpus Christi.",
       localDetails: [
         "Las vías que importan son locales. La I-37 trae la carga desde San Antonio. El Harbor Bridge y la US-181 la cruzan sobre el canal. La SH-358, South Padre Island Drive, es la franja comercial donde los camiones del puerto se mezclan con el tráfico de todos los días. El viento del Golfo en el puente y en la calzada hacia Flour Bluff hace más difícil mantener en el carril una cisterna alta.",
       ],
@@ -1642,8 +1690,8 @@ const es: Dictionary = {
           body: "El camión cisterna es el que más peso tiene en esta página, porque Corpus Christi vive del puerto y de las refinerías. El Puerto de Corpus Christi mueve petróleo y productos químicos, y Refinery Row, entre la ciudad y Portland, llena la I-37, el Harbor Bridge y la US-181 de cisternas. Una cisterna cargada pesa mucho más que un tráiler de caja, el líquido se mueve dentro del tanque en cada frenada, y una volcadura puede derramar combustible o un químico sobre la carretera. Esas cargas llevan placas de materiales peligrosos. Después de un choque conviene fotografiar la placa, el nombre de la compañía y el número del tanque, sin acercarse al derrame. La compañía, la planta que cargó el producto y a veces quien contrató el viaje pueden compartir la responsabilidad. El viento del Golfo en el Harbor Bridge empeora el control de un tanque alto. Un choque con cisterna en Corpus Christi se investiga como caso de vehículo comercial: horas de servicio, mantenimiento del tanque, si la carga iba bien sujeta y si el conductor tenía la licencia para ese material.",
         },
         {
-          title: "Choques con Tráileres y 18 Ruedas en Corpus Christi",
-          body: "La misma búsqueda también se hace por un choque de tráiler o de 18 ruedas. Son las cajas secas y los contenedores de la I-37 y del Harbor Bridge, que mueven carga entre el puerto y el resto de Texas. Un caso de 18 ruedas se decide con el registro de la compañía, el expediente del conductor y la póliza, no con un reclamo de auto. Las demandas por lesiones graves se presentan en el Condado de Nueces.",
+          title: "Choques con Camiones, Tráileres y 18 Ruedas en Corpus Christi",
+          body: "Las cajas secas, los contenedores y los tractocamiones de 18 ruedas recorren la I-37 y el Harbor Bridge, y mueven carga entre el puerto y el resto de Texas. Un caso de 18 ruedas se decide con el registro de la compañía, el expediente del conductor y la póliza, no con un reclamo de auto. Las demandas por lesiones graves se presentan en el Condado de Nueces.",
         },
         {
           title: "Choques con Camiones de Volteo en Corpus Christi",
@@ -1676,10 +1724,11 @@ const es: Dictionary = {
         "Calallen / I-37 Norte, corredor de paradas de camiones y área de carga",
       ],
       faq: [
-        { q: "¿Qué debo hacer después de un accidente de camión en Corpus Christi?", a: "Póngase a salvo, llame al 911, busque atención médica y trate de fotografiar cualquier placa de materiales peligrosos." },
-        { q: "¿Son responsables las compañías petroquímicas de camiones?", a: "Sí. Deben seguir regulaciones estrictas federales y estatales. Cuando cortan esquinas, son totalmente responsables." },
-        { q: "¿Cuánto tiempo tengo para presentar un reclamo?", a: "Generalmente dos años en Texas. Para casos con materiales peligrosos, pueden aplicar plazos diferentes." },
-        { q: "¿Qué pasa si el conductor era de otro estado?", a: "Puede presentar su reclamo en Texas. Manejamos casos con compañías de camiones de otros estados." },
+        { q: "¿Quién lleva casos de accidentes de camión en Corpus Christi?", a: "Trucking Chicas lleva casos de accidentes de camión en Corpus Christi y todo el Condado de Nueces. Hablamos español, la consulta es gratis y no cobramos si no ganamos." },
+        { q: "¿Cómo elijo un abogado de accidentes de camión en Corpus Christi?", a: "Elija un abogado que haya manejado casos con camiones comerciales, conozca las reglas federales de transporte, hable su idioma y esté dispuesto a ir a juicio. Pregunte también cómo cobra: en un caso de lesiones no debería pagar nada por adelantado." },
+        { q: "¿Qué debo hacer después de un accidente de camión en Corpus Christi?", a: "Póngase a salvo, llame al 911, busque atención médica y trate de fotografiar cualquier placa de materiales peligrosos sin acercarse a un derrame. Fotografíe también el nombre de la compañía y el número del tanque o del remolque. El plazo general para demandar en Texas es de dos años contra una compañía privada." },
+        { q: "¿Dónde se presentan los casos de accidentes de camión en Corpus Christi?", a: "Corpus Christi está en el Condado de Nueces, y las demandas por lesiones de choques de camión se presentan en los tribunales del condado, en Corpus Christi." },
+        { q: "¿Es responsable una compañía petroquímica de camiones después de un choque?", a: "Una compañía de camiones petroquímicos que causa un choque puede ser responsable. Las cisternas y las cargas peligrosas están sujetas a reglas federales y estatales, y quién responde depende de quién empleaba al conductor, quién cargó el producto y quién daba mantenimiento al tanque." },
       ],
     },
     plano: {

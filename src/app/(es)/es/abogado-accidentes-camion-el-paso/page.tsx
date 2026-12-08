@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { getDictionary } from "@/dictionaries";
 import { SITE_URL, ROUTES, PHONE_NUMBER, PHONE_DISPLAY } from "@/lib/constants";
 import PageShell from "@/components/PageShell";
@@ -12,9 +13,9 @@ import { cityLegalServiceSchema, breadcrumbSchema, faqSchema } from "@/lib/schem
 import { IMAGES } from "@/lib/images";
 import CityLawsuitSection from "@/components/CityLawsuitSection";
 
-const EL_PASO_TITLE = "Abogado de Tráiler en El Paso | Consulta Gratis";
+const EL_PASO_TITLE = "Abogados de Accidentes de Camión y Tráiler en El Paso";
 const EL_PASO_DESCRIPTION =
-  "Hablamos español. Consulta gratis si un tráiler lo chocó en El Paso. No cobramos si no ganamos.";
+  "¿Lo chocó un camión o tráiler en El Paso? Abogados que hablan español. Consulta gratis y no cobramos si no ganamos. Casos en el Condado de El Paso.";
 
 export const metadata: Metadata = {
   title: { absolute: EL_PASO_TITLE },
@@ -42,10 +43,17 @@ export default function ElPasoPageES() {
 
   return (
     <PageShell dict={dict} locale="es">
-      <JsonLd data={cityLegalServiceSchema("El Paso", "TX", "es")} />
+      <JsonLd data={cityLegalServiceSchema("El Paso", "TX", "es", "/es/abogado-accidentes-camion-el-paso")} />
       <JsonLd data={breadcrumbSchema([{ name: "Inicio", url: "/es" }, { name: "Áreas que Servimos", url: "/es/areas-que-servimos" }, { name: "El Paso", url: "/es/abogado-accidentes-camion-el-paso" }])} />
       <JsonLd data={faqSchema(d.faq)} />
       <HeroSection dict={dict} locale="es" headline={d.heroHeadline} subhead={d.heroSubhead} />
+
+      <section className="border-y border-gray-200 bg-brand-cream py-4">
+        <div className="mx-auto max-w-3xl px-4 text-center text-base font-semibold text-brand-navy">
+          Servimos El Paso y el Condado de El Paso. Llame ahora:{" "}
+          <a href={`tel:+1${PHONE_NUMBER}`} className="underline hover:text-brand-red">{PHONE_DISPLAY}</a>
+        </div>
+      </section>
 
       <section className="py-12">
         <div className="mx-auto max-w-3xl px-4 flex justify-center">
@@ -114,6 +122,13 @@ export default function ElPasoPageES() {
       <CTASection dict={dict} locale="es" variant="dark" />
       <section className="py-16"><div className="mx-auto max-w-6xl px-4"><h2 className="text-center text-3xl font-bold text-brand-navy">{cp.whyUsTitle}</h2><div className="mt-10 grid gap-6 sm:grid-cols-2">{cp.whyUsItems.map((item) => (<div key={item.title} className="card-lift rounded-xl bg-white p-6 shadow-md"><h3 className="text-lg font-bold text-brand-navy">{item.title}</h3><p className="mt-2 text-sm leading-relaxed text-gray-600">{item.desc}</p></div>))}</div></div></section>
       <section className="bg-gray-50 py-16"><div className="mx-auto max-w-3xl px-4"><h2 className="text-center text-3xl font-bold text-brand-navy">Preguntas Frecuentes: El Paso</h2><div className="mt-10"><FAQAccordion items={d.faq} /></div></div></section>
+      <section className="py-8">
+        <div className="mx-auto max-w-3xl px-4">
+          <p className="text-lg leading-relaxed text-gray-600">
+            ¿Su accidente fue en otra ciudad? Vea nuestros <Link href={routes.truckAccident} className="font-semibold text-brand-red underline">abogados de accidentes de camión en Texas</Link>.
+          </p>
+        </div>
+      </section>
       <NearbyAreas currentCity="elPaso" locale="es" />
       <section className="bg-brand-cream py-16"><div className="mx-auto max-w-3xl px-4 text-center"><h2 className="text-3xl font-bold text-brand-navy">{cp.finalCtaHeading}</h2><p className="mt-4 text-lg text-gray-600">{cp.finalCtaSubhead}</p><div className="mt-8"><a href={`tel:+1${PHONE_NUMBER}`} className="btn-lift btn-glow-coral inline-flex items-center gap-3 rounded-xl bg-brand-red px-10 py-4 text-lg font-bold text-white shadow-lg transition-colors hover:bg-brand-red-light"><svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" /></svg>Llame Ahora: {PHONE_DISPLAY}</a></div><p className="mt-4 text-sm text-gray-500">{dict.cta.microcopy}</p></div></section>
     </PageShell>

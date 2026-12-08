@@ -419,7 +419,14 @@ export default function HomePageES() {
               </Link>
             ))}
           </div>
-          <p className="mx-auto mt-8 max-w-2xl text-center text-gray-300">
+          <p className="mx-auto mt-8 max-w-2xl text-center text-lg font-semibold text-white">
+            ¿Su accidente fue en otra parte de Texas? Vea nuestros{" "}
+            <Link href={routes.truckAccident} className="underline decoration-brand-coral underline-offset-2 hover:text-brand-coral">
+              abogados de accidentes de camión en Texas
+            </Link>
+            .
+          </p>
+          <p className="mx-auto mt-6 max-w-2xl text-center text-gray-300">
             ¿Le golpeó un camión de 18 ruedas o un tráiler en el Condado de Bexar? Hable con un{" "}
             <Link href={routes.sanAntonio} className="font-semibold text-white underline decoration-white/40 underline-offset-2 hover:text-brand-coral">
               abogado de accidentes de 18 ruedas en San Antonio
