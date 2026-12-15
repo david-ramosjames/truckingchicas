@@ -22,6 +22,8 @@ export const IMAGES = {
   cities: {
     odessa: "https://res.cloudinary.com/dmmxuoa3p/image/upload/q_auto/f_auto/v1786477110/Odessa-city_iqknpm.png",
     beaumont: "https://res.cloudinary.com/dmmxuoa3p/image/upload/q_auto/f_auto/v1786477111/Beaumont-city_d3uuil.png",
+    // TODO: replace with a dedicated East Texas asset (temporarily reuses Beaumont).
+    eastTexas: "https://res.cloudinary.com/dmmxuoa3p/image/upload/q_auto/f_auto/v1786477111/Beaumont-city_d3uuil.png",
     waco: "https://res.cloudinary.com/dmmxuoa3p/image/upload/q_auto/f_auto/v1786477110/Waco-city_nvinle.png",
     laredo: "https://res.cloudinary.com/dmmxuoa3p/image/upload/q_auto/f_auto/v1786477110/Laredo-city_rg9ndd.png",
     killeen: "https://res.cloudinary.com/dmmxuoa3p/image/upload/q_auto/f_auto/v1786477110/Killeen-city_wxjdzi.png",
@@ -41,6 +43,8 @@ export const IMAGES = {
   maps: {
     odessa: "https://res.cloudinary.com/dmmxuoa3p/image/upload/q_auto/f_auto/v1786479609/Odessa-map_cn3lyq.png",
     beaumont: "https://res.cloudinary.com/dmmxuoa3p/image/upload/q_auto/f_auto/v1786479609/Beaumont-map_ecin5k.png",
+    // TODO: replace with a dedicated East Texas map (temporarily reuses Beaumont).
+    eastTexas: "https://res.cloudinary.com/dmmxuoa3p/image/upload/q_auto/f_auto/v1786479609/Beaumont-map_ecin5k.png",
     waco: "https://res.cloudinary.com/dmmxuoa3p/image/upload/q_auto/f_auto/v1786479610/waco-map_u0h6tb.png",
     laredo: "https://res.cloudinary.com/dmmxuoa3p/image/upload/q_auto/f_auto/v1786479611/laredo-map_o2teyj.png",
     killeen: "https://res.cloudinary.com/dmmxuoa3p/image/upload/q_auto/f_auto/v1786479609/Killeen-map_yyjspf.png",

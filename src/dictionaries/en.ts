@@ -295,8 +295,8 @@ const en = {
       },
       {
         name: "US-59 / I-69",
-        where: "The Rio Grande Valley to Corpus Christi and Houston",
-        cities: ["mcallen", "corpusChristi", "houston"] as const,
+        where: "The Rio Grande Valley to Corpus Christi, Houston and East Texas",
+        cities: ["mcallen", "corpusChristi", "houston", "eastTexas"] as const,
       },
       {
         name: "US-75",
@@ -373,12 +373,16 @@ const en = {
         cities: ["houston", "beaumont"] as const,
       },
       {
+        name: "East Texas (Crockett, Lufkin, Nacogdoches)",
+        cities: ["eastTexas"] as const,
+      },
+      {
         name: "West Texas",
         cities: ["elPaso", "odessa", "lubbock"] as const,
       },
     ],
     citiesFootnote:
-      "Don't see your city? We take truck cases anywhere in Texas, including smaller towns like San Marcos, Round Rock, Copperas Cove, Midland, Edinburg and Lufkin.",
+      "Don't see your city? We take truck cases anywhere in Texas, including smaller towns like San Marcos, Round Rock, Copperas Cove, Midland and Edinburg.",
     citiesAreasLink: "See all areas we serve",
     languageSwitchBefore: "¿Prefiere español? Visite nuestra",
     languageSwitchLink: "página de abogados de accidentes de camión en Texas",
@@ -1272,6 +1276,58 @@ const en = {
         { q: "Where are Killeen truck accident cases filed?", a: "Killeen is in Bell County. Injury lawsuits from truck crashes there are filed in the Bell County courts in Belton, including the district courts that hear claims against commercial carriers." },
         { q: "What if a military or government vehicle was involved?", a: "A crash with a private trucking company is a Bell County civil case. A crash with a military or other government vehicle can follow different rules and a much shorter notice deadline. Talk to a lawyer before that deadline passes. This is general information, not legal advice about your claim." },
         { q: "How long do I have to file a truck accident claim in Texas?", a: "Generally two years for a case against a private carrier. Claims involving a government entity can be much shorter. Do not wait to find out which deadline applies." },
+      ],
+    },
+    eastTexas: {
+      heroHeadline: "East Texas Truck Accident Lawyer: Crockett, Lufkin & Nacogdoches",
+      heroSubhead: "Hurt by an 18-wheeler or logging truck near Crockett, Lufkin, or Nacogdoches? We handle truck cases along the US-59 / I-69 corridor and in the surrounding East Texas counties.",
+      localTitle: "Crockett, Lufkin, Nacogdoches, and the US-59 / I-69 Corridor",
+      localContent: "If you are looking for a truck accident lawyer in Crockett, Lufkin, or Nacogdoches, Trucking Chicas handles 18-wheeler and commercial truck cases across East Texas. The Piney Woods towns on the US-59 / I-69 corridor carry timber and logging trucks, local delivery trucks, and through freight between the Houston area and northeast Texas and beyond. Which courthouse hears the case depends on the county where the crash happened.",
+      localDetails: [
+        "Lufkin and Nacogdoches both sit on the US-59 / I-69 corridor, which is signed as US-59 in some places and I-69 in others. Crockett does not sit on US-59 itself. It is in Houston County, west of the corridor, and is reached by state and U.S. highways such as TX-21 and US-287. Trucks move between all three towns, so one drive can cross more than one county.",
+        "Houston County is not the City of Houston. Crockett is the county seat of Houston County, a rural East Texas county. A crash there is not a Harris County case and is not filed in Houston. If you searched for a Houston truck lawyer after a crash near Crockett, this is the page for that crash. Our Houston page covers crashes in the Houston metro area.",
+      ],
+      highways: [
+        { name: "US-59 / I-69", desc: "The north-south corridor through Lufkin and Nacogdoches. Through freight between the Houston area and northeast Texas shares it with local delivery trucks and timber haulers." },
+        { name: "US-69 / US-287 at Lufkin", desc: "U.S. highways that meet US-59 at Lufkin and carry local freight and logging traffic into and out of town." },
+        { name: "TX-21 (El Camino Real)", desc: "The east-west state highway that connects Crockett with Nacogdoches. The route crosses more than one county line, so the crash location decides the courthouse." },
+        { name: "US-287 and TX-19 at Crockett", desc: "The roads that serve Crockett and Houston County. Trucks use them to reach the town and to connect to the highways around it." },
+      ],
+      dangerZones: [
+        "US-59 / I-69 through Lufkin and Angelina County, through freight mixed with local and timber trucks",
+        "US-59 / I-69 through Nacogdoches, trucks and local traffic sharing the same road",
+        "US-287 and TX-21 at Crockett, local and through trucks on town roads",
+        "Two-lane farm and ranch roads, where timber trucks enter the highway",
+        "County-line crossings between Houston, Angelina, and Nacogdoches counties, where the courthouse changes",
+      ],
+      truckTypes: [
+        {
+          title: "Spanish-Speaking Truck Accident Lawyers in East Texas",
+          body: "Trucking Chicas handles truck crash cases in Spanish and English. Our lead attorney and our team speak Spanish, so you can describe the crash, the injuries, and the paperwork in the language you use at home. You do not need an interpreter for the first call. The consultation is free, and we do not charge a fee unless we win.",
+        },
+        {
+          title: "US-59 and I-69 Truck Accidents Between Lufkin and Nacogdoches",
+          body: "US-59 / I-69 is the main truck route through Lufkin and Nacogdoches. Eighteen-wheelers running between the Houston area and northeast Texas share it with local delivery trucks and the trucks that serve the area's timber industry. A rear-end crash or a lane change at an exit is the usual pattern on a busy highway. The carrier has an electronic log, a driver file, and a commercial policy, and those records are what the claim is built on. Which county court hears the case depends on where the crash happened, not on the highway number.",
+        },
+        {
+          title: "Truck Accidents in Crockett and Houston County, Texas",
+          body: "Crockett is in Houston County, in East Texas. It is not the City of Houston, and a crash there is not a Harris County case. Houston County lawsuits are filed in the district courts in Crockett. Trucks reach Crockett on U.S. and state highways such as US-287 and TX-21, and logging and local freight use the same roads as passenger traffic. If the crash happened near Crockett, the first question is which company employed the driver and which policy applies.",
+        },
+        {
+          title: "Truck Accidents in Lufkin and Nacogdoches",
+          body: "Lufkin is the county seat of Angelina County, and Nacogdoches is the county seat of Nacogdoches County. Truck injury lawsuits from crashes in those counties are filed in the district courts in each county seat. Timber trucks, delivery trucks, and through freight all use the roads around both towns. A crash with a government vehicle can have a much shorter notice deadline than the usual two years.",
+        },
+        {
+          title: "Where the Lawsuit Is Filed in East Texas",
+          body: "A truck injury lawsuit is generally filed in the district court of the county where the crash happened. Houston County cases go to Crockett, Angelina County cases go to Lufkin, and Nacogdoches County cases go to Nacogdoches. A crash in a neighboring county goes to that county's courthouse. Municipal court is for city offenses, not for a serious injury claim against a motor carrier.",
+        },
+      ],
+      faq: [
+        { q: "Who handles truck accident cases in Crockett, Lufkin, and Nacogdoches?", a: "Trucking Chicas handles 18-wheeler and commercial truck accident cases in East Texas, including Crockett, Lufkin, and Nacogdoches. We work in English and Spanish, and the consultation is free." },
+        { q: "Which county is the lawsuit filed in after an East Texas truck crash?", a: "Generally in the district court of the county where the crash happened. A Houston County crash is filed in Crockett, an Angelina County crash in Lufkin, and a Nacogdoches County crash in Nacogdoches. Houston County is not the City of Houston. The county line decides the court, not the highway number." },
+        { q: "What does it cost to hire Trucking Chicas for a truck crash in East Texas?", a: "Nothing up front. The consultation is free, and we do not charge a fee unless we win your case. Call us from Crockett, Lufkin, Nacogdoches, or anywhere in East Texas." },
+        { q: "What should I do after a truck accident in East Texas?", a: "Call 911, get medical care, and photograph the truck, the company name, any DOT number, and the trailer number. Write down the mile marker or the nearest crossroad so the county can be confirmed. Do not give a statement to the trucking company's insurer. Call Trucking Chicas so the electronic log and driver records can be preserved." },
+        { q: "How long do I have to file a truck accident lawsuit in Texas?", a: "Generally two years against a private carrier. A crash with a government vehicle can require notice much sooner. This is general information, not legal advice about your deadline." },
       ],
     },
     servicesTitle: "How We Help Truck Accident Victims",

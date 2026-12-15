@@ -132,6 +132,10 @@ export default function HoustonPageES() {
             <Link href={routes.truckAccident} className="font-semibold text-brand-red underline">abogados de accidentes de camión en Texas</Link>.
           </p>
           <p className="mt-4 text-lg leading-relaxed text-gray-600">
+            ¿Su choque fue en Crockett, Lufkin o Nacogdoches? Esos pueblos están en el este de Texas, no en el Condado de Harris. Vea nuestra página de{" "}
+            <Link href={routes.eastTexas} className="font-semibold text-brand-navy underline hover:text-brand-red">abogado de accidentes de camión en el este de Texas</Link>.
+          </p>
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">
             Versión en inglés:{" "}
             <Link href={ROUTES.en.houston} className="font-semibold text-brand-navy underline hover:text-brand-red">Truck accident lawyer in Houston (English version)</Link>
           </p>

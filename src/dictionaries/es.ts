@@ -297,8 +297,8 @@ const es: Dictionary = {
       },
       {
         name: "US-59 / I-69",
-        where: "El Valle del Río Grande a Corpus Christi y Houston",
-        cities: ["mcallen", "corpusChristi", "houston"] as const,
+        where: "El Valle del Río Grande a Corpus Christi, Houston y el este de Texas",
+        cities: ["mcallen", "corpusChristi", "houston", "eastTexas"] as const,
       },
       {
         name: "US-75",
@@ -375,12 +375,16 @@ const es: Dictionary = {
         cities: ["houston", "beaumont"] as const,
       },
       {
+        name: "Este de Texas (Crockett, Lufkin, Nacogdoches)",
+        cities: ["eastTexas"] as const,
+      },
+      {
         name: "Oeste de Texas",
         cities: ["elPaso", "odessa", "lubbock"] as const,
       },
     ],
     citiesFootnote:
-      "¿No ve su ciudad? Tomamos casos de camión en cualquier parte de Texas, incluyendo pueblos como San Marcos, Round Rock, Copperas Cove, Midland, Edinburg y Lufkin.",
+      "¿No ve su ciudad? Tomamos casos de camión en cualquier parte de Texas, incluyendo pueblos como San Marcos, Round Rock, Copperas Cove, Midland y Edinburg.",
     citiesAreasLink: "Vea todas las áreas que atendemos",
     languageSwitchBefore: "Prefer English? Visit our",
     languageSwitchLink: "Texas truck accident lawyer page",
@@ -1271,6 +1275,58 @@ const es: Dictionary = {
         { q: "¿Dónde se presentan los casos de accidentes de camión en Killeen?", a: "Killeen está en el Condado de Bell. Las demandas por lesiones de choques de camión se presentan en los tribunales del Condado de Bell, en Belton, incluidos los tribunales de distrito que escuchan reclamos contra compañías comerciales." },
         { q: "¿Qué pasa si estuvo involucrado un vehículo militar o del gobierno?", a: "Un choque con una compañía privada es un caso civil del Condado de Bell. Un choque con un vehículo militar u otro del gobierno puede seguir reglas distintas y un plazo de aviso mucho más corto. Hable con un abogado antes de que pase ese plazo. Esto es información general, no asesoría legal sobre su reclamo." },
         { q: "¿Cuánto tiempo tengo para presentar un reclamo en Texas?", a: "Generalmente dos años contra una compañía privada. Un reclamo contra el gobierno puede ser mucho más corto. No espere para saber cuál plazo aplica." },
+      ],
+    },
+    eastTexas: {
+      heroHeadline: "Abogado de accidentes de camión en Crockett, Lufkin y Nacogdoches",
+      heroSubhead: "¿Lo golpeó un tráiler, un camión de 18 ruedas o un camión maderero cerca de Crockett, Lufkin o Nacogdoches? Atendemos casos en el corredor de la US-59 y la I-69 y en los condados del este de Texas.",
+      localTitle: "Crockett, Lufkin, Nacogdoches y el corredor de la US-59 y la I-69",
+      localContent: "Si busca un abogado de accidentes de camión en Crockett, Lufkin y Nacogdoches, Trucking Chicas atiende casos de tráileres, camiones de 18 ruedas y camiones comerciales en todo el este de Texas. Los pueblos del Piney Woods en el corredor de la US-59 y la I-69 ven camiones madereros, camiones de reparto local y carga de paso entre el área de Houston y el noreste de Texas. El tribunal que escucha el caso depende del condado donde ocurrió el choque.",
+      localDetails: [
+        "Lufkin y Nacogdoches están en el corredor de la US-59 y la I-69, que tiene letrero de US-59 en algunos tramos y de I-69 en otros. Crockett no está sobre la US-59. Está en el Condado de Houston, al oeste del corredor, y se llega por carreteras estatales y federales como la TX-21 y la US-287. Los camiones se mueven entre los tres pueblos, así que un mismo viaje puede cruzar más de un condado.",
+        "El Condado de Houston no es la ciudad de Houston. Crockett es la cabecera del Condado de Houston, un condado rural del este de Texas. Un choque ahí no es un caso del Condado de Harris y no se presenta en Houston. Si buscó un abogado de camiones en Houston después de un choque cerca de Crockett, esta es la página para ese choque. Nuestra página de Houston cubre los choques del área metropolitana de Houston.",
+      ],
+      highways: [
+        { name: "US-59 / I-69", desc: "El corredor norte-sur por Lufkin y Nacogdoches. La carga de paso entre el área de Houston y el noreste de Texas lo comparte con camiones de reparto local y camiones madereros." },
+        { name: "US-69 / US-287 en Lufkin", desc: "Carreteras federales que se unen a la US-59 en Lufkin y llevan carga local y tráfico maderero hacia y desde el pueblo." },
+        { name: "TX-21 (El Camino Real)", desc: "La carretera estatal este-oeste que conecta Crockett con Nacogdoches. La ruta cruza más de un límite de condado, así que el lugar del choque decide el tribunal." },
+        { name: "US-287 y TX-19 en Crockett", desc: "Las vías que sirven a Crockett y al Condado de Houston. Los camiones las usan para llegar al pueblo y conectarse con las carreteras de alrededor." },
+      ],
+      dangerZones: [
+        "US-59 / I-69 por Lufkin y el Condado de Angelina, carga de paso mezclada con camiones locales y madereros",
+        "US-59 / I-69 por Nacogdoches, camiones y tráfico local en la misma vía",
+        "US-287 y TX-21 en Crockett, camiones locales y de paso en las vías del pueblo",
+        "Caminos rurales de dos carriles, donde los camiones madereros se incorporan a la carretera",
+        "Cruces de límite entre los condados de Houston, Angelina y Nacogdoches, donde cambia el tribunal",
+      ],
+      truckTypes: [
+        {
+          title: "Abogadas que hablan español en el este de Texas",
+          body: "Trucking Chicas atiende casos de choques de camión en español y en inglés. Nuestra abogada principal y nuestro equipo hablan español, así que puede explicar el choque, las lesiones y los papeles en el idioma que usa en casa. No necesita un intérprete para la primera llamada. La consulta es gratis y no cobramos honorarios si no ganamos.",
+        },
+        {
+          title: "Accidentes de tráiler en la US-59 y la I-69 entre Lufkin y Nacogdoches",
+          body: "La US-59 y la I-69 son la ruta principal de camiones por Lufkin y Nacogdoches. Los tráileres que van entre el área de Houston y el noreste de Texas la comparten con camiones de reparto local y con los camiones que sirven a la industria maderera de la zona. Los choques por alcance y los cambios de carril en las salidas son el patrón habitual en una carretera ocupada. La compañía igual tiene un registro electrónico, un expediente del conductor y una póliza comercial, y de ahí se arma el reclamo. El tribunal del condado que escucha el caso depende del lugar del choque, no del número de la carretera.",
+        },
+        {
+          title: "Accidentes de camión en Crockett y el Condado de Houston (TX)",
+          body: "Crockett está en el Condado de Houston, en el este de Texas. No es la ciudad de Houston, y un choque ahí no es un caso del Condado de Harris. Las demandas del Condado de Houston se presentan en los tribunales de distrito en Crockett. Los camiones llegan a Crockett por carreteras federales y estatales como la US-287 y la TX-21, y los camiones madereros y de carga local usan las mismas vías que los autos. Si el choque fue cerca de Crockett, la primera pregunta es qué compañía empleaba al conductor y qué póliza aplica.",
+        },
+        {
+          title: "Accidentes de camión en Lufkin y Nacogdoches",
+          body: "Lufkin es la cabecera del Condado de Angelina y Nacogdoches es la cabecera del Condado de Nacogdoches. Las demandas por lesiones de choques de camión en esos condados se presentan en los tribunales de distrito de cada cabecera. Los camiones madereros, los de reparto y la carga de paso usan las vías alrededor de ambos pueblos. Un choque con un vehículo del gobierno puede tener un plazo de aviso mucho más corto que los dos años usuales.",
+        },
+        {
+          title: "Dónde se presenta la demanda en el este de Texas",
+          body: "Una demanda por lesiones de camión, en general, se presenta en el tribunal de distrito del condado donde ocurrió el choque. Los casos del Condado de Houston van a Crockett, los del Condado de Angelina van a Lufkin y los del Condado de Nacogdoches van a Nacogdoches. Un choque en un condado vecino va al tribunal de ese condado. El tribunal municipal es para faltas de la ciudad, no para un reclamo grave contra una compañía de camiones.",
+        },
+      ],
+      faq: [
+        { q: "¿Quién atiende casos de accidentes de camión en Crockett, Lufkin y Nacogdoches?", a: "Trucking Chicas atiende casos de tráileres, camiones de 18 ruedas y camiones comerciales en el este de Texas, incluidos Crockett, Lufkin y Nacogdoches. Trabajamos en español y en inglés, y la consulta es gratis." },
+        { q: "¿En qué condado se presenta la demanda después de un choque de camión en el este de Texas?", a: "En general, en el tribunal de distrito del condado donde ocurrió el choque. Un choque en el Condado de Houston se presenta en Crockett, uno en el Condado de Angelina en Lufkin y uno en el Condado de Nacogdoches en Nacogdoches. El Condado de Houston no es la ciudad de Houston. El límite del condado decide el tribunal, no el número de la carretera." },
+        { q: "¿Cuánto cuesta contratar a Trucking Chicas por un choque de camión en el este de Texas?", a: "Nada por adelantado. La consulta es gratis y no cobramos honorarios si no ganamos su caso. Llámenos desde Crockett, Lufkin, Nacogdoches o cualquier parte del este de Texas." },
+        { q: "¿Qué debo hacer después de un accidente de camión en el este de Texas?", a: "Llame al 911, busque atención médica y fotografíe el camión, el nombre de la compañía, el número DOT y el número del tráiler. Anote el marcador de milla o el cruce más cercano para confirmar el condado. No dé una declaración a la aseguradora de la compañía. Llame a Trucking Chicas para que se conserven el registro electrónico y los registros del conductor." },
+        { q: "¿Cuánto tiempo tengo para presentar una demanda por un accidente de camión en Texas?", a: "Generalmente dos años contra una compañía privada. Un choque con un vehículo del gobierno puede exigir un aviso mucho antes. Esto es información general, no asesoría legal sobre su plazo." },
       ],
     },
     servicesTitle: "Cómo Ayudamos a Víctimas de Accidentes de Camión",

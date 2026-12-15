@@ -56,6 +56,7 @@ export const ROUTES = {
     beaumont: "/truck-accident-lawyer-beaumont",
     odessa: "/truck-accident-lawyer-odessa",
     killeen: "/truck-accident-lawyer-killeen",
+    eastTexas: "/truck-accident-lawyer-east-texas",
     help: "/truck-accident-help",
     helpDoIHaveACase: "/truck-accident-help/do-i-have-a-case",
     helpCanISue: "/truck-accident-help/can-i-sue-truck-driver",
@@ -97,6 +98,7 @@ export const ROUTES = {
     beaumont: "/es/abogado-accidentes-camion-beaumont",
     odessa: "/es/abogado-accidentes-camion-odessa",
     killeen: "/es/abogado-accidentes-camion-killeen",
+    eastTexas: "/es/abogado-accidentes-camion-este-de-texas",
     help: "/es/ayuda-accidente-camion",
     helpDoIHaveACase: "/es/ayuda-accidente-camion/tengo-un-caso",
     helpCanISue: "/es/ayuda-accidente-camion/puedo-demandar-conductor",
@@ -119,6 +121,7 @@ export const CITY_ROUTE_KEYS = [
   "houston", "dallas", "austin", "sanAntonio", "fortWorth",
   "elPaso", "arlington", "corpusChristi", "plano", "lubbock",
   "laredo", "waco", "mcallen", "beaumont", "odessa", "killeen",
+  "eastTexas",
 ] as const;
 
 export type CityRouteKey = (typeof CITY_ROUTE_KEYS)[number];
@@ -140,12 +143,13 @@ export const CITY_NAMES: Record<CityRouteKey, string> = {
   beaumont: "Beaumont",
   odessa: "Odessa",
   killeen: "Killeen",
+  eastTexas: "East Texas",
 };
 
 // Additional city landing pages, shown as photo cards on the areas page
 // and lightweight text links on the home page.
 export const EXPANSION_CITY_KEYS = [
-  "laredo", "waco", "mcallen", "beaumont", "odessa", "killeen",
+  "laredo", "waco", "mcallen", "beaumont", "odessa", "killeen", "eastTexas",
 ] as const satisfies readonly CityRouteKey[];
 
 export const TEXAS_CITIES = [
