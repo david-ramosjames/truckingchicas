@@ -134,6 +134,10 @@ export default function AustinPageES() {
           <p className="text-lg leading-relaxed text-gray-600">
             ¿Su accidente fue en otra ciudad? Vea nuestros <Link href={routes.truckAccident} className="font-semibold text-brand-red underline">abogados de accidentes de camión en Texas</Link>.
           </p>
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">
+            Versión en inglés:{" "}
+            <Link href={ROUTES.en.austin} className="font-semibold text-brand-navy underline hover:text-brand-red">Truck accident lawyer in Austin (English version)</Link>
+          </p>
         </div>
       </section>
       <NearbyAreas currentCity="austin" locale="es" />

@@ -13,8 +13,9 @@ import NearbyAreas from "@/components/NearbyAreas";
 import JsonLd from "@/components/JsonLd";
 import { cityLegalServiceSchema, breadcrumbSchema, faqSchema } from "@/lib/schema";
 
-const WACO_TITLE = "Abogado de Accidentes de 18 Ruedas en Waco | Trucking Chicas";
-const WACO_DESCRIPTION = "¿Choque con un 18 ruedas en la I-35 en Waco? Casos del Condado de McLennan. Consulta gratis. No cobramos si no ganamos.";
+const WACO_TITLE = "Abogados de Accidentes de Camión en Waco, TX";
+const WACO_DESCRIPTION =
+  "¿Lo chocó un camión o tráiler en Waco? Abogados que hablan español. Consulta gratis y no cobramos si no ganamos. Casos en el Condado de McLennan.";
 
 export const metadata: Metadata = {
   title: { absolute: WACO_TITLE },
@@ -47,6 +48,13 @@ export default function WacoPageES() {
       <JsonLd data={faqSchema(d.faq)} />
 
       <HeroSection dict={dict} locale="es" headline={d.heroHeadline} subhead={d.heroSubhead} />
+
+      <section className="border-y border-gray-200 bg-brand-cream py-4">
+        <div className="mx-auto max-w-3xl px-4 text-center text-base font-semibold text-brand-navy">
+          Servimos Waco y el Condado de McLennan. Llame ahora:{" "}
+          <a href={`tel:+1${PHONE_NUMBER}`} className="underline hover:text-brand-red">{PHONE_DISPLAY}</a>
+        </div>
+      </section>
 
       {/* City photo */}
       <section className="py-12">
@@ -182,11 +190,19 @@ export default function WacoPageES() {
       </section>
 
       {/* Áreas Cercanas */}
-            <section className="py-8">
-        <div className="mx-auto max-w-3xl px-4 text-center text-lg text-gray-700">
-          ¿Su accidente fue en otra ciudad? Vea nuestros <Link href={routes.truckAccident} className="font-semibold text-brand-red underline">abogados de accidentes de camión en Texas</Link>.
+      <section className="py-8">
+        <div className="mx-auto max-w-3xl px-4">
+          <p className="text-lg leading-relaxed text-gray-600">
+            ¿Su accidente fue en otra parte de Texas? Vea nuestros{" "}
+            <Link href={routes.truckAccident} className="font-semibold text-brand-red underline">abogados de accidentes de camión en Texas</Link>.
+          </p>
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">
+            Versión en inglés:{" "}
+            <Link href={ROUTES.en.waco} className="font-semibold text-brand-navy underline hover:text-brand-red">Truck accident lawyer in Waco (English version)</Link>
+          </p>
         </div>
       </section>
+
 
 <NearbyAreas currentCity="waco" locale="es" />
 

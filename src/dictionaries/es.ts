@@ -1043,10 +1043,10 @@ const es: Dictionary = {
       ],
     },
     waco: {
-      heroHeadline: "Abogado de Accidentes de 18 Ruedas en Waco",
+      heroHeadline: "Abogado de accidentes de camión en Waco",
       heroSubhead: "¿Lo golpeó un tráiler en la I-35 por el centro de Waco? Atendemos casos del Condado de McLennan.",
       localTitle: "La I-35, el Loop 340 y los tribunales del Condado de McLennan",
-      localContent: "Waco está sobre la I-35 entre Dallas–Fort Worth y Austin–San Antonio. La construcción por el centro ha angostado carriles y movido salidas mientras los camiones de 18 ruedas siguen usando el mismo pavimento. Un choque dentro de Waco es un caso del Condado de McLennan y se presenta en los tribunales de distrito del condado, en Waco.",
+      localContent: "Un abogado de accidentes de camión en Waco trabaja donde la I-35 conecta Dallas–Fort Worth con Austin–San Antonio. La construcción por el centro ha angostado carriles y movido salidas mientras los camiones de 18 ruedas siguen usando el mismo pavimento. Un choque dentro de Waco es un caso del Condado de McLennan y se presenta en los tribunales de distrito del condado, en Waco.",
       localDetails: [
         "La US-84 y el Loop 340 llevan carga regional alrededor de la ciudad. La TX-6 conecta Waco con College Station. Esas vías importan cuando el choque no es en la I-35. La demanda igual va a los tribunales del Condado de McLennan cuando el accidente ocurre en el condado.",
         "Los choques al sur de Waco, hacia Temple y Killeen, suelen ser casos del Condado de Bell. Nuestra página de Killeen cubre Fort Cavazos y la I-14. La línea del condado, no el número de la interestatal, decide el tribunal.",
@@ -1066,34 +1066,30 @@ const es: Dictionary = {
       ],
       truckTypes: [
         {
-          title: "Accidentes de camión en la I-35 en Waco",
-          body: "La I-35 es la ruta de camiones por Waco. Los de 18 ruedas que van entre Dallas y Austin se quedan en ella por el centro, en carriles angostos por la construcción. Los alcances y los cambios repentinos de carril son el patrón habitual. Un choque en la I-35 dentro de Waco es un caso del Condado de McLennan. El registro electrónico y el expediente del conductor son la base del reclamo.",
+          title: "Cómo elegir un abogado de accidentes de camión en Waco",
+          body: "Antes de contratar a un despacho, conviene preguntar cuatro cosas: (1) si tiene experiencia con las reglas federales de transporte, como horas de servicio, registros electrónicos y mantenimiento; (2) si tiene un equipo que hable español, para que usted entienda cada paso de su caso; (3) si está dispuesto a ir a juicio cuando la aseguradora no ofrece un trato justo; y (4) si usted no paga honorarios a menos que gane. Haga esas preguntas por teléfono antes de firmar.",
         },
         {
-          title: "Accidentes de camión en zonas de construcción",
-          body: "Las zonas de obra cambian los hechos. Hombros estrechos, barreras temporales y frenados repentinos dan menos espacio a un remolque cargado para detenerse. El conductor, la compañía y a veces un contratista que controlaba la zona pueden compartir la responsabilidad. Cuáles aplican depende de quién empleaba al conductor y quién controlaba la vía.",
+          title: "Accidentes de tráiler en la I-35 por Waco",
+          body: "La I-35 es la ruta de camiones por Waco. Los de 18 ruedas que van entre Dallas y Austin se quedan en ella por el centro, en carriles angostos por la construcción. Las zonas de obra cambian los hechos: hombros estrechos, barreras temporales y frenados repentinos dan menos espacio a un remolque cargado para detenerse. Los alcances y los cambios repentinos de carril son el patrón habitual. El conductor, la compañía y a veces un contratista que controlaba la zona pueden compartir la responsabilidad. El registro electrónico y el expediente del conductor son la base del reclamo.",
         },
         {
-          title: "Accidentes de camión en el Loop 340 y la US-84",
-          body: "No todo choque de camión en Waco es en la I-35. El Loop 340 y la US-84 llevan carga de bodegas y regional alrededor de la ciudad. Camiones de caja y de 18 ruedas usan las mismas salidas que el tráfico local. La primera pregunta sigue siendo qué compañía empleaba al conductor y qué póliza aplica.",
-        },
-        {
-          title: "Tribunales del Condado de McLennan",
-          body: "Waco es la cabecera del Condado de McLennan. Las demandas por lesiones de camión en la ciudad se presentan en los tribunales de distrito del condado, en Waco. El tribunal municipal es para faltas de la ciudad. Un reclamo grave contra una compañía de camiones es un caso civil en un tribunal de distrito.",
+          title: "Casos en el Condado de McLennan",
+          body: "Waco es la cabecera del Condado de McLennan. Las demandas por lesiones de camión en la ciudad se presentan en los tribunales de distrito del condado, en Waco, incluidos los choques en el Loop 340 y la US-84 dentro del condado. El tribunal municipal es para faltas de la ciudad. Un reclamo grave contra una compañía de camiones es un caso civil en un tribunal de distrito.",
         },
       ],
       faq: [
-        { q: "¿Qué debo hacer después de un accidente de camión en Waco?", a: "Llame al 911, busque atención médica y fotografíe el camión, el nombre de la empresa y el número del remolque. No dé una declaración a la aseguradora." },
-        { q: "¿Dónde se presentan los casos de Waco?", a: "Waco está en el Condado de McLennan. Las demandas por choques de camión se presentan en los tribunales de distrito del condado, en Waco." },
-        { q: "¿A quién se puede demandar después de un choque en una zona de construcción de la I-35?", a: "Al conductor, a la compañía de camiones y a veces a un contratista que controlaba la zona. Cuáles aplican depende de quién empleaba al conductor y quién controlaba la vía." },
-        { q: "¿Cuánto tiempo tengo para presentar una demanda en Texas?", a: "Generalmente dos años contra una compañía privada. Un choque con un vehículo del gobierno puede exigir un aviso mucho antes. Esto es información general, no asesoría legal sobre su plazo." },
+        { q: "¿Cómo encuentro un buen abogado de accidentes de camión en Waco?", a: "Trucking Chicas lleva casos de accidentes de camión en Waco y el Condado de McLennan. Al comparar despachos, pregunte por su experiencia con las reglas federales de transporte, si tienen un equipo que hable español, si están dispuestos a ir a juicio y si cobran solo cuando usted gana." },
+        { q: "¿Cuánto cuesta?", a: "Trucking Chicas no cobra honorarios a menos que ganemos su caso de accidente de camión en Waco. La consulta es gratis y no paga nada por adelantado. Los honorarios salen de lo que se recupere." },
+        { q: "¿Qué tengo que llevar a la consulta?", a: "Lleve lo que tenga: el reporte policial o su número, fotos del camión y del lugar, el nombre de la empresa y el número del remolque, sus expedientes y facturas médicas, su información del seguro y cualquier carta o mensaje de la aseguradora de la compañía de camiones. Si no tiene todo, llame igual." },
+        { q: "¿Cuánto tiempo tengo para demandar en Texas?", a: "En general, dos años contra una compañía privada. Un choque con un vehículo del gobierno puede exigir un aviso por escrito mucho antes. Esto es información general, no asesoría legal sobre su plazo." },
       ],
     },
     mcallen: {
-      heroHeadline: "Abogado de Accidentes de 18 Ruedas en McAllen",
+      heroHeadline: "Abogado de accidentes de camión y tractocamión en McAllen",
       heroSubhead: "¿Lo golpeó un tráiler en la US-83, la I-2 o un camión que salía del puente de Pharr? Atendemos casos del Condado de Hidalgo.",
       localTitle: "La US-83, el puente de Pharr y los tribunales del Condado de Hidalgo",
-      localContent: "McAllen está sobre las rutas de carga del Valle del Río Grande. Los camiones de productos y los de 18 ruedas salen del Puente Internacional de Pharr y usan la US-83 y la I-2 por la ciudad. Un choque dentro de McAllen es un caso del Condado de Hidalgo. Esas demandas se presentan en los tribunales de distrito del condado, en Edinburg, la cabecera.",
+      localContent: "Un abogado de accidentes de camión y tractocamión en McAllen trabaja sobre las rutas de carga del Valle del Río Grande. Los camiones de productos y los de 18 ruedas salen del Puente Internacional de Pharr y usan la US-83 y la I-2 por la ciudad. Un choque dentro de McAllen es un caso del Condado de Hidalgo. Esas demandas se presentan en los tribunales de distrito del condado, en Edinburg, la cabecera.",
       localDetails: [
         "El Puente Internacional Pharr-Reynosa es el cruce principal de productos agrícolas en esta parte del Valle. Camiones refrigerados y cajas secas salen del puente hacia las autopistas locales y siguen al este y al oeste por la US-83 y la I-2, o al norte por la I-69C. La Military Highway, US-281, lleva más de esa carga fronteriza al oeste de la ciudad, incluido el tráfico del puente Anzalduas.",
         "Rancho Viejo no está en McAllen ni en el Condado de Hidalgo. Es una comunidad del Condado de Cameron, al este de Harlingen, en las vías del Valle hacia Brownsville. Un choque ahí es un caso del Condado de Cameron y se presenta en Brownsville. El mismo corredor de carga conecta los dos condados, pero la línea del condado decide el tribunal.",
@@ -1113,27 +1109,23 @@ const es: Dictionary = {
       ],
       truckTypes: [
         {
-          title: "Accidentes de camión en la US-83 y la I-2 en McAllen",
-          body: "La US-83 y la I-2 son la misma autopista por McAllen. Los camiones de 18 ruedas y los refrigerados de productos la usan para cruzar el Valle, y los autos locales usan las mismas salidas. Los alcances y los cambios de carril en esas salidas son el patrón habitual. Un choque en esa autopista dentro de McAllen es un caso del Condado de Hidalgo. La compañía igual tiene un registro electrónico, un expediente del conductor y una póliza comercial.",
+          title: "También atendemos Edinburg, Pharr, Mission e Hidalgo",
+          body: "Además de McAllen, Trucking Chicas atiende choques de camiones y tractocamiones en Edinburg, Pharr, Mission e Hidalgo. Todas esas ciudades están en el Condado de Hidalgo, y las demandas por lesiones de camión se presentan en los tribunales de distrito del condado, en Edinburg, la cabecera. El tribunal municipal es para faltas de la ciudad. Un reclamo grave contra una compañía de camiones es un caso civil del Condado de Hidalgo.",
         },
         {
-          title: "Accidentes de camión en el puente de Pharr",
-          body: "Los camiones que acaban de cruzar el puente Pharr-Reynosa entran a una autopista urbana, no a una interestatal abierta. Van pesados, están incorporándose a la US-83 y la I-2, y el conductor puede llevar muchas horas de un recorrido transfronterizo. La empresa del remolque no siempre es la que empleaba al conductor. Hay que identificar la compañía y la póliza antes de enviar el reclamo al asegurador equivocado.",
+          title: "Accidentes con tractocamiones en la US-83, la I-2 y la I-69C",
+          body: "La US-83 y la I-2 son la misma autopista por McAllen. Los tractocamiones de 18 ruedas y los refrigerados de productos la usan para cruzar el Valle, y los autos locales usan las mismas salidas. La I-69C y la US-281 llevan la carga al norte y a lo largo de la frontera. Los alcances y los cambios de carril en esas salidas son el patrón habitual. La compañía igual tiene un registro electrónico, un expediente del conductor y una póliza comercial.",
         },
         {
-          title: "Rancho Viejo y el Condado de Cameron",
-          body: "Las búsquedas de un abogado de accidentes de camión en Rancho Viejo llegan a esta página porque Rancho Viejo está en las mismas rutas de carga del Valle. El pueblo está en el Condado de Cameron, al este de Harlingen, no en McAllen. Un choque en Rancho Viejo se presenta en los tribunales del Condado de Cameron, en Brownsville. Un choque en McAllen, Pharr o Mission se presenta en Edinburg. Atendemos los dos condados. El condado donde ocurrió el choque es el que importa.",
-        },
-        {
-          title: "Tribunales del Condado de Hidalgo",
-          body: "McAllen está en el Condado de Hidalgo. La cabecera es Edinburg, y ahí se presentan las demandas por lesiones de camión. Un choque dentro de los límites de McAllen no se queda en un tribunal municipal de McAllen. El tribunal municipal es para faltas de la ciudad. Un reclamo grave contra una compañía de camiones es un caso civil del Condado de Hidalgo.",
+          title: "Camiones que cruzan la frontera por el puente de Pharr",
+          body: "El Puente Internacional Pharr-Reynosa es el cruce principal de productos agrícolas en esta parte del Valle. Los camiones refrigerados y de caja seca que acaban de cruzar entran a una autopista urbana, no a una interestatal abierta. Van pesados, se incorporan a la US-83 y la I-2, y el conductor puede llevar muchas horas de un recorrido transfronterizo. La empresa del remolque no siempre es la que empleaba al conductor. Hay que identificar la compañía y la póliza antes de enviar el reclamo al asegurador equivocado.",
         },
       ],
       faq: [
-        { q: "¿Qué debo hacer después de un accidente de camión en McAllen?", a: "Llame al 911, busque atención médica y fotografíe el camión, el nombre de la empresa y el número del remolque. No dé una declaración a la aseguradora de la compañía. Llame a un abogado para que se conserve el registro electrónico." },
-        { q: "¿Dónde se presentan los casos de McAllen?", a: "McAllen está en el Condado de Hidalgo. Las demandas por choques de camión se presentan en los tribunales de distrito del condado, en Edinburg." },
-        { q: "¿Un choque en Rancho Viejo es un caso de McAllen?", a: "No. Rancho Viejo está en el Condado de Cameron. Un choque ahí se presenta en Brownsville. Un choque en McAllen es un caso del Condado de Hidalgo." },
-        { q: "¿Cuánto tiempo tengo para presentar una demanda en Texas?", a: "Generalmente dos años contra una compañía privada. Un choque con un vehículo del gobierno puede exigir un aviso mucho antes. Esto es información general, no asesoría legal sobre su plazo." },
+        { q: "¿Qué pasa si el tractocamión tenía placas de México?", a: "Un choque en Texas con un tractocamión de placas mexicanas con frecuencia sigue siendo un caso civil de Texas. Quién es la compañía responsable y qué seguro aplica puede ser complicado y depende de los hechos. Antes de dar una declaración a cualquier aseguradora o ajustador, hable con un abogado. Esto es información general, no asesoría legal sobre su caso." },
+        { q: "¿Atienden casos en Edinburg y Mission?", a: "Sí. Trucking Chicas atiende choques de camiones y tractocamiones en Edinburg, Mission, Pharr e Hidalgo, además de McAllen. Todas están en el Condado de Hidalgo, y las demandas se presentan en los tribunales de distrito del condado, en Edinburg." },
+        { q: "¿Cuánto cobran?", a: "Trucking Chicas no cobra honorarios a menos que ganemos su caso. La consulta es gratis y usted no paga nada por adelantado. Los honorarios salen de lo que se recupere." },
+        { q: "¿Qué hago después de un choque con un tráiler?", a: "Llame al 911, busque atención médica y fotografíe el camión, el nombre de la empresa y el número del remolque. No dé una declaración a la aseguradora de la compañía. Llame a un abogado para que se conserve el registro electrónico. El plazo general para demandar en Texas es de dos años contra una compañía privada." },
       ],
     },
     beaumont: {
@@ -1298,10 +1290,10 @@ const es: Dictionary = {
     finalCtaHeading: "No Espere para Obtener Ayuda Legal",
     finalCtaSubhead: "Las compañías de camiones comienzan a construir su defensa en el momento del accidente. Cuanto antes llame, más fuerte será su caso.",
     houston: {
-      heroHeadline: "Abogado de Accidentes de 18 Ruedas en Houston",
+      heroHeadline: "Abogado de accidentes de camión y 18 ruedas en Houston",
       heroSubhead: "¿Lo golpeó un tráiler o una cisterna en la I-10, la I-45 o cerca del Ship Channel? Atendemos casos del Condado de Harris.",
       localTitle: "La I-10, la I-45, el puerto y los tribunales del Condado de Harris",
-      localContent: "Houston es donde la carga de la Costa del Golfo, el tráfico del puerto y las cisternas petroquímicas comparten las mismas autopistas. La I-10 y la I-45 se encuentran en el centro. El Beltway 8 y la I-610 llevan camiones alrededor de la ciudad. Un choque dentro de Houston es un caso del Condado de Harris y se presenta en los tribunales de distrito del condado, en Houston.",
+      localContent: "Un abogado de accidentes de camión y 18 ruedas en Houston trabaja donde la carga de la Costa del Golfo, el tráfico del puerto y las cisternas petroquímicas comparten las mismas autopistas. La I-10 y la I-45 se encuentran en el centro. El Beltway 8 y la I-610 llevan camiones alrededor de la ciudad. Un choque dentro de Houston es un caso del Condado de Harris y se presenta en los tribunales de distrito del condado, en Houston.",
       localDetails: [
         "El Puerto de Houston y el Ship Channel ponen cisternas y chasis de contenedores en el lado este todos los días. Esos camiones usan la I-10, el Loop 610 y las vías por Pasadena y La Porte. Una placa de materiales peligrosos en el tanque cambia lo que hay que conservar en la escena. Fotografíe la placa y el nombre de la empresa sin acercarse a un derrame.",
         "Katy, Pasadena y el Energy Corridor no son condados aparte de Houston en la mayoría de estos choques. Cuando el accidente ocurre dentro del Condado de Harris, la demanda se presenta en Houston. Un choque en el Condado de Fort Bend o de Montgomery es otro tribunal, aunque las personas involucradas vivan en Houston.",
@@ -1321,16 +1313,20 @@ const es: Dictionary = {
       ],
       truckTypes: [
         {
-          title: "Accidentes de camión en la I-10 y la I-45 en Houston",
-          body: "La I-10 y la I-45 son las rutas de camiones que la gente menciona cuando habla de un choque de 18 ruedas en Houston. Se encuentran en el centro y luego van al oeste hacia Katy, al sur hacia Galveston y al este hacia el Ship Channel. Los alcances y los cambios de carril en esas salidas son el patrón habitual. La compañía igual tiene un registro electrónico, un expediente del conductor y una póliza comercial. Un choque en cualquiera de las dos interestatales dentro del Condado de Harris se presenta en Houston.",
+          title: "Abogadas que hablan español en Houston",
+          body: "Muchas personas buscan abogadas que hablan español en Houston después de un choque con un tráiler. En Trucking Chicas, una abogada principal dirige el despacho y abogadas llevan los casos de accidentes de camión. El equipo atiende en español, para que usted entienda cada paso, desde la primera llamada hasta la resolución del caso. La consulta es gratis y no cobramos honorarios si no ganamos.",
         },
         {
-          title: "Accidentes de cisternas y del Puerto de Houston",
-          body: "El puerto pasa petróleo, químicos y contenedores a camiones que luego usan la I-10, el Beltway 8 y las vías del Ship Channel. Una cisterna no es una caja seca: la carga se mueve, el camión tarda más en frenar y una placa puede cambiar lo que hay que conservar. El conductor, la compañía y a veces la planta o la terminal que cargó el tanque pueden compartir la responsabilidad.",
+          title: "Accidentes de tráiler en la I-10 y Katy",
+          body: "La I-10 Oeste, la Katy Freeway, lleva carga de paso y tráfico local en los mismos carriles congestionados, desde el intercambio del centro con la I-45 hacia Katy. Los alcances y los cambios de carril en esas salidas son el patrón habitual. La compañía igual tiene un registro electrónico, un expediente del conductor y una póliza comercial. El condado donde ocurrió el choque, no la ciudad donde usted vive, decide el tribunal. Un choque dentro del Condado de Harris se presenta en Houston; un choque en otro condado a lo largo de la I-10 es otro tribunal.",
         },
         {
-          title: "Accidentes de camión en el Beltway 8 y el Energy Corridor",
-          body: "El Beltway 8 y el Energy Corridor del oeste llevan camiones que nunca pasan por el centro. Sirven a almacenes, plantas y oficinas desde el suroeste hasta el Ship Channel. Camiones de caja, cisternas y de 18 ruedas usan las mismas salidas que el tráfico local. La primera pregunta sigue siendo qué compañía empleaba al conductor y qué póliza aplica.",
+          title: "Accidentes cerca del Ship Channel, Pasadena y Baytown",
+          body: "El Puerto de Houston y el Ship Channel ponen cisternas, camiones de químicos y chasis de contenedores en las vías del lado este, incluidas la I-10, el Loop 610 y las rutas por Pasadena y La Porte, y hacia Baytown. Una cisterna no es una caja seca: la carga se mueve, el camión tarda más en frenar y una placa de materiales peligrosos puede cambiar lo que hay que conservar. Trucking Chicas atiende casos de cisternas en español. El conductor, la compañía y a veces la planta o la terminal que cargó el tanque pueden compartir la responsabilidad.",
+        },
+        {
+          title: "Sin pagos por adelantado",
+          body: "En Trucking Chicas usted no paga nada por adelantado para empezar su caso de accidente de tráiler o camión en Houston. Trabajamos con honorarios de contingencia: la consulta es gratis y no cobramos honorarios de abogado a menos que ganemos. Los honorarios salen de lo que se recupere. Antes de firmar, pregunte cómo se manejan los gastos del caso.",
         },
         {
           title: "Tribunales del Condado de Harris",
@@ -1338,10 +1334,11 @@ const es: Dictionary = {
         },
       ],
       faq: [
-        { q: "¿Qué debo hacer después de un accidente de camión en Houston?", a: "Llame al 911, busque atención médica y fotografíe el camión, cualquier placa de materiales peligrosos, el nombre de la empresa y el número del remolque. No dé una declaración a la aseguradora." },
-        { q: "¿Dónde se presentan los casos de Houston?", a: "Houston está en el Condado de Harris. Las demandas por choques de camión se presentan en los tribunales de distrito del condado, en Houston." },
-        { q: "¿A quién se puede demandar después de un choque con una cisterna en el Ship Channel?", a: "Al conductor, a la compañía de camiones y a veces a la terminal o planta que cargó el tanque. Cuáles aplican depende de quién empleaba al conductor y quién daba mantenimiento al camión." },
-        { q: "¿Cuánto tiempo tengo para presentar una demanda en Texas?", a: "Generalmente dos años contra una compañía privada. Un choque con un vehículo del gobierno puede exigir un aviso mucho antes. Esto es información general, no asesoría legal sobre su plazo." },
+        { q: "¿Cuánto cobra un abogado de accidentes de tráiler en Houston?", a: "Trucking Chicas lleva casos de accidentes de tráiler en Houston con honorarios de contingencia: la consulta es gratis y no cobramos honorarios si no ganamos. Los honorarios salen de lo que se recupere. Pregunte cómo se manejan los gastos del caso antes de firmar." },
+        { q: "¿Tengo que pagar algo por adelantado?", a: "No. Con Trucking Chicas usted no paga honorarios por adelantado en un caso de accidente de camión o tráiler en Houston. La consulta es gratis y no cobramos si no ganamos." },
+        { q: "¿Qué hago si el seguro de la compañía de camiones me llama?", a: "No dé una declaración grabada ni firme nada antes de hablar con un abogado. El ajustador trabaja para la aseguradora de la compañía de camiones, y lo que usted diga puede usarse para reducir su reclamo. Diga que un abogado se comunicará con ellos y llame a Trucking Chicas." },
+        { q: "¿Qué pasa si el tráiler era de una compañía de otro estado?", a: "Una compañía de otro estado con frecuencia puede ser demandada en el Condado de Harris cuando el choque ocurrió en Harris. El estado de las placas no cambia dónde ocurrió el choque. Cuáles compañías responden depende de quién empleaba al conductor y quién controlaba el camión." },
+        { q: "¿Cuánto tiempo tengo para demandar en Texas?", a: "En general, dos años contra una compañía privada. Un choque con un vehículo del gobierno puede exigir un aviso por escrito mucho antes. Esto es información general, no asesoría legal sobre su plazo." },
       ],
     },
     dallas: {
@@ -1531,10 +1528,10 @@ const es: Dictionary = {
       ],
     },
     fortWorth: {
-      heroHeadline: "Abogado de Accidentes de 18 Ruedas en Fort Worth",
+      heroHeadline: "Abogado de accidentes de camión y 18 ruedas en Fort Worth",
       heroSubhead: "¿Lo golpeó un tráiler en la I-35W, la I-30 o la I-20, o un camión que salía de Alliance? Atendemos casos del Condado de Tarrant.",
       localTitle: "La I-35W, la I-30, la I-20, Alliance y los tribunales del Condado de Tarrant",
-      localContent: "Fort Worth es donde la carga norte-sur de la I-35W se encuentra con las rutas este-oeste de la I-30 y la I-20. Al norte de la ciudad, el desarrollo Alliance y el patio intermodal de BNSF pasan la carga del tren al camión. Las demandas por lesiones de choques en Fort Worth se presentan en los tribunales de distrito del Condado de Tarrant, en Fort Worth.",
+      localContent: "Un abogado de accidentes de camión y 18 ruedas en Fort Worth trabaja donde la carga norte-sur de la I-35W se encuentra con las rutas este-oeste de la I-30 y la I-20. Quien busca abogados de accidentes de camiones en Fort Worth encuentra en Trucking Chicas un despacho que atiende en español los choques del Condado de Tarrant. Al norte de la ciudad, el desarrollo Alliance y el patio intermodal de BNSF pasan la carga del tren al camión. Las demandas por lesiones de choques en Fort Worth se presentan en los tribunales de distrito del Condado de Tarrant, en Fort Worth.",
       localDetails: [
         "El Sistema de Información de Registros de Choques (CRIS) de TxDOT registró 1,716 choques con vehículos comerciales en el Condado de Tarrant en 2024, incluidos 19 choques fatales y 19 muertes. Fort Worth no tiene un total aparte del condado. Arlington y el resto del Condado de Tarrant están en la misma cuenta. Las cifras salen de los reportes de oficiales de paz procesados por TxDOT.",
         "Alliance, a lo largo de la I-35W cerca del Texas Motor Speedway, es un centro de tren a camión. Los contenedores bajan de los trenes de BNSF y salen en camiones de 18 ruedas que luego usan la I-35W, la SH-114 y la SH-170. Es un patrón distinto de la carga de paso en la I-30: más camiones de patio, más vueltas hacia almacenes y más camiones que entran a la interestatal ya cargados.",
@@ -1554,27 +1551,27 @@ const es: Dictionary = {
       ],
       truckTypes: [
         {
-          title: "Accidentes de camión en la I-35W en Fort Worth",
-          body: "La I-35W es la ruta de camiones por Fort Worth. Los de 18 ruedas la recorren desde el mixmaster del sur hacia Alliance y más al norte. El intercambio del centro con la I-30 es donde la carga este-oeste cruza esa corriente. Un choque en la I-35W dentro de Fort Worth es un caso del Condado de Tarrant, presentado en los tribunales de distrito de Fort Worth. El registro electrónico y el expediente del conductor son la base del reclamo.",
+          title: "Abogados de accidentes de camiones en Fort Worth: qué cubrimos",
+          body: "Trucking Chicas lleva casos de choques con camiones de 18 ruedas, tráileres, camiones de reparto, camiones de caja, camiones de volteo y cisternas en Fort Worth. Atendemos en español, la consulta es gratis y no cobramos si no ganamos. En cada caso pedimos pronto el registro electrónico, el expediente del conductor y la póliza de la compañía, antes de que se pierdan.",
         },
         {
-          title: "Accidentes de camión en la I-30 y la I-20",
-          body: "La I-30 lleva los camiones que cruzan entre Fort Worth y Dallas, en lugar de ir al norte o al sur. La I-20 hace el mismo trabajo en el sur del condado, por Benbrook y los almacenes hacia Arlington. Las dos vías mezclan carga de paso con salidas locales. Un choque en cualquiera de las dos dentro del Condado de Tarrant se queda en los tribunales de Fort Worth, aunque el camión solo iba de paso.",
+          title: "Accidentes de tráiler en la I-35W, la I-30, la I-20 y la Loop 820",
+          body: "La I-35W es la ruta de camiones por Fort Worth, desde el intercambio del centro con la I-30 hasta Alliance. La I-30 lleva los camiones que cruzan entre Fort Worth y Dallas, y la I-20 hace el mismo trabajo en el sur del condado, por Benbrook. La Loop 820 rodea la ciudad y se conecta con esas vías. Todas mezclan carga de paso con salidas locales. Un choque en cualquiera de ellas dentro del Condado de Tarrant se queda en los tribunales de Fort Worth, aunque el camión solo iba de paso.",
         },
         {
-          title: "Accidentes de tren a camión en Alliance",
+          title: "Camiones de distribución cerca de Alliance",
           body: "La instalación intermodal de BNSF en Alliance es donde los contenedores pasan del tren al camión. Luego esos camiones usan la I-35W y las vías laterales alrededor del Texas Motor Speedway. Movimientos de patio, vueltas cerradas y camiones que entran a la autopista desde la entrada de un almacén son los hechos habituales. La empresa del remolque no siempre es la que empleaba al conductor, así que hay que identificar la compañía y la póliza antes de enviar el reclamo al asegurador equivocado.",
         },
         {
-          title: "Tribunales del Condado de Tarrant",
+          title: "Casos en el Condado de Tarrant",
           body: "Fort Worth es la cabecera del Condado de Tarrant. Las demandas por lesiones de camión en la ciudad se presentan en los tribunales de distrito del condado, en Fort Worth. Los choques de Arlington también son casos del Condado de Tarrant, en los mismos tribunales. El tribunal municipal es para faltas de la ciudad. Un reclamo grave contra una compañía de camiones es un caso civil en un tribunal de distrito.",
         },
       ],
       faq: [
-        { q: "¿Qué debo hacer después de un accidente de camión en Fort Worth?", a: "Llame al 911, busque atención médica y fotografíe el camión, el nombre de la empresa y el número del remolque. No dé una declaración a la aseguradora. Llame a un abogado para que se conserve el registro electrónico." },
-        { q: "¿Dónde se presentan los casos de Fort Worth?", a: "Fort Worth está en el Condado de Tarrant. Las demandas por choques de camión se presentan en los tribunales de distrito del condado, en Fort Worth." },
-        { q: "¿A quién se puede demandar después de un choque en Alliance?", a: "Al conductor, a la compañía de camiones y a veces a la empresa que cargó el contenedor o contrató el camión. Cuáles aplican depende de quién empleaba al conductor y quién controlaba el camión." },
-        { q: "¿Cuánto tiempo tengo para presentar una demanda en Texas?", a: "Generalmente dos años contra una compañía privada. Un choque con un vehículo del gobierno puede exigir un aviso mucho antes. Esto es información general, no asesoría legal sobre su plazo." },
+        { q: "¿Cuánto cobra un abogado de accidentes de camión en Fort Worth?", a: "Trucking Chicas lleva casos de accidentes de camión en Fort Worth con honorarios de contingencia: la consulta es gratis y no cobramos honorarios si no ganamos. Los honorarios salen de lo que se recupere. Pregunte cómo se manejan los gastos del caso antes de firmar." },
+        { q: "¿Qué hago después de un choque con un camión en Fort Worth?", a: "Llame al 911, busque atención médica y fotografíe el camión, el nombre de la empresa y el número del remolque. No dé una declaración a la aseguradora. Luego llame a Trucking Chicas, que atiende choques en Fort Worth y el Condado de Tarrant, para que se conserve el registro electrónico del camión." },
+        { q: "¿Cuánto tiempo tengo para demandar en Texas?", a: "En general, dos años contra una compañía privada. Un choque con un vehículo del gobierno puede exigir un aviso por escrito mucho antes. Esto es información general, no asesoría legal sobre su plazo." },
+        { q: "¿Qué hago si el seguro de la compañía de camiones me llama?", a: "No dé una declaración grabada ni firme nada antes de hablar con un abogado. Diga que un abogado se comunicará con ellos y llame a Trucking Chicas. Lo que usted diga a la aseguradora de la compañía de camiones puede usarse para reducir su reclamo." },
       ],
     },
     elPaso: {

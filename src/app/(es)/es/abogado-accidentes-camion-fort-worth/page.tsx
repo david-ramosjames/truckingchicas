@@ -13,9 +13,9 @@ import { cityLegalServiceSchema, breadcrumbSchema, faqSchema } from "@/lib/schem
 import { IMAGES } from "@/lib/images";
 import CityLawsuitSection from "@/components/CityLawsuitSection";
 
-const FORT_WORTH_TITLE = "Abogado de Accidentes de 18 Ruedas en Fort Worth | Trucking Chicas";
+const FORT_WORTH_TITLE = "Abogados de Accidentes de Camión en Fort Worth, TX";
 const FORT_WORTH_DESCRIPTION =
-  "¿Choque con un tráiler en la I-35W, la I-30 o la I-20, o cerca de Alliance? Casos del Condado de Tarrant. Consulta gratis. No cobramos si no ganamos.";
+  "¿Lo chocó un camión o tráiler en Fort Worth? Abogados que hablan español. Consulta gratis y no cobramos si no ganamos. Casos en el Condado de Tarrant.";
 
 export const metadata: Metadata = {
   title: { absolute: FORT_WORTH_TITLE },
@@ -48,6 +48,13 @@ export default function FortWorthPageES() {
       <JsonLd data={faqSchema(d.faq)} />
       <HeroSection dict={dict} locale="es" headline={d.heroHeadline} subhead={d.heroSubhead} />
 
+      <section className="border-y border-gray-200 bg-brand-cream py-4">
+        <div className="mx-auto max-w-3xl px-4 text-center text-base font-semibold text-brand-navy">
+          Servimos Fort Worth y el Condado de Tarrant. Llame ahora:{" "}
+          <a href={`tel:+1${PHONE_NUMBER}`} className="underline hover:text-brand-red">{PHONE_DISPLAY}</a>
+        </div>
+      </section>
+
       <section className="py-12">
         <div className="mx-auto max-w-3xl px-4 flex justify-center">
           <Image src={IMAGES.cities.fortWorth} alt="Fort Worth, Texas" width={800} height={450} className="rounded-xl" />
@@ -70,6 +77,9 @@ export default function FortWorthPageES() {
             <div key={item.title}>
               <h2 className="text-3xl font-bold text-brand-navy">{item.title}</h2>
               <p className="mt-4 text-lg leading-relaxed text-gray-600">{item.body}</p>
+              {item.title === "Casos en el Condado de Tarrant" && (
+                <p className="mt-4 text-lg leading-relaxed text-gray-600">¿Su choque fue en Arlington? Vea nuestra página de <Link href={routes.arlington} className="font-semibold text-brand-navy underline hover:text-brand-red">abogado de accidentes de camión en Arlington</Link>.</p>
+              )}
             </div>
           ))}
         </div>
@@ -115,11 +125,19 @@ export default function FortWorthPageES() {
       <CTASection dict={dict} locale="es" variant="dark" />
       <section className="py-16"><div className="mx-auto max-w-6xl px-4"><h2 className="text-center text-3xl font-bold text-brand-navy">{cp.whyUsTitle}</h2><div className="mt-10 grid gap-6 sm:grid-cols-2">{cp.whyUsItems.map((item) => (<div key={item.title} className="card-lift rounded-xl bg-white p-6 shadow-md"><h3 className="text-lg font-bold text-brand-navy">{item.title}</h3><p className="mt-2 text-sm leading-relaxed text-gray-600">{item.desc}</p></div>))}</div></div></section>
       <section className="bg-gray-50 py-16"><div className="mx-auto max-w-3xl px-4"><h2 className="text-center text-3xl font-bold text-brand-navy">Preguntas Frecuentes: Fort Worth</h2><div className="mt-10"><FAQAccordion items={d.faq} /></div></div></section>
-            <section className="py-8">
-        <div className="mx-auto max-w-3xl px-4 text-center text-lg text-gray-700">
-          ¿Su accidente fue en otra ciudad? Vea nuestros <Link href={routes.truckAccident} className="font-semibold text-brand-red underline">abogados de accidentes de camión en Texas</Link>.
+      <section className="py-8">
+        <div className="mx-auto max-w-3xl px-4">
+          <p className="text-lg leading-relaxed text-gray-600">
+            ¿Su accidente fue en otra parte de Texas? Vea nuestros{" "}
+            <Link href={routes.truckAccident} className="font-semibold text-brand-red underline">abogados de accidentes de camión en Texas</Link>.
+          </p>
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">
+            Versión en inglés:{" "}
+            <Link href={ROUTES.en.fortWorth} className="font-semibold text-brand-navy underline hover:text-brand-red">Truck accident lawyer in Fort Worth (English version)</Link>
+          </p>
         </div>
       </section>
+
 
 <NearbyAreas currentCity="fortWorth" locale="es" />
       <section className="bg-brand-cream py-16"><div className="mx-auto max-w-3xl px-4 text-center"><h2 className="text-3xl font-bold text-brand-navy">{cp.finalCtaHeading}</h2><p className="mt-4 text-lg text-gray-600">{cp.finalCtaSubhead}</p><div className="mt-8"><a href={`tel:+1${PHONE_NUMBER}`} className="btn-lift btn-glow-coral inline-flex items-center gap-3 rounded-xl bg-brand-red px-10 py-4 text-lg font-bold text-white shadow-lg transition-colors hover:bg-brand-red-light"><svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" /></svg>Llame Ahora: {PHONE_DISPLAY}</a></div><p className="mt-4 text-sm text-gray-500">{dict.cta.microcopy}</p></div></section>

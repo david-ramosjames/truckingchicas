@@ -13,9 +13,9 @@ import NearbyAreas from "@/components/NearbyAreas";
 import JsonLd from "@/components/JsonLd";
 import { cityLegalServiceSchema, breadcrumbSchema, faqSchema } from "@/lib/schema";
 
-const MCALLEN_TITLE = "Abogado de Accidentes de 18 Ruedas en McAllen | Trucking Chicas";
+const MCALLEN_TITLE = "Abogados de Accidentes de Camión en McAllen, TX";
 const MCALLEN_DESCRIPTION =
-  "¿Choque con un tráiler en la US-83 o la I-2 en McAllen? Casos del Condado de Hidalgo. Consulta gratis. No cobramos si no ganamos.";
+  "¿Lo chocó un camión o tráiler en McAllen? Abogados que hablan español. Consulta gratis y no cobramos si no ganamos. Casos en el Condado de Hidalgo.";
 
 export const metadata: Metadata = {
   title: { absolute: MCALLEN_TITLE },
@@ -48,6 +48,13 @@ export default function McAllenPageES() {
       <JsonLd data={faqSchema(d.faq)} />
 
       <HeroSection dict={dict} locale="es" headline={d.heroHeadline} subhead={d.heroSubhead} />
+
+      <section className="border-y border-gray-200 bg-brand-cream py-4">
+        <div className="mx-auto max-w-3xl px-4 text-center text-base font-semibold text-brand-navy">
+          Servimos McAllen y el Condado de Hidalgo. Llame ahora:{" "}
+          <a href={`tel:+1${PHONE_NUMBER}`} className="underline hover:text-brand-red">{PHONE_DISPLAY}</a>
+        </div>
+      </section>
 
       {/* City photo */}
       <section className="py-12">
@@ -176,11 +183,19 @@ export default function McAllenPageES() {
       </section>
 
       {/* Áreas Cercanas */}
-            <section className="py-8">
-        <div className="mx-auto max-w-3xl px-4 text-center text-lg text-gray-700">
-          ¿Su accidente fue en otra ciudad? Vea nuestros <Link href={routes.truckAccident} className="font-semibold text-brand-red underline">abogados de accidentes de camión en Texas</Link>.
+      <section className="py-8">
+        <div className="mx-auto max-w-3xl px-4">
+          <p className="text-lg leading-relaxed text-gray-600">
+            ¿Su accidente fue en otra parte de Texas? Vea nuestros{" "}
+            <Link href={routes.truckAccident} className="font-semibold text-brand-red underline">abogados de accidentes de camión en Texas</Link>.
+          </p>
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">
+            Versión en inglés:{" "}
+            <Link href={ROUTES.en.mcallen} className="font-semibold text-brand-navy underline hover:text-brand-red">Truck accident lawyer in McAllen (English version)</Link>
+          </p>
         </div>
       </section>
+
 
 <NearbyAreas currentCity="mcallen" locale="es" />
 
