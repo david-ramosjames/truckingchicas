@@ -13,9 +13,13 @@ import { cityLegalServiceSchema, breadcrumbSchema, faqSchema } from "@/lib/schem
 import { IMAGES } from "@/lib/images";
 import CityLawsuitSection from "@/components/CityLawsuitSection";
 
+const ARLINGTON_TITLE = "Abogados de Accidentes de Camión en Arlington, TX";
+const ARLINGTON_DESCRIPTION =
+  "¿Lo chocó un camión o tráiler en Arlington? Abogados que hablan español. Consulta gratis y no cobramos si no ganamos. Casos en el Condado de Tarrant.";
+
 export const metadata: Metadata = {
-  title: { absolute: "Abogado de Accidentes de Camión y 18 Ruedas en Arlington | TX" },
-  description: "Abogado de accidentes de camión y 18 ruedas en Arlington. Choques en la I-30, I-20 y SH-360, incluidos camiones de basura y de UPS o FedEx. Condado de Tarrant.",
+  title: { absolute: ARLINGTON_TITLE },
+  description: ARLINGTON_DESCRIPTION,
   alternates: {
     canonical: `${SITE_URL}/es/abogado-accidentes-camion-arlington`,
     languages: {
@@ -25,8 +29,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Abogado de Accidentes de Camión y 18 Ruedas en Arlington | TX",
-    description: "Abogado de accidentes de camión y 18 ruedas en Arlington. Choques en la I-30, I-20 y SH-360, incluidos camiones de basura y de UPS o FedEx. Condado de Tarrant.",
+    title: ARLINGTON_TITLE,
+    description: ARLINGTON_DESCRIPTION,
     url: `${SITE_URL}/es/abogado-accidentes-camion-arlington`,
   },
 };
@@ -43,6 +47,13 @@ export default function ArlingtonPageES() {
       <JsonLd data={breadcrumbSchema([{ name: "Inicio", url: "/es" }, { name: "Áreas que Servimos", url: "/es/areas-que-servimos" }, { name: "Arlington", url: "/es/abogado-accidentes-camion-arlington" }])} />
       <JsonLd data={faqSchema(d.faq)} />
       <HeroSection dict={dict} locale="es" headline={d.heroHeadline} subhead={d.heroSubhead} />
+
+      <section className="border-y border-gray-200 bg-brand-cream py-4">
+        <div className="mx-auto max-w-3xl px-4 text-center text-base font-semibold text-brand-navy">
+          Servimos Arlington y el Condado de Tarrant. Llame ahora:{" "}
+          <a href={`tel:+1${PHONE_NUMBER}`} className="underline hover:text-brand-red">{PHONE_DISPLAY}</a>
+        </div>
+      </section>
 
       <section className="py-12">
         <div className="mx-auto max-w-3xl px-4 flex justify-center">
@@ -122,8 +133,15 @@ export default function ArlingtonPageES() {
       <section className="py-16"><div className="mx-auto max-w-6xl px-4"><h2 className="text-center text-3xl font-bold text-brand-navy">{cp.whyUsTitle}</h2><div className="mt-10 grid gap-6 sm:grid-cols-2">{cp.whyUsItems.map((item) => (<div key={item.title} className="card-lift rounded-xl bg-white p-6 shadow-md"><h3 className="text-lg font-bold text-brand-navy">{item.title}</h3><p className="mt-2 text-sm leading-relaxed text-gray-600">{item.desc}</p></div>))}</div></div></section>
       <section className="bg-gray-50 py-16"><div className="mx-auto max-w-3xl px-4"><h2 className="text-center text-3xl font-bold text-brand-navy">Preguntas Frecuentes: Arlington</h2><div className="mt-10"><FAQAccordion items={d.faq} /></div></div></section>
             <section className="py-8">
-        <div className="mx-auto max-w-3xl px-4 text-center text-lg text-gray-700">
-          ¿Su accidente fue en otra ciudad? Vea nuestros <Link href={routes.truckAccident} className="font-semibold text-brand-red underline">abogados de accidentes de camión en Texas</Link>.
+        <div className="mx-auto max-w-3xl px-4">
+          <p className="text-lg leading-relaxed text-gray-600">
+            ¿Su accidente fue en otra parte de Texas? Vea nuestros{" "}
+            <Link href={routes.truckAccident} className="font-semibold text-brand-red underline">abogados de accidentes de camión en Texas</Link>.
+          </p>
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">
+            Versión en inglés:{" "}
+            <Link href={ROUTES.en.arlington} className="font-semibold text-brand-navy underline hover:text-brand-red">Truck accident lawyer in Arlington (English version)</Link>
+          </p>
         </div>
       </section>
 

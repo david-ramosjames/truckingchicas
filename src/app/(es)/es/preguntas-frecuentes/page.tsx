@@ -9,7 +9,7 @@ import JsonLd from "@/components/JsonLd";
 import { faqSchema, breadcrumbSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Preguntas Frecuentes sobre Accidentes de Camión",
+  title: { absolute: "Preguntas Frecuentes sobre Accidentes de Camión" },
   description:
     "Obtén respuestas a preguntas comunes sobre reclamaciones por accidentes de camión en Texas, incluyendo responsabilidad, compensación y el plazo de prescripción.",
   alternates: {

@@ -15,7 +15,7 @@ import { cityLegalServiceSchema, breadcrumbSchema, faqSchema } from "@/lib/schem
 
 const MCALLEN_TITLE = "Abogados de Accidentes de Camión en McAllen, TX";
 const MCALLEN_DESCRIPTION =
-  "¿Lo chocó un camión o tráiler en McAllen? Abogados que hablan español. Consulta gratis y no cobramos si no ganamos. Casos en el Condado de Hidalgo.";
+  "Cerca de mí: abogadas de accidentes de camión en McAllen. Consulta gratis y no cobramos si no ganamos. Condado de Hidalgo.";
 
 export const metadata: Metadata = {
   title: { absolute: MCALLEN_TITLE },

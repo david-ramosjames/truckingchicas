@@ -5,7 +5,7 @@ import { PHONE_DISPLAY, FIRM_ADDRESS, SITE_URL } from "@/lib/constants";
 
 export const metadata: Metadata = {
   title: "Terms of Use",
-  description: "Terms of Use for the Trucking Chicas website.",
+  description: "Terms for using the Trucking Chicas website, including forms, content, and online services.",
   alternates: { canonical: `${SITE_URL}/terms-of-use` },
 };
 

@@ -7,7 +7,7 @@ import JsonLd from "@/components/JsonLd";
 import { localBusinessSchema, breadcrumbSchema, faqSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "¿Puedo Demandar a un Camionero? (Semáforos y Más)",
+  title: { absolute: "¿Puedo Demandar a un Camionero? (Semáforos y Más)" },
   description: "¿Puedo demandar a un camionero en Texas? Sí, por un semáforo en rojo y por otra negligencia al volante. Consulta gratis.",
   alternates: {
     canonical: `${SITE_URL}/es/ayuda-accidente-camion/puedo-demandar-conductor`,

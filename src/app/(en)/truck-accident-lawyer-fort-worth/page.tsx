@@ -13,7 +13,7 @@ import { cityLegalServiceSchema, breadcrumbSchema, faqSchema } from "@/lib/schem
 import { IMAGES } from "@/lib/images";
 import CityLawsuitSection from "@/components/CityLawsuitSection";
 
-const FORT_WORTH_TITLE = "Fort Worth 18-Wheeler & Truck Accident Lawyer | Trucking Chicas";
+const FORT_WORTH_TITLE = "Fort Worth 18-Wheeler & Truck Accident Lawyer";
 const FORT_WORTH_DESCRIPTION =
   "Hurt by an 18-wheeler on I-35W, I-30, or I-20, or near Alliance? Tarrant County cases. Free consultation. No fee unless we win.";
 

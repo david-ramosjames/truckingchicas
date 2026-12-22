@@ -8,7 +8,7 @@ import JsonLd from "@/components/JsonLd";
 import { localBusinessSchema, breadcrumbSchema, faqSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Average 18-Wheeler Accident Settlement in Texas",
+  title: { absolute: "Average 18-Wheeler Accident Settlement in Texas" },
   description: "How Texas 18-wheeler settlement amounts are calculated, using a publicly reported jury verdict. There is no single average. Free case review.",
   alternates: {
     canonical: `${SITE_URL}/truck-accident-help/average-18-wheeler-settlement`,

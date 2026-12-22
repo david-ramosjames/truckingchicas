@@ -15,7 +15,7 @@ import CityLawsuitSection from "@/components/CityLawsuitSection";
 
 const DALLAS_TITLE = "Dallas 18-Wheeler & Truck Accident Lawyer | Trucking Chicas";
 const DALLAS_DESCRIPTION =
-  "Hurt by an 18-wheeler on I-35E, I-30, I-20, or I-45, or by Inland Port distribution traffic? Dallas County cases. Free consultation. No fee unless we win.";
+  "Filing a truck crash lawsuit in Dallas County? Free consultation, no fee unless we win. I-35E, I-30, I-20, and Inland Port cases.";
 
 export const metadata: Metadata = {
   title: { absolute: DALLAS_TITLE },

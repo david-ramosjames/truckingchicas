@@ -14,7 +14,7 @@ import PracticeExpandSections from "@/components/PracticeExpandSections";
 import FAQAccordion from "@/components/FAQAccordion";
 
 export const metadata: Metadata = {
-  title: "Abogado de Accidentes de 18 Ruedas en Texas",
+  title: { absolute: "Abogado de Accidentes de 18 Ruedas en Texas" },
   description: "¿Choque con un tráiler en la I-35, I-10, I-45 o I-20? Casos contra compañías interestatales. Consulta gratis. No cobramos si no ganamos.",
   alternates: {
     canonical: `${SITE_URL}/es/abogado-accidentes-18-ruedas`,

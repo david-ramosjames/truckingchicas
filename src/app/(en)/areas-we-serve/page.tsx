@@ -13,7 +13,7 @@ import JsonLd from "@/components/JsonLd";
 import { localBusinessSchema, breadcrumbSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Areas We Serve: Texas Truck Accident Lawyer",
+  title: { absolute: "Areas We Serve: Texas Truck Accident Lawyer" },
   description:
     "Trucking Chicas serves truck and 18-wheeler accident victims across Texas, including Houston, Dallas, Austin, San Antonio, and more.",
   alternates: {

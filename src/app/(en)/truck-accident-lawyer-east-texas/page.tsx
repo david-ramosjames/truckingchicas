@@ -13,9 +13,9 @@ import { cityLegalServiceSchema, breadcrumbSchema, faqSchema } from "@/lib/schem
 import { IMAGES } from "@/lib/images";
 import CityLawsuitSection from "@/components/CityLawsuitSection";
 
-const EAST_TEXAS_TITLE = "East Texas Truck Accident Lawyer | Crockett, Lufkin, Nacogdoches";
+const EAST_TEXAS_TITLE = "East Texas Truck Accident Lawyer: Crockett, Lufkin";
 const EAST_TEXAS_DESCRIPTION =
-  "Hurt by an 18-wheeler or logging truck near Crockett, Lufkin, or Nacogdoches? Houston, Angelina, and Nacogdoches County cases. Free consultation. No fee unless we win.";
+  "Hurt by an 18-wheeler or logging truck near Crockett, Lufkin or Nacogdoches? Free consultation, no fee unless we win.";
 
 export const metadata: Metadata = {
   title: { absolute: EAST_TEXAS_TITLE },

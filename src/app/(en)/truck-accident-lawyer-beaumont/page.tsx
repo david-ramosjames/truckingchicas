@@ -12,7 +12,7 @@ import NearbyAreas from "@/components/NearbyAreas";
 import JsonLd from "@/components/JsonLd";
 import { cityLegalServiceSchema, breadcrumbSchema, faqSchema } from "@/lib/schema";
 
-const BEAUMONT_TITLE = "Beaumont 18-Wheeler & Truck Accident Lawyer | Trucking Chicas";
+const BEAUMONT_TITLE = "Beaumont 18-Wheeler & Truck Accident Lawyer";
 const BEAUMONT_DESCRIPTION =
   "Hurt by an 18-wheeler or tanker on I-10 or near the Port of Beaumont? Jefferson County cases. Free consultation. No fee unless we win.";
 

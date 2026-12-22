@@ -13,8 +13,9 @@ import { cityLegalServiceSchema, breadcrumbSchema, faqSchema } from "@/lib/schem
 import { IMAGES } from "@/lib/images";
 import CityLawsuitSection from "@/components/CityLawsuitSection";
 
-const LUBBOCK_TITLE = "Abogado de Accidentes de 18 Ruedas en Lubbock | Trucking Chicas";
-const LUBBOCK_DESCRIPTION = "¿Choque con un camión agrícola, petrolero o de 18 ruedas en Lubbock? Casos del Condado de Lubbock. Consulta gratis. No cobramos si no ganamos.";
+const LUBBOCK_TITLE = "Abogados de Accidentes de Camión en Lubbock, TX";
+const LUBBOCK_DESCRIPTION =
+  "¿Lo chocó un camión o tráiler en Lubbock? Abogados que hablan español. Consulta gratis y no cobramos si no ganamos. Casos en el Condado de Lubbock.";
 
 export const metadata: Metadata = {
   title: { absolute: LUBBOCK_TITLE },
@@ -46,6 +47,13 @@ export default function LubbockPageES() {
       <JsonLd data={breadcrumbSchema([{ name: "Inicio", url: "/es" }, { name: "Áreas que Servimos", url: "/es/areas-que-servimos" }, { name: "Lubbock", url: "/es/abogado-accidentes-camion-lubbock" }])} />
       <JsonLd data={faqSchema(d.faq)} />
       <HeroSection dict={dict} locale="es" headline={d.heroHeadline} subhead={d.heroSubhead} />
+
+      <section className="border-y border-gray-200 bg-brand-cream py-4">
+        <div className="mx-auto max-w-3xl px-4 text-center text-base font-semibold text-brand-navy">
+          Servimos Lubbock y el Condado de Lubbock. Llame ahora:{" "}
+          <a href={`tel:+1${PHONE_NUMBER}`} className="underline hover:text-brand-red">{PHONE_DISPLAY}</a>
+        </div>
+      </section>
 
       <section className="py-12">
         <div className="mx-auto max-w-3xl px-4 flex justify-center">
@@ -115,8 +123,15 @@ export default function LubbockPageES() {
       <section className="py-16"><div className="mx-auto max-w-6xl px-4"><h2 className="text-center text-3xl font-bold text-brand-navy">{cp.whyUsTitle}</h2><div className="mt-10 grid gap-6 sm:grid-cols-2">{cp.whyUsItems.map((item) => (<div key={item.title} className="card-lift rounded-xl bg-white p-6 shadow-md"><h3 className="text-lg font-bold text-brand-navy">{item.title}</h3><p className="mt-2 text-sm leading-relaxed text-gray-600">{item.desc}</p></div>))}</div></div></section>
       <section className="bg-gray-50 py-16"><div className="mx-auto max-w-3xl px-4"><h2 className="text-center text-3xl font-bold text-brand-navy">Preguntas Frecuentes: Lubbock</h2><div className="mt-10"><FAQAccordion items={d.faq} /></div></div></section>
             <section className="py-8">
-        <div className="mx-auto max-w-3xl px-4 text-center text-lg text-gray-700">
-          ¿Su accidente fue en otra ciudad? Vea nuestros <Link href={routes.truckAccident} className="font-semibold text-brand-red underline">abogados de accidentes de camión en Texas</Link>.
+        <div className="mx-auto max-w-3xl px-4">
+          <p className="text-lg leading-relaxed text-gray-600">
+            ¿Su accidente fue en otra parte de Texas? Vea nuestros{" "}
+            <Link href={routes.truckAccident} className="font-semibold text-brand-red underline">abogados de accidentes de camión en Texas</Link>.
+          </p>
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">
+            Versión en inglés:{" "}
+            <Link href={ROUTES.en.lubbock} className="font-semibold text-brand-navy underline hover:text-brand-red">Truck accident lawyer in Lubbock (English version)</Link>
+          </p>
         </div>
       </section>
 

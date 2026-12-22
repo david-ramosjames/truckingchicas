@@ -19,6 +19,19 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // www host → apex, including sitemap.xml and robots.txt
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.truckingchicas.com" }],
+        destination: "https://truckingchicas.com/:path*",
+        permanent: true,
+      },
+      {
+        source: "/",
+        has: [{ type: "host", value: "www.truckingchicas.com" }],
+        destination: "https://truckingchicas.com/",
+        permanent: true,
+      },
       // Recover malformed language links using the same registry as the switcher.
       ...(Object.keys(ROUTES.en) as Array<keyof typeof ROUTES.en>).flatMap((key) => {
         if (key === "home") return [];

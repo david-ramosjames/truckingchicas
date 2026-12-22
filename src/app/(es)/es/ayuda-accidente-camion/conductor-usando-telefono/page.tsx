@@ -7,7 +7,7 @@ import JsonLd from "@/components/JsonLd";
 import { localBusinessSchema, breadcrumbSchema, faqSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "¿Qué Pasa Si el Camionero Estaba Usando Su Teléfono?",
+  title: { absolute: "¿Qué Pasa Si el Camionero Estaba Usando Su Teléfono?" },
   description: "¿Estaba el camionero usando su teléfono cuando lo golpeó? Aprenda cómo la distracción fortalece su caso en Texas. Consulta gratis con Trucking Chicas.",
   alternates: {
     canonical: `${SITE_URL}/es/ayuda-accidente-camion/conductor-usando-telefono`,

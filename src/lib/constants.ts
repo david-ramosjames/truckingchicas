@@ -8,6 +8,8 @@ function normalizeSiteUrl(value: string): string {
 export const SITE_URL = normalizeSiteUrl(
   process.env.NEXT_PUBLIC_SITE_URL || "https://truckingchicas.com",
 );
+/** Canonical sitemap URL. Always apex (no www). */
+export const SITEMAP_URL = `${SITE_URL}/sitemap.xml`;
 export const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || "GTM-NPDX5545";
 
 // CallRail Dynamic Number Insertion (swap.js). This is a public CDN script —

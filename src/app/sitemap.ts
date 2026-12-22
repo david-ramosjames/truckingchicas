@@ -13,12 +13,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       const city = key in IMAGES.cities ? key as keyof typeof IMAGES.cities : undefined;
       const routeKey = key as keyof typeof ROUTES.en;
       all.push({
-        url: `${SITE_URL}${path}`,
+        url: `${SITE_URL}${path}`.replace("://www.", "://"),
         ...(city ? { images: [IMAGES.cities[city], IMAGES.maps[city]] } : {}),
         alternates: {
           languages: {
-            en: `${SITE_URL}${ROUTES.en[routeKey]}`,
-            es: `${SITE_URL}${ROUTES.es[routeKey]}`,
+            en: `${SITE_URL}${ROUTES.en[routeKey]}`.replace("://www.", "://"),
+            es: `${SITE_URL}${ROUTES.es[routeKey]}`.replace("://www.", "://"),
           },
         },
         lastModified,
@@ -31,7 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Standalone legal pages (not part of ROUTES)
   ["/privacy-policy", "/terms-of-use"].forEach((path) => {
     all.push({
-      url: `${SITE_URL}${path}`,
+      url: `${SITE_URL}${path}`.replace("://www.", "://"),
       lastModified,
       changeFrequency: "yearly",
       priority: 0.3,

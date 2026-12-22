@@ -7,7 +7,7 @@ import JsonLd from "@/components/JsonLd";
 import { localBusinessSchema, breadcrumbSchema, faqSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Acuerdo Promedio de un Accidente de 18 Ruedas en Texas",
+  title: { absolute: "Acuerdo Promedio de un Accidente de 18 Ruedas en Texas" },
   description: "Cómo se calcula un acuerdo de accidente de 18 ruedas en Texas, con un veredicto público. No hay un promedio único. Consulta gratis.",
   alternates: {
     canonical: `${SITE_URL}/es/ayuda-accidente-camion/acuerdo-promedio-18-ruedas`,

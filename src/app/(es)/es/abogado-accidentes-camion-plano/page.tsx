@@ -13,8 +13,9 @@ import { cityLegalServiceSchema, breadcrumbSchema, faqSchema } from "@/lib/schem
 import { IMAGES } from "@/lib/images";
 import CityLawsuitSection from "@/components/CityLawsuitSection";
 
-const PLANO_TITLE = "Abogado de Accidentes de 18 Ruedas en Plano | Trucking Chicas";
-const PLANO_DESCRIPTION = "¿Choque con un camión de reparto o un tráiler en la US-75 en Plano? Casos del Condado de Collin. Consulta gratis. No cobramos si no ganamos.";
+const PLANO_TITLE = "Abogados de Accidentes de Camión en Plano, TX";
+const PLANO_DESCRIPTION =
+  "¿Lo chocó un camión o tráiler en Plano? Abogados que hablan español. Consulta gratis y no cobramos si no ganamos. Casos en el Condado de Collin.";
 
 export const metadata: Metadata = {
   title: { absolute: PLANO_TITLE },
@@ -46,6 +47,13 @@ export default function PlanoPageES() {
       <JsonLd data={breadcrumbSchema([{ name: "Inicio", url: "/es" }, { name: "Áreas que Servimos", url: "/es/areas-que-servimos" }, { name: "Plano", url: "/es/abogado-accidentes-camion-plano" }])} />
       <JsonLd data={faqSchema(d.faq)} />
       <HeroSection dict={dict} locale="es" headline={d.heroHeadline} subhead={d.heroSubhead} />
+
+      <section className="border-y border-gray-200 bg-brand-cream py-4">
+        <div className="mx-auto max-w-3xl px-4 text-center text-base font-semibold text-brand-navy">
+          Servimos Plano y el Condado de Collin. Llame ahora:{" "}
+          <a href={`tel:+1${PHONE_NUMBER}`} className="underline hover:text-brand-red">{PHONE_DISPLAY}</a>
+        </div>
+      </section>
 
       <section className="py-12">
         <div className="mx-auto max-w-3xl px-4 flex justify-center">
@@ -115,8 +123,15 @@ export default function PlanoPageES() {
       <section className="py-16"><div className="mx-auto max-w-6xl px-4"><h2 className="text-center text-3xl font-bold text-brand-navy">{cp.whyUsTitle}</h2><div className="mt-10 grid gap-6 sm:grid-cols-2">{cp.whyUsItems.map((item) => (<div key={item.title} className="card-lift rounded-xl bg-white p-6 shadow-md"><h3 className="text-lg font-bold text-brand-navy">{item.title}</h3><p className="mt-2 text-sm leading-relaxed text-gray-600">{item.desc}</p></div>))}</div></div></section>
       <section className="bg-gray-50 py-16"><div className="mx-auto max-w-3xl px-4"><h2 className="text-center text-3xl font-bold text-brand-navy">Preguntas Frecuentes: Plano</h2><div className="mt-10"><FAQAccordion items={d.faq} /></div></div></section>
             <section className="py-8">
-        <div className="mx-auto max-w-3xl px-4 text-center text-lg text-gray-700">
-          ¿Su accidente fue en otra ciudad? Vea nuestros <Link href={routes.truckAccident} className="font-semibold text-brand-red underline">abogados de accidentes de camión en Texas</Link>.
+        <div className="mx-auto max-w-3xl px-4">
+          <p className="text-lg leading-relaxed text-gray-600">
+            ¿Su accidente fue en otra parte de Texas? Vea nuestros{" "}
+            <Link href={routes.truckAccident} className="font-semibold text-brand-red underline">abogados de accidentes de camión en Texas</Link>.
+          </p>
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">
+            Versión en inglés:{" "}
+            <Link href={ROUTES.en.plano} className="font-semibold text-brand-navy underline hover:text-brand-red">Truck accident lawyer in Plano (English version)</Link>
+          </p>
         </div>
       </section>
 

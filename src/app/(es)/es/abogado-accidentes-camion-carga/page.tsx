@@ -14,7 +14,7 @@ import PracticeExpandSections from "@/components/PracticeExpandSections";
 import FAQAccordion from "@/components/FAQAccordion";
 
 export const metadata: Metadata = {
-  title: "Abogado de Accidentes de Camiones de Carga en Texas",
+  title: { absolute: "Abogado de Accidentes de Camiones de Carga en Texas" },
   description: "¿Lo golpeó un camión de carga, una van o un camión de mudanza rentado en Texas? Consulta gratis. No cobramos si no ganamos.",
   alternates: {
     canonical: `${SITE_URL}/es/abogado-accidentes-camion-carga`,

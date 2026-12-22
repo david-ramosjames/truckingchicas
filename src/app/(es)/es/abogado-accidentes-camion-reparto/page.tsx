@@ -14,7 +14,7 @@ import PracticeExpandSections from "@/components/PracticeExpandSections";
 import FAQAccordion from "@/components/FAQAccordion";
 
 export const metadata: Metadata = {
-  title: "Abogado de Accidentes de Camiones FedEx y UPS en Texas",
+  title: { absolute: "Abogado de Accidentes de Camiones FedEx y UPS en Texas" },
   description: "¿Lo golpeó un camión de FedEx, UPS o Amazon en Texas? Aclaramos quién empleaba al conductor. Consulta gratis. No cobramos si no ganamos.",
   alternates: {
     canonical: `${SITE_URL}/es/abogado-accidentes-camion-reparto`,

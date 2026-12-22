@@ -13,9 +13,9 @@ import NearbyAreas from "@/components/NearbyAreas";
 import JsonLd from "@/components/JsonLd";
 import { cityLegalServiceSchema, breadcrumbSchema, faqSchema } from "@/lib/schema";
 
-const BEAUMONT_TITLE = "Abogado de Accidentes de 18 Ruedas en Beaumont | Trucking Chicas";
+const BEAUMONT_TITLE = "Abogados de Accidentes de Camión en Beaumont, TX";
 const BEAUMONT_DESCRIPTION =
-  "¿Choque con un tráiler o una cisterna en la I-10 o cerca del Puerto de Beaumont? Casos del Condado de Jefferson. Consulta gratis. No cobramos si no ganamos.";
+  "¿Lo chocó un camión o tráiler en Beaumont? Abogados que hablan español. Consulta gratis y no cobramos si no ganamos. Casos en el Condado de Jefferson.";
 
 export const metadata: Metadata = {
   title: { absolute: BEAUMONT_TITLE },
@@ -48,6 +48,13 @@ export default function BeaumontPageES() {
       <JsonLd data={faqSchema(d.faq)} />
 
       <HeroSection dict={dict} locale="es" headline={d.heroHeadline} subhead={d.heroSubhead} />
+
+      <section className="border-y border-gray-200 bg-brand-cream py-4">
+        <div className="mx-auto max-w-3xl px-4 text-center text-base font-semibold text-brand-navy">
+          Servimos Beaumont y el Condado de Jefferson. Llame ahora:{" "}
+          <a href={`tel:+1${PHONE_NUMBER}`} className="underline hover:text-brand-red">{PHONE_DISPLAY}</a>
+        </div>
+      </section>
 
       {/* City photo */}
       <section className="py-12">
@@ -177,8 +184,15 @@ export default function BeaumontPageES() {
 
       {/* Áreas Cercanas */}
             <section className="py-8">
-        <div className="mx-auto max-w-3xl px-4 text-center text-lg text-gray-700">
-          ¿Su accidente fue en otra ciudad? Vea nuestros <Link href={routes.truckAccident} className="font-semibold text-brand-red underline">abogados de accidentes de camión en Texas</Link>.
+        <div className="mx-auto max-w-3xl px-4">
+          <p className="text-lg leading-relaxed text-gray-600">
+            ¿Su accidente fue en otra parte de Texas? Vea nuestros{" "}
+            <Link href={routes.truckAccident} className="font-semibold text-brand-red underline">abogados de accidentes de camión en Texas</Link>.
+          </p>
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">
+            Versión en inglés:{" "}
+            <Link href={ROUTES.en.beaumont} className="font-semibold text-brand-navy underline hover:text-brand-red">Truck accident lawyer in Beaumont (English version)</Link>
+          </p>
         </div>
       </section>
 

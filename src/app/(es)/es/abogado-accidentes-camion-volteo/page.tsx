@@ -14,7 +14,7 @@ import PracticeExpandSections from "@/components/PracticeExpandSections";
 import FAQAccordion from "@/components/FAQAccordion";
 
 export const metadata: Metadata = {
-  title: "Abogado de Accidentes de Camiones de Volteo en Texas",
+  title: { absolute: "Abogado de Accidentes de Camiones de Volteo en Texas" },
   description: "¿Lesionado por un camión de volteo o de construcción en Texas? Casos de zonas de obra y equipo pesado. Consulta gratis. No cobramos si no ganamos.",
   alternates: {
     canonical: `${SITE_URL}/es/abogado-accidentes-camion-volteo`,

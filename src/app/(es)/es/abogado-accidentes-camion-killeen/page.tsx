@@ -13,9 +13,9 @@ import NearbyAreas from "@/components/NearbyAreas";
 import JsonLd from "@/components/JsonLd";
 import { cityLegalServiceSchema, breadcrumbSchema, faqSchema } from "@/lib/schema";
 
-const KILLEEN_TITLE = "Abogado de Accidentes de 18 Ruedas y Camión en Killeen | Trucking Chicas";
+const KILLEEN_TITLE = "Abogados de Accidentes de Camión en Killeen, TX";
 const KILLEEN_DESCRIPTION =
-  "¿Choque con un tráiler cerca de Fort Cavazos o en la I-14? Casos del Condado de Bell. Consulta gratis. No cobramos si no ganamos.";
+  "¿Lo chocó un camión o tráiler en Killeen? Abogados que hablan español. Consulta gratis y no cobramos si no ganamos. Casos en el Condado de Bell.";
 
 export const metadata: Metadata = {
   title: { absolute: KILLEEN_TITLE },
@@ -48,6 +48,13 @@ export default function KilleenPageES() {
       <JsonLd data={faqSchema(d.faq)} />
 
       <HeroSection dict={dict} locale="es" headline={d.heroHeadline} subhead={d.heroSubhead} />
+
+      <section className="border-y border-gray-200 bg-brand-cream py-4">
+        <div className="mx-auto max-w-3xl px-4 text-center text-base font-semibold text-brand-navy">
+          Servimos Killeen y el Condado de Bell. Llame ahora:{" "}
+          <a href={`tel:+1${PHONE_NUMBER}`} className="underline hover:text-brand-red">{PHONE_DISPLAY}</a>
+        </div>
+      </section>
 
       {/* City photo */}
       <section className="py-12">
@@ -176,8 +183,15 @@ export default function KilleenPageES() {
 
       {/* Áreas Cercanas */}
             <section className="py-8">
-        <div className="mx-auto max-w-3xl px-4 text-center text-lg text-gray-700">
-          ¿Su accidente fue en otra ciudad? Vea nuestros <Link href={routes.truckAccident} className="font-semibold text-brand-red underline">abogados de accidentes de camión en Texas</Link>.
+        <div className="mx-auto max-w-3xl px-4">
+          <p className="text-lg leading-relaxed text-gray-600">
+            ¿Su accidente fue en otra parte de Texas? Vea nuestros{" "}
+            <Link href={routes.truckAccident} className="font-semibold text-brand-red underline">abogados de accidentes de camión en Texas</Link>.
+          </p>
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">
+            Versión en inglés:{" "}
+            <Link href={ROUTES.en.killeen} className="font-semibold text-brand-navy underline hover:text-brand-red">Truck accident lawyer in Killeen (English version)</Link>
+          </p>
         </div>
       </section>
 

@@ -15,7 +15,7 @@ import CityLawsuitSection from "@/components/CityLawsuitSection";
 
 const EAST_TEXAS_TITLE = "Abogados de Accidentes de Camión en el Este de Texas";
 const EAST_TEXAS_DESCRIPTION =
-  "¿Lo chocó un camión o tráiler en Crockett, Lufkin o Nacogdoches? Abogados que hablan español. Consulta gratis y no cobramos si no ganamos.";
+  "Cerca de mí: abogadas de accidentes de camión en el Este de Texas. Consulta gratis. No cobramos si no ganamos.";
 
 export const metadata: Metadata = {
   title: { absolute: EAST_TEXAS_TITLE },

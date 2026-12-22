@@ -5,7 +5,7 @@ import { PHONE_DISPLAY, FIRM_ADDRESS, SITE_URL } from "@/lib/constants";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "Privacy Policy for Trucking Chicas.",
+  description: "How Trucking Chicas collects, uses and protects the information you share on our website.",
   alternates: { canonical: `${SITE_URL}/privacy-policy` },
 };
 

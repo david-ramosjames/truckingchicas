@@ -14,7 +14,7 @@ import PracticeExpandSections from "@/components/PracticeExpandSections";
 import FAQAccordion from "@/components/FAQAccordion";
 
 export const metadata: Metadata = {
-  title: "Abogado de Accidentes de Camiones Cisterna en Texas",
+  title: { absolute: "Abogado de Accidentes de Camiones Cisterna en Texas" },
   description: "¿Choque con un camión cisterna o petrolero en Texas? Casos de la Pérmica, el Ship Channel y refinerías. Consulta gratis. No cobramos si no ganamos.",
   alternates: {
     canonical: `${SITE_URL}/es/abogado-accidentes-camion-cisterna`,

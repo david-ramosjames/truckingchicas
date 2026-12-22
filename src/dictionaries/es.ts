@@ -1000,10 +1000,10 @@ const es: Dictionary = {
   },
   cityPages: {
     laredo: {
-      heroHeadline: "Abogado de Accidentes de 18 Ruedas en Laredo",
+      heroHeadline: "Abogado de accidentes de camión en Laredo",
       heroSubhead: "¿Lo golpeó un tráiler en la I-35, Mines Road o un camión que salía del Puente de Comercio Mundial? Atendemos casos del Condado de Webb.",
       localTitle: "La I-35, el Puente de Comercio Mundial y los tribunales del Condado de Webb",
-      localContent: "Laredo es el puerto interior más transitado de la frontera entre EE. UU. y México. Los camiones de 18 ruedas salen del Puente Internacional de Comercio Mundial, usan Mines Road y el Loop 20, y luego toman la I-35 hacia San Antonio. Un choque dentro de Laredo es un caso del Condado de Webb y se presenta en los tribunales de distrito del condado, en Laredo.",
+      localContent: "Un abogado de accidentes de camión en Laredo trabaja en el puerto interior más transitado de la frontera entre EE. UU. y México. Los camiones de 18 ruedas salen del Puente Internacional de Comercio Mundial, usan Mines Road y el Loop 20, y luego toman la I-35 hacia San Antonio. Un choque dentro de Laredo es un caso del Condado de Webb y se presenta en los tribunales de distrito del condado, en Laredo.",
       localDetails: [
         "El Puente de Comercio Mundial procesa camiones comerciales, no autos de pasajeros. Esos camiones se estacionan en Mines Road, FM-1472, y luego entran a la I-35 o al Loop 20. El Puente Solidaridad Colombia, al noroeste de la ciudad, agrega otra fila de carga. Un choque con una compañía transfronteriza sigue siendo un caso civil de Texas cuando ocurre en el Condado de Webb.",
         "El nombre pintado en el remolque no siempre es la compañía que empleaba al conductor. Los viajes transfronterizos suelen involucrar una compañía de EE. UU., una mexicana y un intermediario. Hay que aclarar esos nombres antes de enviar el reclamo al asegurador equivocado.",
@@ -1023,6 +1023,10 @@ const es: Dictionary = {
       ],
       truckTypes: [
         {
+          title: "Abogadas que hablan español en Laredo",
+          body: "En Laredo, muchas familias prefieren hablar de su caso en español. Trucking Chicas es un despacho dirigido por una abogada principal, y nuestro equipo atiende en español y en inglés. Puede explicarnos el choque, sus lesiones y los papeles que le mandó la aseguradora sin necesidad de un intérprete, aunque el camión sea de una compañía transfronteriza. La consulta es gratis y no cobramos honorarios si no ganamos.",
+        },
+        {
           title: "Accidentes de camión en la I-35 en Laredo",
           body: "La I-35 es la ruta de camiones que sale de Laredo. Los de 18 ruedas que ya cruzaron los puentes la usan para llegar a San Antonio y al resto de Texas. Un choque en la I-35 dentro de Laredo es un caso del Condado de Webb. La compañía tiene un registro electrónico, un expediente del conductor y una póliza comercial, y con esos registros se arma el reclamo.",
         },
@@ -1040,6 +1044,7 @@ const es: Dictionary = {
         },
       ],
       faq: [
+        { q: "¿Cuánto cuesta un abogado de accidentes de camión en Laredo?", a: "Trucking Chicas lleva casos de accidentes de camión en Laredo y el Condado de Webb. La consulta es gratis, no paga honorarios por adelantado y no cobramos si no ganamos. Los honorarios salen de lo que se recupere." },
         { q: "¿Qué debo hacer después de un accidente de camión en Laredo?", a: "Llame al 911, busque atención médica y fotografíe el camión, el nombre de la empresa y el número del remolque. No dé una declaración a la aseguradora." },
         { q: "¿Dónde se presentan los casos de Laredo?", a: "Laredo está en el Condado de Webb. Las demandas por choques de camión se presentan en los tribunales de distrito del condado, en Laredo." },
         { q: "¿Puedo demandar a una compañía transfronteriza?", a: "Si el choque ocurrió en Texas, la compañía y sus agentes en EE. UU. pueden ser demandados bajo la ley de Texas. Cuáles aplican depende de quién empleaba al conductor y quién controlaba el camión." },
@@ -1133,10 +1138,10 @@ const es: Dictionary = {
       ],
     },
     beaumont: {
-      heroHeadline: "Abogado de Accidentes de 18 Ruedas en Beaumont",
+      heroHeadline: "Abogado de accidentes de camión en Beaumont",
       heroSubhead: "¿Lo golpeó un tráiler o un camión cisterna en la I-10, el Eastex Freeway o una vía al Puerto de Beaumont? Atendemos casos del Condado de Jefferson.",
       localTitle: "La I-10, el puerto, las refinerías y los tribunales del Condado de Jefferson",
-      localContent: "Beaumont es donde la carga de la I-10, entre Houston y Luisiana, se encuentra con los camiones norte-sur de la US-69, la US-96 y la US-287. Las cisternas sirven a la refinería de ExxonMobil, y los camiones sirven al Puerto de Beaumont, un puerto importante de embarque militar. Un choque en Beaumont es un caso del Condado de Jefferson y se presenta en los tribunales de distrito de Beaumont.",
+      localContent: "Un abogado de accidentes de camión en Beaumont trabaja donde la carga de la I-10, entre Houston y Luisiana, se encuentra con los camiones norte-sur de la US-69, la US-96 y la US-287. Las cisternas sirven a la refinería de ExxonMobil, y los camiones sirven al Puerto de Beaumont, un puerto importante de embarque militar. Un choque en Beaumont es un caso del Condado de Jefferson y se presenta en los tribunales de distrito de Beaumont.",
       localDetails: [
         "El Eastex Freeway es el nombre local del tramo en el que se superponen la US-69, la US-96 y la US-287. Cruza la I-10 y lleva camiones industriales además de la carga de paso. La US-90, College Street, es la ruta comercial antigua, con camiones de reparto y carga local fuera de la interestatal.",
         "Port Arthur también está en el Condado de Jefferson. Un choque ahí, incluidas las vías que sirven a la refinería Motiva, sigue siendo un caso del Condado de Jefferson y se presenta en Beaumont. Motiva está en Port Arthur, no en la planta de ExxonMobil en Beaumont. Cambia la ciudad. El tribunal no.",
@@ -1156,6 +1161,10 @@ const es: Dictionary = {
       ],
       truckTypes: [
         {
+          title: "Abogadas que hablan español en Beaumont",
+          body: "Si lo chocó un tráiler o una cisterna en Beaumont o en Port Arthur, puede hablar de su caso en español. En Trucking Chicas, una abogada principal dirige el despacho y el equipo atiende en español y en inglés. Le explicamos cada paso, desde la primera llamada hasta la resolución del caso. La consulta es gratis y no cobramos honorarios si no ganamos.",
+        },
+        {
           title: "Accidentes de camión en la I-10 en Beaumont",
           body: "La I-10 es la ruta de camiones por Beaumont. Los de 18 ruedas que van entre Houston y Luisiana se quedan en ella al cruzar la ciudad, y los camiones locales entran por las salidas del puerto y de las plantas. Un choque en la I-10 dentro de Beaumont es un caso del Condado de Jefferson. La compañía tiene un registro electrónico, un expediente del conductor y una póliza comercial, y con esos registros se arma el reclamo.",
         },
@@ -1173,6 +1182,7 @@ const es: Dictionary = {
         },
       ],
       faq: [
+        { q: "¿Cuánto cuesta un abogado de accidentes de camión en Beaumont?", a: "Trucking Chicas lleva casos de accidentes de camión en Beaumont y el Condado de Jefferson. La consulta es gratis, no paga honorarios por adelantado y no cobramos si no ganamos. Los honorarios salen de lo que se recupere." },
         { q: "¿Qué debo hacer después de un accidente de camión en Beaumont?", a: "Llame al 911, busque atención médica y fotografíe el camión, cualquier placa de materiales peligrosos, el nombre de la empresa y el número del remolque. No dé una declaración a la aseguradora." },
         { q: "¿Dónde se presentan los casos de Beaumont?", a: "Beaumont está en el Condado de Jefferson. Las demandas por choques de camión en Beaumont y Port Arthur se presentan en los tribunales de distrito del condado, en Beaumont." },
         { q: "¿A quién se puede demandar después de un choque con una cisterna?", a: "Al conductor, a la compañía de camiones y a veces a la planta o al embarcador que pidió la carga. Cuáles aplican depende de quién empleaba al conductor y quién daba mantenimiento al camión." },
@@ -1232,10 +1242,10 @@ const es: Dictionary = {
       ],
     },
     killeen: {
-      heroHeadline: "Abogado de Accidentes de 18 Ruedas y Camión en Killeen",
+      heroHeadline: "Abogado de accidentes de camión en Killeen",
       heroSubhead: "¿Lo golpeó un tráiler o un camión comercial en la I-14, la US-190 o las vías de Fort Cavazos? Atendemos casos del Condado de Bell.",
       localTitle: "Fort Cavazos, la I-14, la I-35 y los tribunales del Condado de Bell",
-      localContent: "Killeen está en el corredor de la I-14 y la US-190, junto a Fort Cavazos. La carga que sirve a la base, y los camiones que van entre Austin y Waco, también usan la I-35. Las demandas por lesiones de choques en Killeen se presentan en los tribunales del Condado de Bell, en Belton.",
+      localContent: "Un abogado de accidentes de camión en Killeen trabaja en el corredor de la I-14 y la US-190, junto a Fort Cavazos. La carga que sirve a la base, y los camiones que van entre Austin y Waco, también usan la I-35. Las demandas por lesiones de choques en Killeen se presentan en los tribunales del Condado de Bell, en Belton.",
       localDetails: [
         "Fort Cavazos, antes Fort Hood, es una de las bases del Ejército más grandes del país. Los convoyes militares, los transportes de equipo pesado y los tráileres comerciales comparten la US-190 y la I-14 con los autos locales en las puertas y a través de Killeen, Copperas Cove y Harker Heights. Un choque con una compañía privada en esas vías es un caso civil del Condado de Bell. Un choque con un vehículo militar u otro del gobierno puede tener un plazo de aviso mucho más corto que los dos años usuales para demandar.",
       ],
@@ -1254,6 +1264,10 @@ const es: Dictionary = {
       ],
       truckTypes: [
         {
+          title: "Abogadas que hablan español en Killeen",
+          body: "Killeen, Harker Heights y Copperas Cove tienen familias que prefieren hablar en español después de un choque. Trucking Chicas es un despacho dirigido por una abogada principal, y nuestro equipo atiende en español y en inglés. Puede contarnos qué pasó y preguntar sobre los plazos y el tribunal en su idioma. La consulta es gratis y no cobramos honorarios si no ganamos.",
+        },
+        {
           title: "Accidentes de camión alrededor de Fort Cavazos",
           body: "La base genera su propio tráfico de camiones. Los convoyes, los transportes de tanques y los fleteros contratados entran y salen por las puertas de la US-190, y siguen por la I-14 hacia Belton o al oeste por Copperas Cove. Esos vehículos son más anchos y más lentos que los autos de alrededor, y las fusiones en el cambio de turno son cortas. Si una compañía comercial causó el choque, el caso corresponde al Condado de Bell. Si lo causó un vehículo militar, las reglas de aviso son distintas y el plazo puede ser corto. Esa diferencia hay que aclararla antes de hablar con una aseguradora.",
         },
@@ -1271,10 +1285,11 @@ const es: Dictionary = {
         },
       ],
       faq: [
+        { q: "¿Cuánto cuesta un abogado de accidentes de camión en Killeen?", a: "Trucking Chicas lleva casos de accidentes de camión en Killeen y el Condado de Bell. La consulta es gratis, no paga honorarios por adelantado y no cobramos si no ganamos. Los honorarios salen de lo que se recupere." },
         { q: "¿Qué debo hacer después de un accidente de camión en Killeen?", a: "Llame al 911, busque atención médica y fotografíe el camión, el nombre de la compañía y el número del tráiler. No dé una declaración a la aseguradora de la compañía. Llame a un abogado para que se conserve el registro electrónico." },
         { q: "¿Dónde se presentan los casos de accidentes de camión en Killeen?", a: "Killeen está en el Condado de Bell. Las demandas por lesiones de choques de camión se presentan en los tribunales del Condado de Bell, en Belton, incluidos los tribunales de distrito que escuchan reclamos contra compañías comerciales." },
         { q: "¿Qué pasa si estuvo involucrado un vehículo militar o del gobierno?", a: "Un choque con una compañía privada es un caso civil del Condado de Bell. Un choque con un vehículo militar u otro del gobierno puede seguir reglas distintas y un plazo de aviso mucho más corto. Hable con un abogado antes de que pase ese plazo. Esto es información general, no asesoría legal sobre su reclamo." },
-        { q: "¿Cuánto tiempo tengo para presentar un reclamo en Texas?", a: "Generalmente dos años contra una compañía privada. Un reclamo contra el gobierno puede ser mucho más corto. No espere para saber cuál plazo aplica." },
+        { q: "¿Cuánto tiempo tengo para presentar un reclamo en Texas?", a: "Generalmente dos años contra una compañía privada. Un reclamo contra el gobierno puede ser mucho más corto. No espere para saber cuál plazo aplica. Esto es información general, no asesoría legal sobre su plazo." },
       ],
     },
     eastTexas: {
@@ -1398,10 +1413,10 @@ const es: Dictionary = {
       ],
     },
     dallas: {
-      heroHeadline: "Abogado de Accidentes de 18 Ruedas y Camión en Dallas",
+      heroHeadline: "Abogado de accidentes de camión en Dallas",
       heroSubhead: "¿Lo golpeó un tráiler o un camión comercial en la I-35E, la I-30, la I-20 o la I-45? Los casos graves se presentan en el Condado de Dallas.",
       localTitle: "I-35E, I-30, I-20, I-45 y los tribunales del Condado de Dallas",
-      localContent: "Dallas es donde se cruzan esas cuatro rutas de carga. La I-35E lleva camiones norte-sur por el corredor de Stemmons, la I-30 corre este-oeste hacia Fort Worth, la I-45 sube desde Houston y la I-20 une los almacenes del sur. Las demandas por lesiones de choques en la ciudad se presentan en los tribunales de distrito del Condado de Dallas, en el centro.",
+      localContent: "Un abogado de accidentes de camión en Dallas trabaja donde se cruzan cuatro rutas de carga: la I-35E, la I-30, la I-20 y la I-45. La I-35E lleva camiones norte-sur por el corredor de Stemmons, la I-30 corre este-oeste hacia Fort Worth, la I-45 sube desde Houston y la I-20 une los almacenes del sur. Las demandas por lesiones de choques en la ciudad se presentan en los tribunales de distrito del Condado de Dallas, en el centro.",
       localDetails: [
         "El sur del Condado de Dallas es tráfico de distribución, no de paso. El Inland Port, el grupo de almacenes y patios de ferrocarril a camión alrededor de Wilmer, Hutchins y Lancaster, mete tráileres a la I-20, la I-45 y la I-35E todo el día. Esos camiones esperan, retroceden a los andenes y cruzan las rampas. Un choque ahí es un caso del Condado de Dallas aunque el tráiler vaya a otro estado.",
       ],
@@ -1420,6 +1435,10 @@ const es: Dictionary = {
       ],
       truckTypes: [
         {
+          title: "Abogadas que hablan español en Dallas",
+          body: "Después de un choque con un tráiler en Dallas, puede hablar de su caso en español. En Trucking Chicas, una abogada principal dirige el despacho y el equipo atiende en español y en inglés, desde la primera llamada hasta la resolución del caso. La consulta es gratis y no cobramos honorarios si no ganamos.",
+        },
+        {
           title: "Accidentes de tráiler en la I-35E en Dallas",
           body: "La I-35E es la vía de la que habla la gente cuando dice un choque de tráiler en Dallas. Al norte del centro es Stemmons, una mezcla de carga, calles industriales y rampas cortas. Al sur del centro lleva los mismos tráileres hacia la I-20 y el Inland Port. Un caso de 18 ruedas no es un caso de auto. La compañía tiene reglas de horas de servicio, un registro electrónico y un expediente del conductor. Pedimos esos registros antes de que se borren, y la demanda se presenta en un tribunal de distrito del Condado de Dallas.",
         },
@@ -1428,19 +1447,16 @@ const es: Dictionary = {
           body: "La I-30 es la vía de camiones entre Dallas y Fort Worth, y sigue al este hacia Mesquite. El intercambio del centro con la I-35E es una fusión de alta velocidad. Más al este, las laterales sirven almacenes y los camiones cruzan las rampas de salida. Esos choques al dar vuelta son tan comunes como los alcances en los carriles principales. Igual hay que identificar la compañía de la puerta, el número de la compañía y la póliza antes de tratar el choque como un golpe menor.",
         },
         {
-          title: "Accidentes de camión de distribución en la I-20 y el Inland Port",
-          body: "La I-20 por el sur de Dallas es una autopista de almacenes. Inland Port es el nombre de esa zona de logística: edificios de distribución y patios intermodales alrededor de Wilmer, Hutchins y Lancaster, con camiones entre los andenes y la I-20, la I-45 y la I-35E. El patrón del choque es distinto de un alcance en la autopista. Los camiones entran, salen y cruzan el tráfico de las rampas con el tráiler lleno. Puede haber más de una compañía, porque el transportista, el almacén y el intermediario a menudo son tres negocios distintos.",
+          title: "Accidentes de camión en la I-20, la I-45 y el Inland Port",
+          body: "La I-20 por el sur de Dallas es una autopista de almacenes. Inland Port es el nombre de esa zona de logística: edificios de distribución y patios intermodales alrededor de Wilmer, Hutchins y Lancaster, con camiones entre los andenes y la I-20, la I-45 y la I-35E. El patrón del choque es distinto de un alcance en la autopista. Los camiones entran, salen y cruzan el tráfico de las rampas con el tráiler lleno. Puede haber más de una compañía, porque el transportista, el almacén y el intermediario a menudo son tres negocios distintos. La I-45 es el camino a Houston, y la usan cajas secas y chasis de contenedor. Un choque en la I-45 dentro del Condado de Dallas se queda en el Condado de Dallas. La demanda no se presenta en Houston porque el camión iba para allá, ni en el estado de origen del conductor.",
         },
         {
-          title: "Accidentes de camión en la I-45 en el sur de Dallas",
-          body: "La I-45 es el camino a Houston. Dentro de Dallas va del centro por el sur de la ciudad y luego a la misma franja de almacenes que la I-20. La usan cajas secas y chasis de contenedor. Un choque en la I-45 dentro del Condado de Dallas se queda en el Condado de Dallas. La demanda no se presenta en Houston porque el camión iba para allá, ni en el estado de origen del conductor.",
-        },
-        {
-          title: "Tribunales del Condado de Dallas",
+          title: "Demandas en los tribunales del Condado de Dallas",
           body: "Las demandas por lesiones de choques de camión en Dallas se presentan en los tribunales de distrito del Condado de Dallas, en el centro. Esos tribunales escuchan reclamos civiles, incluidas las demandas contra compañías interestatales. Un tribunal de paz o el tribunal municipal de la ciudad no es el lugar de un caso grave contra una compañía de camiones. Lo es el tribunal de distrito.",
         },
       ],
       faq: [
+        { q: "¿Cuánto cuesta un abogado de accidentes de camión en Dallas?", a: "Trucking Chicas lleva casos de accidentes de camión en Dallas y el Condado de Dallas. La consulta es gratis, no paga honorarios por adelantado y no cobramos si no ganamos. Los honorarios salen de lo que se recupere." },
         { q: "¿Qué debo hacer después de un accidente de camión en Dallas?", a: "Llame al 911, busque atención médica, fotografíe el camión y el nombre de la compañía, y no dé una declaración grabada a la aseguradora. Llame a un abogado para que se conserven el registro electrónico y los registros del andén." },
         { q: "¿Dónde se presentan los casos de accidentes de camión en Dallas?", a: "Se presentan en los tribunales de distrito del Condado de Dallas, en el centro. Esos tribunales escuchan casos civiles por lesiones, incluidos los reclamos contra compañías interestatales." },
         { q: "¿Quién puede ser responsable de un choque en el Inland Port?", a: "El conductor, la compañía de transporte, un intermediario de carga y a veces el almacén que controlaba el andén pueden compartir la responsabilidad. Cuáles aplican depende de los contratos y de quién empleaba al conductor." },
@@ -1691,10 +1707,10 @@ const es: Dictionary = {
       ],
     },
     arlington: {
-      heroHeadline: "Abogado de Accidentes de Camión y 18 Ruedas en Arlington",
+      heroHeadline: "Abogado de accidentes de camión en Arlington",
       heroSubhead: "¿Le golpeó un camión de 18 ruedas, un camión de basura o un camión de UPS o FedEx en Arlington? Llevamos esos casos del Condado de Tarrant.",
       localTitle: "I-30, I-20, SH-360 y los Tribunales del Condado de Tarrant",
-      localContent: "Arlington está entre Dallas y Fort Worth, en las rutas de camiones que conectan las dos ciudades y los almacenes al sur. La I-30, la I-20 y la SH-360 llevan camiones de 18 ruedas junto al distrito de entretenimiento y los centros de distribución del Great Southwest Industrial District. Las demandas por lesiones de esos choques se presentan en los tribunales del Condado de Tarrant, incluidos los tribunales de distrito civiles en Fort Worth.",
+      localContent: "Un abogado de accidentes de camión en Arlington trabaja entre Dallas y Fort Worth, en las rutas de camiones que conectan las dos ciudades y los almacenes al sur. La I-30, la I-20 y la SH-360 llevan camiones de 18 ruedas junto al distrito de entretenimiento y los centros de distribución del Great Southwest Industrial District. Las demandas por lesiones de esos choques se presentan en los tribunales del Condado de Tarrant, incluidos los tribunales de distrito civiles en Fort Worth.",
       localDetails: [
         "El Sistema de Información de Registros de Choques (CRIS) de TxDOT registró 1,716 choques con vehículos comerciales en el Condado de Tarrant en 2024, incluidos 19 choques fatales y 19 muertes. Arlington no tiene un total de condado aparte, porque la ciudad está dentro del Condado de Tarrant. Una gran parte de esa carga cruza Arlington por la I-30 y la I-20 en lugar de detenerse en Dallas o Fort Worth.",
         "El lado sur de la ciudad es tráfico de almacenes y distribución. Los camiones se estacionan a lo largo de la I-20, entran y salen de la SH-360 y luego se dividen en rutas de reparto más pequeñas por los vecindarios. Ese patrón es distinto de un alcance en la autopista: más vueltas, más entradas de bodegas y más camiones de paquetería mezclados con el tráfico del cambio de turno.",
@@ -1714,15 +1730,28 @@ const es: Dictionary = {
       ],
       truckTypes: [
         {
-          title: "Abogado de Accidentes de Camión de Basura en Arlington",
+          title: "Abogadas que hablan español en Arlington",
+          body: "Si lo chocó un camión en Arlington, puede explicar lo que pasó en español. Trucking Chicas es un despacho dirigido por una abogada principal, y nuestro equipo atiende en español y en inglés. Le explicamos los papeles de la aseguradora y cada paso del caso en su idioma. La consulta es gratis y no cobramos honorarios si no ganamos.",
+        },
+        {
+          title: "Accidentes de camión en la I-30, la I-20 y la SH-360",
+          body: "La I-30 cruza el centro de Arlington, la I-20 pasa junto a los almacenes del sur y la SH-360 une las dos. Los camiones de 18 ruedas comparten esas vías con quienes van al trabajo y con el tráfico del distrito de entretenimiento. Los alcances y los cambios de carril en las salidas y los intercambios son el patrón habitual. La compañía tiene un registro electrónico, un expediente del conductor y una póliza comercial, y de ahí se arma el reclamo.",
+        },
+        {
+          title: "Accidentes de camión de basura en Arlington",
           body: "Los camiones de recolección recorren las calles de Arlington temprano, con paradas frecuentes, vueltas amplias y reversa en cuadras estrechas. Un camión de carga lateral o trasera puede salir de la banqueta contra un auto que pasa, o cruzar la línea central en una calle angosta. No son casos de 18 ruedas interestatales, pero sí son reclamos de vehículo comercial, a menudo contra la ciudad o una compañía privada. Cuando participa un camión del gobierno, el plazo para dar aviso puede ser mucho más corto que el plazo usual de dos años para demandar. Esa pregunta del aviso depende de cada choque y necesita la revisión de un abogado.",
         },
         {
-          title: "Abogado de Accidentes de Reparto de UPS y FedEx en Arlington",
-          body: "Los choques de UPS y FedEx en Arlington empiezan en los almacenes a lo largo de la I-20 y la SH-360 y terminan en calles de vecindario. Las vans se detienen en Cooper Street, Division Street y en rutas entre el distrito de entretenimiento y los parques industriales del sur. Salen de la banqueta y cruzan el tráfico al dar vuelta durante todo el día. Las rutas de FedEx Ground a menudo las operan contratistas, así que el nombre en la puerta puede no ser la compañía que emplea al conductor. Identificamos la compañía y la póliza, y los casos de lesiones en Arlington se presentan en los tribunales del Condado de Tarrant.",
+          title: "Accidentes de camiones de reparto de UPS y FedEx en Arlington",
+          body: "Los choques con camiones de UPS y FedEx en Arlington empiezan en los almacenes a lo largo de la I-20 y la SH-360 y terminan en calles de vecindario. Las vans se detienen en Cooper Street, Division Street y en rutas entre el distrito de entretenimiento y los parques industriales del sur. Salen de la banqueta y cruzan el tráfico al dar vuelta durante todo el día. Las rutas de FedEx Ground a menudo las operan contratistas, así que el nombre en la puerta puede no ser la compañía que emplea al conductor. Identificamos la compañía y la póliza, y los casos de lesiones en Arlington se presentan en los tribunales del Condado de Tarrant.",
+        },
+        {
+          title: "Tribunales del Condado de Tarrant",
+          body: "Arlington está en el Condado de Tarrant. Las demandas por lesiones de camión en la ciudad se presentan en los tribunales del condado, incluidos los tribunales de distrito civiles en Fort Worth. El tribunal municipal es para faltas de la ciudad. Un reclamo grave contra una compañía de camiones es un caso civil en un tribunal de distrito.",
         },
       ],
       faq: [
+        { q: "¿Cuánto cuesta un abogado de accidentes de camión en Arlington?", a: "Trucking Chicas lleva casos de accidentes de camión en Arlington y el Condado de Tarrant. La consulta es gratis, no paga honorarios por adelantado y no cobramos si no ganamos. Los honorarios salen de lo que se recupere." },
         { q: "¿Qué debo hacer después de un accidente de camión en Arlington?", a: "Llame al 911, busque atención médica, fotografíe el camión y el nombre de la compañía, y no firme nada de una aseguradora. Contacte a un abogado antes de dar una declaración grabada." },
         { q: "¿Dónde se presentan los casos de accidentes de camión en Arlington?", a: "Arlington está en el Condado de Tarrant. Las demandas por lesiones de choques de camión se presentan en los tribunales del Condado de Tarrant, incluidos los tribunales de distrito civiles en Fort Worth." },
         { q: "¿Quién paga si me golpea un camión de basura o de UPS?", a: "Depende de quién era dueño del camión y quién empleaba al conductor. Un camión de basura de la ciudad, una compañía privada, UPS y un contratista de FedEx pueden señalar pólizas distintas. Identificamos a la compañía responsable antes de negociar." },
@@ -1785,10 +1814,10 @@ const es: Dictionary = {
       ],
     },
     plano: {
-      heroHeadline: "Abogado de Accidentes de 18 Ruedas en Plano",
+      heroHeadline: "Abogado de accidentes de camión en Plano",
       heroSubhead: "¿Lo golpeó un camión de reparto o un tráiler en la US-75, el Dallas North Tollway o la SH-121? Atendemos casos del Condado de Collin.",
       localTitle: "La US-75, las autopistas de cuota y los tribunales del Condado de Collin",
-      localContent: "Plano está sobre las rutas de carga y de reparto del norte de Dallas. La US-75, el Dallas North Tollway, la SH-121 y la George Bush Turnpike llevan camiones de caja, de construcción y de 18 ruedas por campus corporativos y vecindarios. Un choque dentro de Plano es un caso del Condado de Collin y se presenta en los tribunales de distrito del condado, en McKinney.",
+      localContent: "Un abogado de accidentes de camión en Plano trabaja sobre las rutas de carga y de reparto del norte de Dallas. La US-75, el Dallas North Tollway, la SH-121 y la George Bush Turnpike llevan camiones de caja, de construcción y de 18 ruedas por campus corporativos y vecindarios. Un choque dentro de Plano es un caso del Condado de Collin y se presenta en los tribunales de distrito del condado, en McKinney.",
       localDetails: [
         "Legacy West y el corredor de oficinas generan tráfico constante de entregas. Esas vans y camiones de caja no siempre son compañías interestatales, pero sí son vehículos comerciales. El nombre en la puerta puede ser de un contratista, así que hay que identificar al empleador y la póliza antes de tratar el reclamo como un golpe menor.",
         "Allen y Frisco quedan al lado. Un choque en Plano se queda en el Condado de Collin. Un choque del otro lado de la línea de la ciudad puede seguir siendo Collin, o puede ser el Condado de Denton en partes de Frisco. El condado donde ocurrió el choque decide el tribunal, no el parque de oficinas del membrete.",
@@ -1808,6 +1837,10 @@ const es: Dictionary = {
       ],
       truckTypes: [
         {
+          title: "Abogadas que hablan español en Plano",
+          body: "Si lo chocó un camión de reparto o un tráiler en Plano, puede hablar de su caso en español. En Trucking Chicas, una abogada principal dirige el despacho y el equipo atiende en español y en inglés. Le explicamos qué compañía y qué póliza están en juego sin que necesite un intérprete. La consulta es gratis y no cobramos honorarios si no ganamos.",
+        },
+        {
           title: "Accidentes de camión en la US-75 en Plano",
           body: "La US-75 es la ruta principal norte-sur de camiones y de reparto por Plano. Los alcances y los cambios de carril en las salidas son el patrón habitual. Un choque en la US-75 dentro de Plano es un caso del Condado de Collin, presentado en McKinney. La compañía igual tiene registros, aunque el camión sea de caja y no de 18 ruedas.",
         },
@@ -1825,6 +1858,7 @@ const es: Dictionary = {
         },
       ],
       faq: [
+        { q: "¿Cuánto cuesta un abogado de accidentes de camión en Plano?", a: "Trucking Chicas lleva casos de accidentes de camión en Plano y el Condado de Collin. La consulta es gratis, no paga honorarios por adelantado y no cobramos si no ganamos. Los honorarios salen de lo que se recupere." },
         { q: "¿Qué debo hacer después de un accidente de camión en Plano?", a: "Llame al 911, busque atención médica y fotografíe el camión, el nombre de la empresa y el número del remolque. No dé una declaración a la aseguradora." },
         { q: "¿Dónde se presentan los casos de Plano?", a: "Plano está en el Condado de Collin. Las demandas por choques de camión se presentan en los tribunales de distrito del condado, en McKinney." },
         { q: "¿Quién paga si me golpea un camión de reparto?", a: "Depende de quién empleaba al conductor y qué póliza cubre el camión. UPS, FedEx y los contratistas de Amazon pueden apuntar a compañías distintas. Aclaramos eso antes de negociar." },
@@ -1832,10 +1866,10 @@ const es: Dictionary = {
       ],
     },
     lubbock: {
-      heroHeadline: "Abogado de Accidentes de 18 Ruedas en Lubbock",
+      heroHeadline: "Abogado de accidentes de camión en Lubbock",
       heroSubhead: "¿Lo golpeó un camión agrícola, petrolero o de 18 ruedas en la US-84, la US-87 o el Loop 289? Atendemos casos del Condado de Lubbock.",
       localTitle: "La US-84, la US-87, el Loop 289 y los tribunales del Condado de Lubbock",
-      localContent: "Lubbock está donde la agricultura del oeste de Texas se encuentra con la ruta de carga Ports-to-Plains. Camiones algodoneros, de ganado y petroleros usan la US-84, la US-87, el Loop 289 y la I-27. Un choque dentro de Lubbock es un caso del Condado de Lubbock y se presenta en los tribunales de distrito del condado, en Lubbock.",
+      localContent: "Un abogado de accidentes de camión en Lubbock trabaja donde la agricultura del oeste de Texas se encuentra con la ruta de carga Ports-to-Plains. Camiones algodoneros, de ganado y petroleros usan la US-84, la US-87, el Loop 289 y la I-27. Un choque dentro de Lubbock es un caso del Condado de Lubbock y se presenta en los tribunales de distrito del condado, en Lubbock.",
       localDetails: [
         "Las carreteras largas y rectas y el viento fuerte hacen comunes la fatiga y el salirse del carril en las vías hacia Lubbock. Las tormentas de polvo bajan la visibilidad en la US-84 y la US-87. Un choque en esas vías dentro del Condado de Lubbock se queda en Lubbock. Un choque más al sur, hacia la Pérmica, puede ser otro condado.",
         "Los camiones agrícolas y petroleros siguen siendo vehículos comerciales. La compañía tiene reglas de horas de servicio, registros de mantenimiento y una póliza comercial. Esos registros son la base del reclamo, ya sea que el camión llevara algodón o equipo.",
@@ -1855,6 +1889,10 @@ const es: Dictionary = {
       ],
       truckTypes: [
         {
+          title: "Abogadas que hablan español en Lubbock",
+          body: "Un choque con un camión algodonero, petrolero o de 18 ruedas en Lubbock deja muchas preguntas, y puede hacerlas en español. Trucking Chicas es un despacho dirigido por una abogada principal, y nuestro equipo atiende en español y en inglés. La consulta es gratis y no cobramos honorarios si no ganamos.",
+        },
+        {
           title: "Accidentes de camión en la US-84 y la US-87 en Lubbock",
           body: "La US-84 y la US-87 son las rutas de camiones por Lubbock. Camiones algodoneros, de ganado y de 18 ruedas las comparten con el tráfico local. Un choque en cualquiera de las dos dentro de Lubbock es un caso del Condado de Lubbock. El registro electrónico y el expediente del conductor son la base del reclamo.",
         },
@@ -1872,6 +1910,7 @@ const es: Dictionary = {
         },
       ],
       faq: [
+        { q: "¿Cuánto cuesta un abogado de accidentes de camión en Lubbock?", a: "Trucking Chicas lleva casos de accidentes de camión en Lubbock y el Condado de Lubbock. La consulta es gratis, no paga honorarios por adelantado y no cobramos si no ganamos. Los honorarios salen de lo que se recupere." },
         { q: "¿Qué debo hacer después de un accidente de camión en Lubbock?", a: "Llame al 911, busque atención médica y fotografíe el camión, el nombre de la empresa y el número del remolque. No dé una declaración a la aseguradora." },
         { q: "¿Dónde se presentan los casos de Lubbock?", a: "Lubbock está en el Condado de Lubbock. Las demandas por choques de camión se presentan en los tribunales de distrito del condado, en Lubbock." },
         { q: "¿A quién se puede demandar después de un choque con un camión petrolero o algodonero?", a: "Al conductor, a la compañía de camiones y a veces al embarcador u operador que cargó el camión. Cuáles aplican depende de quién empleaba al conductor y quién controlaba el camión." },
