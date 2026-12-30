@@ -13,9 +13,9 @@ import { cityLegalServiceSchema, breadcrumbSchema, faqSchema } from "@/lib/schem
 import { IMAGES } from "@/lib/images";
 import CityLawsuitSection from "@/components/CityLawsuitSection";
 
-const DALLAS_TITLE = "Dallas 18-Wheeler & Truck Accident Lawyer | Trucking Chicas";
+const DALLAS_TITLE = "Dallas Truck Crash Lawsuit & 18-Wheeler Lawyer";
 const DALLAS_DESCRIPTION =
-  "Filing a truck crash lawsuit in Dallas County? Free consultation, no fee unless we win. I-35E, I-30, I-20, and Inland Port cases.";
+  "Filing a truck or semi crash lawsuit in Dallas County? Free consultation, no fee unless we win. Hablamos español.";
 
 export const metadata: Metadata = {
   title: { absolute: DALLAS_TITLE },
@@ -155,10 +155,13 @@ export default function DallasPage() {
 
       <section className="bg-gray-50 py-16">
         <div className="mx-auto max-w-3xl px-4">
-          <h2 className="text-center text-3xl font-bold text-brand-navy">Truck Accident FAQ: Dallas</h2>
+          <h2 className="text-center text-3xl font-bold text-brand-navy">Dallas Truck Crash Lawsuit FAQ</h2>
           <div className="mt-10">
             <FAQAccordion items={d.faq} />
           </div>
+          <p className="mt-6 text-sm leading-relaxed text-gray-500">
+            These answers are general information, not legal advice about your deadline or your case.
+          </p>
         </div>
       </section>
 

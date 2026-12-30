@@ -1449,10 +1449,11 @@ const en = {
         },
       ],
       faq: [
-        { q: "What should I do after a truck accident in Dallas?", a: "Call 911, get medical help, photograph the truck and the company name, and do not give a recorded statement to the trucking company's insurer. Call a lawyer so the electronic log and dock records can be preserved." },
-        { q: "Where are Dallas truck accident cases filed?", a: "They are filed in the Dallas County district courts in downtown Dallas. Those courts hear civil injury cases, including claims against interstate carriers." },
-        { q: "Who can be responsible for an Inland Port crash?", a: "The driver, the motor carrier, a freight broker, and sometimes the warehouse that controlled the dock can share responsibility. Which ones apply depends on the contracts and who employed the driver." },
-        { q: "How long do I have to file a claim after a truck accident in Texas?", a: "The usual lawsuit deadline is two years. Carrier records can be gone in weeks. This is general information, not legal advice about your deadline." },
+        { q: "How do I file a truck crash lawsuit in Dallas?", a: "A truck crash lawsuit in Dallas usually starts with a free consultation and an investigation, not a court filing. We send preservation letters for the truck's electronic logs, dash camera and maintenance records, then file a claim with the trucking company's insurer. If the insurer won't pay a fair amount, we file the lawsuit, usually in a Dallas County district court. Cases against out-of-state trucking companies sometimes move to federal court in Dallas." },
+        { q: "How long do I have to file a semi crash lawsuit in Texas?", a: "In most cases, you have 2 years from the date of the crash to file a semi crash lawsuit in Texas. If a city, county or state vehicle was involved, written notice is usually due within 6 months, and some cities require it sooner. Evidence can disappear much faster than that, so it's best to call early." },
+        { q: "Who can I sue after an 18-wheeler crash in Dallas?", a: "After an 18-wheeler crash in Dallas, you may be able to sue the driver, the trucking company, and other businesses connected to the truck. These can include the freight broker, the shipper that loaded the trailer, the company that maintained the truck, or the manufacturer of a defective part. Finding every responsible company can mean more insurance coverage for your recovery." },
+        { q: "How long does a truck crash lawsuit take?", a: "Many truck crash cases settle before trial, often within a year. Cases that go to trial can take longer. The timeline depends on how serious the injuries are, how long medical treatment lasts, and whether the trucking company disputes fault." },
+        { q: "How much does it cost to hire a truck crash lawyer in Dallas?", a: "The consultation is free, and we work on a contingency fee, so you pay nothing unless we recover money for you." },
       ],
     },
     austin: {

@@ -123,7 +123,7 @@ export default function EighteenWheelerPage() {
               San Antonio 18-wheeler accident lawyer
             </Link>
             <Link href={routes.dallas} className="text-brand-rose underline hover:text-brand-rose-dark">
-              Dallas truck crash lawsuit
+              Dallas 18-wheeler crash lawsuit
             </Link>
           </div>
         </div>
@@ -142,6 +142,13 @@ export default function EighteenWheelerPage() {
 <section className="py-10">
         <div className="mx-auto max-w-3xl px-4">
           <h2 className="text-xl font-bold text-brand-navy">Related city pages</h2>
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">
+            Hurt in Dallas? See our page on a{" "}
+            <Link href={routes.dallas} className="font-semibold text-brand-red underline hover:text-brand-red-dark">
+              Dallas 18-wheeler crash lawsuit
+            </Link>
+            .
+          </p>
           <div className="mt-4 flex flex-wrap gap-3">
             <Link href={routes.dallas} className="text-brand-red underline hover:text-brand-red-dark">Dallas 18-wheeler accident lawyer</Link>
             <Link href={routes.houston} className="text-brand-red underline hover:text-brand-red-dark">Houston 18-wheeler accident lawyer</Link>

@@ -285,6 +285,13 @@ export default function TruckAccidentPage() {
             .
           </p>
           <p className="mt-4 leading-relaxed text-gray-600">
+            If the crash was in Dallas County, start with our guide to a{" "}
+            <Link href={routes.dallas} className="text-brand-red underline hover:text-brand-red-dark">
+              Dallas truck crash lawsuit
+            </Link>
+            .
+          </p>
+          <p className="mt-4 leading-relaxed text-gray-600">
             {d.languageSwitchBefore}{" "}
             <Link href={ROUTES.es.truckAccident} className="text-brand-red underline hover:text-brand-red-dark">
               {d.languageSwitchLink}

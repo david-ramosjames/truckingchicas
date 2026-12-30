@@ -64,6 +64,13 @@ export default function FortWorthPage() {
           {d.localDetails.map((para) => (
             <p key={para} className="mt-4 text-lg leading-relaxed text-gray-600">{para}</p>
           ))}
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">
+            Crashed on the Dallas side of I-30? See our guide to filing a{" "}
+            <Link href={routes.dallas} className="font-semibold text-brand-navy underline hover:text-brand-red">
+              semi crash lawsuit in Dallas
+            </Link>
+            .
+          </p>
         </div>
       </section>
 

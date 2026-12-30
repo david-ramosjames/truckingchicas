@@ -67,6 +67,13 @@ export default function ArlingtonPage() {
             </Link>{" "}
             page.
           </p>
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">
+            If the wreck was across the county line in Dallas, see our page on a{" "}
+            <Link href={routes.dallas} className="font-semibold text-brand-navy underline hover:text-brand-red">
+              Dallas truck crash lawsuit
+            </Link>
+            .
+          </p>
           <p className="mt-4 text-sm leading-relaxed text-gray-500">
             Source: TxDOT, Commercial Motor Vehicle Involved Crashes and Injuries by County, 2024, compiled from the Crash Records Information System (CRIS).{" "}
             <a href="https://www.txdot.gov/content/dam/docs/division/trf/crash-records/2024/30.pdf" className="underline" target="_blank" rel="noopener noreferrer">2024 report</a>

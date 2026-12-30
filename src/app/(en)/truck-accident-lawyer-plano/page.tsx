@@ -59,6 +59,13 @@ export default function PlanoPage() {
           {d.localDetails.map((para) => (
             <p key={para} className="mt-4 text-lg leading-relaxed text-gray-600">{para}</p>
           ))}
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">
+            A crash south of Plano can still be a Dallas County case. Read about{" "}
+            <Link href={routes.dallas} className="font-semibold text-brand-navy underline hover:text-brand-red">
+              filing a truck crash lawsuit in Dallas County
+            </Link>
+            .
+          </p>
         </div>
       </section>
 
